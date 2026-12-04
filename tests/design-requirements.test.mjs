@@ -104,3 +104,20 @@ test("About links to the old About menu's pages and its long links list scrolls"
   const css = await read("app/archive.css");
   assert.match(css, /\.archive-resources \{[^}]*max-height:[^}]*overflow-y: auto/);
 });
+
+test("newsletter page renders from hand-editable Markdown and is linked from Community", async () => {
+  const render = async path => {
+    const response = await worker.fetch(new Request(`http://localhost${path}`), { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } }, { waitUntil() {}, passThroughOnException() {} });
+    assert.equal(response.status, 200, path);
+    return response.text();
+  };
+  const community = await render("/events");
+  assert.ok(community.includes('href="/newsletter"'));
+  const markdown = await read("content/newsletter.md");
+  const page = await render("/newsletter");
+  assert.ok(markdown.includes("# Newsletter"));
+  assert.ok(page.includes("<h1>Newsletter</h1>"));
+  assert.ok(page.includes('href="#main-content">Skip to main content</a>'));
+  assert.ok(page.includes('href="/events">Back to Community</a>'));
+  assert.ok(!page.includes("Story headline"));
+});

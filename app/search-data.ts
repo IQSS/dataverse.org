@@ -16,6 +16,7 @@ const sitePages: [string, string, string][] = [
   ["Roadmap", "/roadmap", "The big picture for FY27 and the development timeline."],
   ["Releases", "/releases", "Dataverse software releases."],
   ["Community calls", "/community-calls", "Monthly community calls."],
+  ["Newsletter", "/newsletter", "News and stories from the Dataverse Project and its global community."],
   ["Use cases", "/use-cases", "Data-sharing stories and case studies from the Harvard Dataverse Repository."],
 ];
 

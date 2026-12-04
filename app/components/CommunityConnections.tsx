@@ -8,6 +8,11 @@ export default function CommunityConnections() {
         <a href="/community-calls">Calls, notes and recordings <span aria-hidden="true">→</span></a>
       </article>
       <article>
+        <h3>Newsletter</h3>
+        <p>News and stories from the Dataverse Project and its global community.</p>
+        <a href="/newsletter">Read the newsletter stories <span aria-hidden="true">→</span></a>
+      </article>
+      <article>
         <h3>Zulip Chat</h3>
         <p>Join the Dataverse community on Zulip.</p>
         <a href="https://dataverse.zulipchat.com/">Open Dataverse chat <span aria-hidden="true">↗</span></a>

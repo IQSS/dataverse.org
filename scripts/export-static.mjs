@@ -19,7 +19,7 @@ const out = args.out || "site-static";
 const base = (args.base ?? process.env.SITE_BASE_PATH ?? "").replace(/\/+$/, ""); // "/" or "" means the site root
 const archive = JSON.parse(await readFile(new URL("../data/archive.json", import.meta.url), "utf8"));
 const archivedPages = archive.pages.map((page) => new URL(page.url).pathname.replace(/\/+$/, "") || "/");
-const seeds = [...new Set(["/", "/numbers", "/community-calls", "/releases", "/roadmap", "/search", "/404", ...archivedPages])];
+const seeds = [...new Set(["/", "/numbers", "/community-calls", "/newsletter", "/releases", "/roadmap", "/search", "/404", ...archivedPages])];
 // Old URLs that now live elsewhere: a static page that sends the browser on.
 const redirects = { "/software-features": "/software" };
 
