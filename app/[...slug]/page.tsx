@@ -41,6 +41,8 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
     "/journals": "Journals and Proceedings",
   };
   const route = findRoute(path);
+  // Unknown paths render not-found.tsx; vinext 1.4 takes their metadata from here, not from that file.
+  if (!indexTitles[path] && !route) return { title: "Page Not Found | The Dataverse Project" };
   const title = indexTitles[path] || route?.item.title || "Dataverse Project";
   return {
     title: `${title} — Dataverse Project`,

@@ -121,3 +121,12 @@ test("newsletter page renders from hand-editable Markdown and is linked from Com
   assert.ok(page.includes('href="/events">Back to Community</a>'));
   assert.ok(!page.includes("Story headline"));
 });
+
+test("unknown addresses get the Page Not Found title", async () => {
+  const response = await worker.fetch(new Request("http://localhost/no-such-page", { headers: { accept: "text/html" } }), {
+    ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) },
+  }, { waitUntil() {}, passThroughOnException() {} });
+  const html = await response.text();
+  assert.match(html, /<title>Page Not Found \| The Dataverse Project<\/title>/);
+  assert.ok(!html.includes("<title>Dataverse Project — Dataverse Project</title>"));
+});
