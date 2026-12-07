@@ -1,20 +1,24 @@
 # Community Calls
 
-On the first Tuesday of the month, the Dataverse Project hosts a Zoom call to discuss upcoming releases, contributions from the community, and other topics. All are welcome to attend!
+On the first Tuesday of most months, the Dataverse Project hosts a Zoom call to discuss upcoming releases, contributions from the community, and other topics. All are welcome to attend!
 
-Please see our [planning doc](https://docs.google.com/document/d/1B2wGMaLOPKDMIwXQt--RX-8g4KXLCRLL7nskKKbr4t8/edit?usp=sharing) for a preview of what might be ahead. If you would like to present something or lead a discussion, please get in touch via the [mailing list](https://groups.google.com/g/dataverse-community) or [chat](https://chat.dataverse.org/)! You're also welcome to help [organize](https://groups.google.com/g/dataverse-community/c/VhPf9WMVhKc/m/2h_lNa4ECgAJ) future calls.
-
-Community calls are listed in the Dataverse community [Google Calendar](https://calendar.google.com/calendar/embed?src=c_udn4tonm401kgjjre4jl4ja0cs%40group.calendar.google.com&ctz=America%2FNew_York). Most calls are recorded and available on [DataverseTV](https://dataverse.org/dataversetv).
+Most calls are recorded and available on [DataverseTV](https://dataverse.org/dataversetv).
 
 ## Upcoming calls
 
-- December 1, 2026, 10am Eastern ([see in your timezone](https://time.is/compare/10am_1_Dec_2026_in_Boston)): Katalina Toth on [Certify: Software for Replication Certification](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/Certify.20Replication.20Software.20Version.200.20is.20Live/near/637557644) ([agenda/notes](https://docs.google.com/document/d/1H0qGR_xtUvNjfO62pfXkOhM8GO7hZAMNJjJHF8lAcAc/edit?usp=sharing))
+- No call in January
+- February 2, 2027, 10am Eastern ([see in your timezone](https://time.is/compare/10am_2_Feb_2027_in_Boston)): TBD. [Agenda/notes](https://docs.google.com/document/d/1jyDbkZ0E2lMvzKI5yItqNq8ygGbrA5RPmRhlvomXpJc/edit?usp=sharing).
+- March 2, 2027, 10am Eastern ([see in your timezone](https://time.is/compare/10am_2_Mar_2027_in_Boston)): TBD.
 
-See the [Dataverse community calendar](https://calendar.google.com/calendar/embed?src=c_udn4tonm401kgjjre4jl4ja0cs%40group.calendar.google.com&ctz=America%2FNew_York) for the current schedule.
+You can subscribe to the [Dataverse community calendar](https://calendar.google.com/calendar/embed?src=c_udn4tonm401kgjjre4jl4ja0cs%40group.calendar.google.com&ctz=America%2FNew_York) for updates. Please see also our [planning doc](https://docs.google.com/document/d/1B2wGMaLOPKDMIwXQt--RX-8g4KXLCRLL7nskKKbr4t8/edit?usp=sharing) for what might be ahead.
 
 ## Join a call
 
 [Join on Zoom](https://harvard.zoom.us/j/98965964030) · Passcode: **community**
+
+## Speak or help organize
+
+If you would like to present something or lead a discussion, please get in touch via the [mailing list](https://groups.google.com/g/dataverse-community) or [chat](https://chat.dataverse.org/)! You're also welcome to help [organize](https://groups.google.com/g/dataverse-community/c/VhPf9WMVhKc/m/2h_lNa4ECgAJ) future calls. Please see also our [planning doc](https://docs.google.com/document/d/1B2wGMaLOPKDMIwXQt--RX-8g4KXLCRLL7nskKKbr4t8/edit?usp=sharing).
 
 ## Notes and recordings
 
