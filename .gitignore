@@ -42,3 +42,4 @@ yarn-error.log*
 /site-static/
 *.tsbuildinfo
 /.sites-runtime/
+.claude/launch.json
