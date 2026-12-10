@@ -1,5 +1,5 @@
 {
- "source": "https://github.com/IQSS/dataverse-installations (data/data.json), fetched 2026-10-13",
+ "source": "https://github.com/IQSS/dataverse-installations (data/data.json), fetched 2026-10-13; UaRD and UCB added 2026-12-10",
  "installations": [
   {
    "name": "Botswana Harvard Data",
@@ -730,6 +730,14 @@
    "launch_year": "2024"
   },
   {
+   "name": "UaRD — National Research Data Repository (Національний репозитарій дослідницьких даних)",
+   "country": "Ukraine",
+   "continent": "Europe",
+   "description": "",
+   "url": "https://uard.dntb.gov.ua/",
+   "launch_year": "2026"
+  },
+  {
    "name": "Abacus",
    "country": "Canada",
    "continent": "North America",
@@ -1200,6 +1208,14 @@
    "description": "El Repositorio de Datos Abiertos de Investigación de Uruguay (Redata) busca incentivar la publicación y reutilización de los resultados de datos de investigaciones nacionales de cualquier área o disciplina. Es un proyecto de la Agencia Nacional de Investigación e Innovación (ANII) de Uruguay y forma parte del Sistema Nacional de Repositorios Digitales Abiertos de ciencia y tecnología (SILO), una red de repositorios de acceso abierto interoperables, conformada por instituciones del sistema científico y tecnológico uruguayo, que promueve el acceso, la preservación y visibilidad de la producción nacional en ciencia y tecnología",
    "url": "https://redata.anii.org.uy/",
    "launch_year": "2024"
+  },
+  {
+   "name": "UCB Research Data Repository",
+   "country": "Bolivia",
+   "continent": "South America",
+   "description": "The UCB Research Data Repository is an institutional infrastructure designed to support the management, preservation, publication, and dissemination of research data produced by the Universidad Católica Boliviana \"San Pablo\". The repository is part of the university's strategy to strengthen its research ecosystem, promote open science, and encourage the adoption of FAIR data principles.",
+   "url": "https://dataverse.ucb.edu.bo/",
+   "launch_year": "2026"
   }
  ]
 }

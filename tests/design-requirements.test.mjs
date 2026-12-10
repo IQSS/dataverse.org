@@ -53,7 +53,7 @@ test("community calls render from hand-editable Markdown without losing the meet
     return response.text();
   };
   const community = await render("/events");
-  for (const href of ["/community-calls", "https://dataverse.zulipchat.com/", "https://groups.google.com/g/dataverse-dev", "/events/dataverse-community-meeting-2026"]) assert.ok(community.includes(`href="${href}"`));
+  for (const href of ["/community-calls", "https://dataverse.zulipchat.com/", "https://groups.google.com/g/dataverse-dev", "/events/dataverse-community-meeting-2026", "https://community.alumni.harvard.edu/give/51724705", "https://www.iq.harvard.edu/people/ceilyn-boyd", "https://gking.harvard.edu/contact/"]) assert.ok(community.includes(`href="${href}"`));
   assert.ok(!community.includes("<iframe"));
   const markdown = await read("content/community-calls.md");
   const calls = await render("/community-calls");
@@ -68,7 +68,8 @@ test("community calls render from hand-editable Markdown without losing the meet
   for (const label of ["SHARE", "PRESERVE", "CITE", "DISCOVER"]) assert.match(home, new RegExp(`<a href="[^"]+">${label}</a>`));
   const explore = await render("/explore");
   assert.ok(explore.includes("<h3>Installations Around the World</h3>"));
-  assert.ok(explore.replaceAll("<!-- -->", "").includes("All 150 Installations"));
+  assert.ok(explore.replaceAll("<!-- -->", "").includes("All 152 Installations"));
+  assert.ok(explore.includes('<p class="installation-map-count">152 Installations Worldwide</p>'));
   assert.ok(!explore.includes("naturalearthdata.com"));
 });
 

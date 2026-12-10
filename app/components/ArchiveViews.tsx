@@ -2,6 +2,7 @@ import Markdown from "react-markdown";
 import ArchiveIndex, { type ArchiveIndexItem } from "./ArchiveIndex";
 import { ArchiveShell } from "./SiteChrome";
 import CommunityConnections from "./CommunityConnections";
+import HowToContribute from "./HowToContribute";
 import ZulipLatest from "./ZulipLatest";
 import AboutContent from "./AboutContent";
 import InstitutionBanner from "./InstitutionBanner";
@@ -225,6 +226,7 @@ export function EventIndexPage() {
         description="Community calls, conversations, and annual Dataverse Community Meetings."
       />
       <CommunityConnections />
+      <HowToContribute />
       <ZulipLatest />
       <section className="community-meetings" aria-labelledby="community-meetings-heading">
       <h2 id="community-meetings-heading">Community Meetings</h2>

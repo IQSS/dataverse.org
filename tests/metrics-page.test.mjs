@@ -49,14 +49,14 @@ test("headline links reach rendered, sourced explanations", async () => {
   assert.ok(!page.includes("knowledge graph"));
 });
 
-test("installation figure covers each of the map's 150 entries once", async () => {
+test("installation figure covers each of the map's 152 entries once", async () => {
   const map = JSON.parse(await readFile(new URL("../data/installation-map.json", import.meta.url), "utf8"));
-  assert.equal(map.installations.length, 150);
+  assert.equal(map.installations.length, 152);
   const counts = {};
   for (const installation of map.installations) counts[installation.country] = (counts[installation.country] || 0) + 1;
   const values = Object.values(counts).sort((a, b) => b - a);
   assert.deepEqual(values.slice(0, 6), [21, 15, 14, 14, 9, 7]);
-  assert.equal(values.slice(6).reduce((sum, n) => sum + n, 0), 70);
+  assert.equal(values.slice(6).reduce((sum, n) => sum + n, 0), 72);
 });
 
 test("every installation dot links to its own repository", async () => {

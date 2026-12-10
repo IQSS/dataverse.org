@@ -189,6 +189,8 @@ footer > div:last-child { flex-wrap: wrap; }
 .map-panel-heading a, .map-credit, .ecosystem-context a, .collection-grid a, .source-links a { font-size: 14px; }
 .installation-map-container { display: block; position: relative; padding: 24px 16px; }
 .installation-map { display: block; width: 100%; height: auto; }
+.installation-map-count { position: absolute; top: 16px; right: 16px; margin: 0; padding: 8px 14px; border: 1px solid var(--dv-border); border-radius: 10px; background: #fff; font-size: 15px; font-weight: 600; line-height: 1.3; }
+@media (max-width: 700px) { .installation-map-count { position: static; width: fit-content; margin: 0 0 12px auto; } }
 .map-land { fill: var(--dv-orange-soft); stroke: #dab49f; stroke-width: .65; }
 .map-locations { fill: var(--dv-orange); stroke: #fff; stroke-width: 1; }
 .map-repository-link { cursor: pointer; }
@@ -241,6 +243,10 @@ footer > div:last-child { flex-wrap: wrap; }
 .integration-note { font-size: 12px; color: #595959; text-align: center; }
 .community-connections { padding: 40px var(--content-gutter); }
 .community-connections h2, .community-meetings > h2 { font-size: 32px; line-height: 1.2; margin: 0 0 24px; }
+.contribute-list { columns: 2; column-gap: 48px; margin: 0; padding-left: 22px; list-style: disc; font-size: 18px; line-height: 1.6; }
+.contribute-list li { break-inside: avoid; margin-bottom: 10px; }
+.contribute-list a { font-weight: 600; color: var(--dv-orange-ink); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 700px) { .contribute-list { columns: 1; } }
 .community-connection-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .community-connection-grid article { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; border: 1px solid var(--dv-border); border-radius: 22px; background: var(--dv-orange-soft); box-shadow: var(--mcm-shadow); }
 .community-connection-grid h3 { font-size: 26px; line-height: 1.2; margin: 0 0 12px; }

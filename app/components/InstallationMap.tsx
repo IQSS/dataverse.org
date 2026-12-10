@@ -41,6 +41,7 @@ export default function InstallationMap({ hideDirectory = false }: { hideDirecto
     <div className="map-panel-heading"><h3>Installations Around the World</h3><a href="/explore#explore-list-heading">Full list of installations</a></div>
     <p className="sr-only" id="installation-map-description">{mapSummary()}</p>
     <div className="installation-map-container">
+      <p className="installation-map-count">{`${map.installations.length} Installations Worldwide`}</p>
       <svg className="installation-map" viewBox="0 0 1000 440" role="group" aria-labelledby="installation-map-title" aria-describedby="installation-map-description">
         <title id="installation-map-title">Dataverse installations around the world</title>
         <g className="map-land" aria-hidden="true">{map.paths.map((path, index) => <path d={path} key={index}/>)}</g>
