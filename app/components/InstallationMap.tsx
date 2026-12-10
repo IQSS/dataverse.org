@@ -38,7 +38,7 @@ function mapSummary() {
 
 export default function InstallationMap({ hideDirectory = false }: { hideDirectory?: boolean }) {
   return <div className="ecosystem-map-panel">
-    <div className="map-panel-heading"><h3>{`${map.installations.length} Installations Around the World`}</h3><a href="/explore#explore-list-heading">Full list of installations</a></div>
+    <div className="map-panel-heading"><h3>Installations Around the World</h3><a href="/explore#explore-list-heading">Full list of installations</a></div>
     <p className="sr-only" id="installation-map-description">{mapSummary()}</p>
     <div className="installation-map-container">
       <svg className="installation-map" viewBox="0 0 1000 440" role="group" aria-labelledby="installation-map-title" aria-describedby="installation-map-description">
