@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
     "/blog": "Blog",
     "/presentations": "Presentations",
     "/publications": "Publications",
-    "/events": "Community",
+    "/events": "Contribute",
     "/reports": "Reports",
     "/journals": "Journals and Proceedings",
   };

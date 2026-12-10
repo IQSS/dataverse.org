@@ -55,6 +55,8 @@ test("community calls render from hand-editable Markdown without losing the meet
   const community = await render("/events");
   for (const href of ["/community-calls", "https://dataverse.zulipchat.com/", "https://groups.google.com/g/dataverse-dev", "/events/dataverse-community-meeting-2026", "https://community.alumni.harvard.edu/give/51724705", "https://www.iq.harvard.edu/people/ceilyn-boyd", "https://gking.harvard.edu/contact/"]) assert.ok(community.includes(`href="${href}"`));
   assert.ok(!community.includes("<iframe"));
+  assert.ok(community.includes('<a href="/events">Contribute</a>'));
+  assert.ok(community.indexOf('id="contribute"') < community.indexOf('id="community-connections-heading"'));
   const markdown = await read("content/community-calls.md");
   const calls = await render("/community-calls");
   assert.ok(markdown.startsWith("# Community Calls"));
@@ -119,7 +121,7 @@ test("newsletter page renders from hand-editable Markdown and is linked from Com
   assert.ok(markdown.includes("# Newsletter"));
   assert.ok(page.includes("<h1>Newsletter</h1>"));
   assert.ok(page.includes('href="#main-content">Skip to main content</a>'));
-  assert.ok(page.includes('href="/events">Back to Community</a>'));
+  assert.ok(page.includes('href="/events">Back to Contribute</a>'));
   assert.ok(!page.includes("Story headline"));
 });
 

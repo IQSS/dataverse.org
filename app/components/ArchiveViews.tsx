@@ -222,11 +222,11 @@ export function EventIndexPage() {
     <ArchiveShell>
       <ArchiveHero
         eyebrow="Dataverse Project community"
-        title="Community"
+        title="Contribute"
         description="Community calls, conversations, and annual Dataverse Community Meetings."
       />
-      <CommunityConnections />
       <HowToContribute />
+      <CommunityConnections />
       <ZulipLatest />
       <section className="community-meetings" aria-labelledby="community-meetings-heading">
       <h2 id="community-meetings-heading">Community Meetings</h2>

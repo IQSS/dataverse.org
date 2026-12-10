@@ -8,7 +8,7 @@ export function ArchiveHeader() {
       </a>
       <nav aria-label="Main navigation">
         <a href="/about">About</a>
-        <a href="/events">Community</a>
+        <a href="/events">Contribute</a>
         <a href="/best-practices/data-citation">Best Practices</a>
         <a href="/use-cases">Use Cases</a>
         <a href="/software">Software</a>

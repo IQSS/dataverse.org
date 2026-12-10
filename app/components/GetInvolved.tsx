@@ -14,7 +14,7 @@ export default function GetInvolved() {
     <div className="working-groups">
       <div><h4>Working Groups</h4><p>Run by the Global Dataverse Community Consortium (GDCC), the body through which installations coordinate. Anyone may join a group; no membership or fee is required.</p></div>
       <ul>{workingGroups.map(group => <li key={group}>{group}</li>)}</ul>
-      <a className="working-group-source" href="/events">Community Page: Calls, Meetings, and How to Join</a>
+      <a className="working-group-source" href="/events">Contribute Page: Calls, Meetings, and How to Join</a>
     </div>
   </section>;
 }
