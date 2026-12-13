@@ -21,13 +21,11 @@ export const metadata: Metadata = {
   title: "Dataverse Project — Open Research, Connected",
   description: "The open-source infrastructure connecting research data across a global community.",
   openGraph: {
-    title: "Dataverse Project — Open Research, Connected",
     description: "One open-source project. A world of research data repositories.",
     images: ["/og.png"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dataverse Project — Open Research, Connected",
     description: "One open-source project. A world of research data repositories.",
     images: ["/og.png"],
   },
