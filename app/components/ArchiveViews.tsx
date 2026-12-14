@@ -4,6 +4,7 @@ import { ArchiveShell } from "./SiteChrome";
 import CommunityConnections from "./CommunityConnections";
 import HowToContribute from "./HowToContribute";
 import ZulipLatest from "./ZulipLatest";
+import meetingTopics from "../../data/community-meeting-zulip.json";
 import AboutContent from "./AboutContent";
 import InstitutionBanner from "./InstitutionBanner";
 import InstallationMap from "./InstallationMap";
@@ -288,8 +289,10 @@ export function CitationDetailPage({
 }
 
 export function EventDetailPage({ item }: { item: EventRecord }) {
+  const topic = (meetingTopics.topics as Record<string, { name: string; href: string }>)[item.title];
+  const links = [...(item.href ? [{ text: "Visit event website", href: item.href }] : []), ...(topic ? [{ text: `Chat about it on Zulip: ${topic.name}`, href: topic.href }] : [])];
   return (
-    <DetailLayout category="Community event" title={item.title} links={item.href ? [{ text: "Visit event website", href: item.href }] : []}>
+    <DetailLayout category="Community event" title={item.title} links={links}>
       <TextContent text={item.description} />
     </DetailLayout>
   );
