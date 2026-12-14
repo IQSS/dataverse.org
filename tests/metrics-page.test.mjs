@@ -49,24 +49,26 @@ test("headline links reach rendered, sourced explanations", async () => {
   assert.ok(!page.includes("knowledge graph"));
 });
 
-test("installation figure covers each of the map's 152 entries once", async () => {
-  const map = JSON.parse(await readFile(new URL("../data/installation-map.json", import.meta.url), "utf8"));
-  assert.equal(map.installations.length, 152);
+const { installations } = JSON.parse(await readFile(new URL("../data/installations.json", import.meta.url), "utf8"));
+
+test("installation figure counts each registry entry once", async () => {
+  const page = (await render("/numbers")).replace(/<!-- -->/g, "");
   const counts = {};
-  for (const installation of map.installations) counts[installation.country] = (counts[installation.country] || 0) + 1;
+  for (const installation of installations) counts[installation.country] = (counts[installation.country] || 0) + 1;
   const values = Object.values(counts).sort((a, b) => b - a);
-  assert.deepEqual(values.slice(0, 6), [21, 15, 14, 14, 9, 7]);
-  assert.equal(values.slice(6).reduce((sum, n) => sum + n, 0), 72);
+  const bars = [...page.matchAll(/<div class="evidence-bar[^"]*"><div><span>[^<]+<\/span><b>([\d,]+)<\/b>/g)].map(match => Number(match[1].replace(/,/g, "")));
+  assert.deepEqual(bars.slice(0, 7), [...values.slice(0, 6), values.slice(6).reduce((sum, n) => sum + n, 0)]);
+  assert.ok(page.includes(`the bars sum to ${installations.length}`));
 });
 
-test("every installation dot links to its own repository", async () => {
-  const map = JSON.parse(await readFile(new URL("../data/installation-map.json", import.meta.url), "utf8"));
+test("every installation dot links to its own repository at its registry coordinates", async () => {
   const home = await render("/explore");
-  const links = [...home.matchAll(/<a\b[^>]*class="map-repository-link"[^>]*>/g)].map(match => match[0]);
-  assert.equal(links.length, map.installations.length);
-  for (const [index, installation] of map.installations.entries()) {
-    assert.equal(new URL(installation.url).protocol, "https:");
-    assert.ok(links[index].includes(`href="${installation.url}"`));
+  const links = [...home.matchAll(/<a\b[^>]*class="map-repository-link"[^>]*>\s*<circle[^>]*>/g)].map(match => match[0]);
+  assert.equal(links.length, installations.length);
+  for (const [index, installation] of installations.entries()) {
+    assert.ok(links[index].includes(`href="https://${installation.hostname.replace(/\/+$/, "")}/"`));
+    assert.ok(links[index].includes(`cx="${+((installation.lng + 180) / 360 * 1000).toFixed(2)}"`));
+    assert.ok(links[index].includes(`cy="${+((85 - installation.lat) * 440 / 145).toFixed(2)}"`));
     assert.ok(links[index].includes('target="_blank"'));
     assert.ok(links[index].includes('rel="noopener noreferrer"'));
     assert.ok(links[index].includes('aria-label="'));

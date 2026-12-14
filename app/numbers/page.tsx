@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { ArchiveShell } from "../components/SiteChrome";
 import InstallationMap from "../components/InstallationMap";
-import map from "../../data/installation-map.json";
+import Bar from "../components/EvidenceBar";
+import { InstallationCountries } from "../components/LiveInstallations";
 import { headlineMetrics as metrics, formatMetric as number } from "../../data/headline-metrics";
 import "./numbers.css";
 
@@ -10,12 +11,6 @@ export const metadata: Metadata = {
   description: "How Dataverse installation, dataset, and citation totals are counted, with figures, sources, and coverage notes.",
 };
 
-const countryCounts = Object.entries(map.installations.reduce<Record<string, number>>((counts, installation) => {
-  counts[installation.country] = (counts[installation.country] || 0) + 1;
-  return counts;
-}, {})).sort((a, b) => b[1] - a[1]);
-const leadingCountries = countryCounts.slice(0, 6);
-const remainingCountries = countryCounts.slice(6).reduce((sum, [, count]) => sum + count, 0);
 const metricLinks = [
   { id: "installations", label: "Installations", value: metrics.installations },
   { id: "scholarly-citations", label: "Scholarly Citations", value: number(metrics.scholarlyCitations) },
@@ -24,13 +19,6 @@ const metricLinks = [
   { id: "harvard-datasets", label: "Harvard Datasets", value: number(metrics.harvardDatasets) },
   { id: "usage", label: "Unique Views by People", value: number(metrics.harvardUniqueViewsPeople) },
 ];
-
-function Bar({ label, value, max, muted = false }: { label: string; value: number; max: number; muted?: boolean }) {
-  return <div className={`evidence-bar${muted ? " evidence-bar-muted" : ""}`}>
-    <div><span>{label}</span><b>{number(value)}</b></div>
-    <div className="evidence-bar-track" aria-hidden="true"><span style={{ width: `${value / max * 100}%` }} /></div>
-  </div>;
-}
 
 function Steps({ items }: { items: { title: string; text: string }[] }) {
   return <ol className="counting-steps">{items.map(item => <li key={item.title}><h3>{item.title}</h3><p>{item.text}</p></li>)}</ol>;
@@ -71,8 +59,7 @@ export default function NumbersPage() {
       </section>
 
       <section className="number-section" id="installations" aria-labelledby="installations-title">
-        <div className="number-overview"><div><p className="section-kicker">THE GLOBAL COMMUNITY</p><h2 id="installations-title">Dataverse Installations</h2><strong className="number-total">{metrics.installations}</strong><p>An installation is an independently operated Dataverse repository. It is not a collection, a dataset, or a server within an installation.</p><p>The registry extract used for this site’s map contains {map.installations.length} installation entries. The headline retains the project’s “150+” wording; the map is not a continuously updated census.</p><div className="evidence-sources"><a href="https://github.com/IQSS/dataverse-installations">Community Registry</a><a href={map.sources.installations}>Registry Data</a></div></div>
-          <figure className="number-figure"><h3>Where Installations Are Based</h3>{leadingCountries.map(([country, count]) => <Bar key={country} label={country === "USA" ? "United States" : country} value={count} max={Math.max(remainingCountries, ...leadingCountries.map(([, count]) => count))} />)}<Bar label="Other countries and territories" value={remainingCountries} max={Math.max(remainingCountries, ...leadingCountries.map(([, count]) => count))} muted /><figcaption>Entries grouped by the registry’s country or territory field. Every entry in this site’s map contributes once; the bars sum to {map.installations.length}.</figcaption></figure>
+        <div className="number-overview"><InstallationCountries intro={<><p className="section-kicker">THE GLOBAL COMMUNITY</p><h2 id="installations-title">Dataverse Installations</h2><strong className="number-total">{metrics.installations}</strong><p>An installation is an independently operated Dataverse repository. It is not a collection, a dataset, or a server within an installation.</p></>} />
         </div>
         <InstallationMap />
         <div className="number-notes"><div><h3>Counting Rule</h3><p>Count repository entries in the community-maintained registry. Several installations in one country are separate entries; collections within a repository do not increase the installation count.</p></div><div><h3>Coverage Limit</h3><p>A registry entry does not by itself confirm current availability or whether a repository’s metrics service responds. The installation count and the number of repositories contributing dataset totals are different measures.</p></div></div>

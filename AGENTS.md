@@ -69,7 +69,12 @@ need separate authorization.
 - Featured journals, institutions, integrations, partners: `app/components/*Banner.tsx`, with
   logo provenance in `data/*-logo-sources.md`. Any new logo needs a row there: original source
   URL, local file, and the relationship it identifies. Never recolour or redraw an official mark.
-- Installation map: `data/installation-map.json`, from the IQSS/dataverse-installations registry.
+- Installations (map, count, /explore list, /numbers country figure): read in the visitor's
+  browser from https://iqss.github.io/dataverse-installations/data/data.json (CORS open) through
+  `useInstallations` in `app/installations.ts`, so a newly listed installation appears without a
+  rebuild. `data/installations.json` is the snapshot that renders first, serves visitors without
+  JavaScript and feeds the site search; refresh it with `npm run refresh-installations`.
+  `data/installation-map.json` holds only the land outlines.
 - Use cases: `data/use-cases.ts` (titles, audiences, summaries, images, citations) plus the
   Markdown bodies in `content/use-cases/<slug>.md` and images in `public/use-cases/<slug>/images/`,
   copied from https://github.com/IQSS/dataverse-use-cases with image paths rewritten and HTML

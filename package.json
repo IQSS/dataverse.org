@@ -12,6 +12,7 @@
     "test": "npm run build && node --import ./scripts/node-cloudflare-shim.mjs --test tests/*.test.mjs",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "export": "node scripts/export-static.mjs --out site-static",
+    "refresh-installations": "node scripts/refresh-installations.mjs",
     "test:only": "node --import ./scripts/node-cloudflare-shim.mjs --test tests/*.test.mjs"
   },
   "dependencies": {

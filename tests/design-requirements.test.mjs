@@ -70,8 +70,9 @@ test("community calls render from hand-editable Markdown without losing the meet
   for (const label of ["SHARE", "PRESERVE", "CITE", "DISCOVER"]) assert.match(home, new RegExp(`<a href="[^"]+">${label}</a>`));
   const explore = await render("/explore");
   assert.ok(explore.includes("<h3>Installations Around the World</h3>"));
-  assert.ok(explore.replaceAll("<!-- -->", "").includes("All 152 Installations"));
-  assert.ok(explore.includes('<p class="installation-map-count">152 Installations Worldwide</p>'));
+  const { installations } = JSON.parse(await readFile(new URL("../data/installations.json", import.meta.url), "utf8"));
+  assert.ok(explore.replaceAll("<!-- -->", "").includes(`All ${installations.length} Installations`));
+  assert.ok(explore.includes(`<p class="installation-map-count">${installations.length} Installations Worldwide</p>`));
   assert.ok(!explore.includes("naturalearthdata.com"));
 });
 

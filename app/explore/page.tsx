@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ArchiveShell } from "../components/SiteChrome";
 import InstallationMap from "../components/InstallationMap";
 import InstitutionBanner from "../components/InstitutionBanner";
-import registry from "../../data/installations.json";
+import { InstallationCount, InstallationList } from "../components/LiveInstallations";
 import { headlineMetrics as metrics, formatMetric as number } from "../../data/headline-metrics";
 import "./explore.css";
 
@@ -11,11 +11,7 @@ export const metadata: Metadata = {
   description: "Harvard Dataverse, the founding repository, and the 150+ independently run Dataverse installations around the world: map, spotlight, and the full list.",
 };
 
-const continents = ["North America", "South America", "Europe", "Africa", "Asia", "Australia"];
-
 export default function ExplorePage() {
-  const byContinent = continents.map((continent) => ({ continent, items: registry.installations.filter((item) => item.continent === continent) })).filter((group) => group.items.length);
-  const other = registry.installations.filter((item) => !continents.includes(item.continent));
   return <ArchiveShell>
     <article className="archive-detail explore-page">
       <header className="archive-detail-head"><p>Dataverse Project</p><h1>Explore the Dataverse</h1></header>
@@ -36,7 +32,7 @@ export default function ExplorePage() {
 
       <section className="explore-network" aria-labelledby="explore-network-heading">
         <p className="section-kicker">THE NETWORK</p>
-        <h2 id="explore-network-heading">{registry.installations.length} Installations, Three Ways</h2>
+        <h2 id="explore-network-heading"><InstallationCount /> Installations, Three Ways</h2>
         <p className="explore-lede">Every repository below runs the same open-source software and protocols, is governed by its own institution, and is listed in the community registry. First the map, then a spotlight on a few, then all of them.</p>
       </section>
 
@@ -45,12 +41,8 @@ export default function ExplorePage() {
       <InstitutionBanner embedded explore />
 
       <section className="explore-list" aria-labelledby="explore-list-heading">
-        <div className="audience-banner-heading"><div><h2 id="explore-list-heading">All {registry.installations.length} Installations</h2><p>Grouped by continent, each with its own purpose in its own words. Every link goes to the repository itself.</p></div></div>
-        {[...byContinent, ...(other.length ? [{ continent: "Elsewhere", items: other }] : [])].map((group) => <div key={group.continent} className="explore-group">
-          <h3>{group.continent} <span>{group.items.length}</span></h3>
-          <ul className="institution-grid explore-grid">{group.items.map((item) => <li key={item.url}><a href={item.url}><span>{item.country}{item.launch_year ? ` · since ${item.launch_year}` : ""}</span><strong>{item.name}</strong>{item.description && <span className="explore-description">{item.description}</span>}</a></li>)}</ul>
-        </div>)}
-        <p className="explore-source">Registry: the community-maintained list of Dataverse installations, refreshed with the site. Installations join by asking to be listed; see <a href="/contact">Contact</a>.</p>
+        <InstallationList />
+        <p className="explore-source">Registry: the community-maintained list of Dataverse installations, read each time this page loads. Installations join by asking to be listed; see <a href="/contact">Contact</a>.</p>
       </section>
     </article>
   </ArchiveShell>;
