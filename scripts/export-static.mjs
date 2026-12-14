@@ -22,7 +22,7 @@ const archive = JSON.parse(await readFile(new URL("../data/archive.json", import
 const archivedPages = archive.pages.map((page) => new URL(page.url).pathname.replace(/\/+$/, "") || "/");
 const seeds = [...new Set(["/", "/numbers", "/community-calls", "/newsletter", "/releases", "/roadmap", "/search", "/404", ...archivedPages])];
 // Old URLs that now live elsewhere: a static page that sends the browser on.
-const redirects = { "/software-features": "/software" };
+const redirects = { "/software-features": "/software", "/community": "/events" };
 
 const workerUrl = pathToFileURL(join(process.cwd(), "dist/server/index.js"));
 workerUrl.searchParams.set("export", String(Date.now()));
