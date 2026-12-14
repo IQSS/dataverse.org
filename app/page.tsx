@@ -53,7 +53,7 @@ export default function Home() {
       <div className="harvard-facts" role="group" aria-label="Harvard Dataverse in numbers">
         <div><b>{number(metrics.harvardDatasets)}</b><span>published datasets</span></div>
         <div><b>{number(metrics.harvardDepositCitations)}</b><span>scholarly citations to data deposited by Harvard researchers</span></div>
-        <div><b>{number(metrics.harvardUniqueDownloadsPeople)}</b><span>unique downloads by people since 2020</span></div>
+        <div><b>{number(metrics.harvardUniqueDownloadsPeople)}</b><span>unique downloads by researchers since 2020</span></div>
         <a className="metric-method-link" href="/numbers">Source / details</a>
       </div>
     </section>
