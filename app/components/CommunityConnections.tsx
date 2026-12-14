@@ -3,6 +3,11 @@ export default function CommunityConnections() {
     <h2 id="community-connections-heading">Dataverse Project Community</h2>
     <div className="community-connection-grid">
       <article>
+        <h3>Global Dataverse Community Consortium</h3>
+        <p>The Global Dataverse Community Consortium (GDCC) is dedicated to providing international organization to existing Dataverse community efforts, and provides a collaborative venue for institutions to leverage economies of scale in support of Dataverse repositories around the world.</p>
+        <a href="https://www.gdcc.io/">Visit the GDCC website <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
         <h3>Community Calls</h3>
         <p>On the first Tuesday of the month, the Dataverse Project hosts a Zoom call to discuss upcoming releases, contributions from the community, and other topics. All are welcome to attend!</p>
         <a href="/community-calls">Calls, notes and recordings <span aria-hidden="true">→</span></a>
