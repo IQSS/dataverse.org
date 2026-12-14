@@ -42,13 +42,15 @@ export default function MapTooltip() {
     const hideSoon = () => { clearTimeout(hideTimer); hideTimer = window.setTimeout(hide, 180); };
 
     const onOver = (event: PointerEvent) => { if (event.pointerType !== "touch") { const dot = dotOf(event); if (dot) show(dot); } };
-    const onOut = (event: PointerEvent) => { if (dotOf(event)) hideSoon(); };
+    // A focused dot keeps its card: a re-centring map slides dots under a resting pointer.
+    const onOut = (event: PointerEvent) => { if (dotOf(event) && document.activeElement !== current) hideSoon(); };
     const onDown = (event: PointerEvent) => { touch = event.pointerType === "touch"; };
     const onClick = (event: MouseEvent) => {
       const dot = dotOf(event);
       if (dot && touch && current !== dot) { event.preventDefault(); show(dot); }
     };
-    const onFocus = (event: FocusEvent) => { const dot = dotOf(event); if (dot) show(dot); };
+    // Next frame: a zoomed map first re-centres on a dot reached by Tab (LiveInstallations).
+    const onFocus = (event: FocusEvent) => { const dot = dotOf(event); if (dot) requestAnimationFrame(() => show(dot)); };
     const onKey = (event: KeyboardEvent) => { if (event.key === "Escape") hide(); };
 
     box.addEventListener("pointerover", onOver);

@@ -192,6 +192,17 @@ footer > div:last-child { flex-wrap: wrap; }
 .installation-map-count { position: absolute; top: 16px; right: 16px; margin: 0; padding: 8px 14px; border: 1px solid var(--dv-border); border-radius: 10px; background: #fff; font-size: 15px; font-weight: 600; line-height: 1.3; }
 @media (max-width: 700px) { .installation-map-count { position: static; width: fit-content; margin: 0 0 12px auto; } }
 .map-land { fill: var(--dv-orange-soft); stroke: #dab49f; stroke-width: .65; }
+.installation-map.zoomed :is(.map-land path, .map-locations circle) { vector-effect: non-scaling-stroke; }
+.installation-map.zoomed { cursor: grab; touch-action: none; }
+.installation-map.zoomed:active { cursor: grabbing; }
+.map-zoom { position: absolute; top: 16px; left: 16px; z-index: 1; display: flex; gap: 6px; }
+.map-zoom button { min-width: 36px; height: 36px; padding: 0 10px; border: 1px solid var(--dv-orange); border-radius: 10px; background: #fff; color: #A84A1D; font: 700 18px/1 var(--font-montserrat), Montserrat, sans-serif; cursor: pointer; }
+.map-zoom .map-zoom-reset { font-size: 14px; }
+.map-zoom button:hover:not(:disabled) { background: var(--dv-orange-soft); }
+.map-zoom button:focus-visible { outline: 3px solid var(--dv-orange); outline-offset: 2px; }
+:root .installation-map .map-repository-link:focus-visible { outline-width: calc(3px / var(--map-zoom, 1)); outline-offset: calc(4px / var(--map-zoom, 1)); }
+.map-zoom button:disabled { border-color: var(--dv-border); color: #767676; cursor: default; }
+@media (max-width: 700px) { .map-zoom { position: static; margin: 0 0 8px; } }
 .map-locations { fill: var(--dv-orange); stroke: #fff; stroke-width: 1; }
 .map-repository-link { cursor: pointer; }
 .map-location-halo { fill: none; stroke: var(--dv-orange); stroke-width: 1.5; opacity: 0; pointer-events: all; }

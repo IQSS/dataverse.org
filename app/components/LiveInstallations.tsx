@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useRef, useState, type CSSProperties, type FocusEvent, type PointerEvent, type ReactNode } from "react";
 import counts from "../../data/installation-metrics.json";
 import { registryUrl, useInstallations, type Installation } from "../installations";
 import Bar from "./EvidenceBar";
@@ -39,18 +39,72 @@ function mapSummary(installations: Installation[]) {
   return `World map showing the locations of ${installations.length} Dataverse installations in ${countries} countries: ${regions}. Each location is a dot that links to its repository and opens in a new tab. Where dots overlap, use Tab to reach each repository.`;
 }
 
+// Zoom (#103): the map is 1000 × 440; zooming shrinks the viewBox, dots keep their on-screen size.
+const W = 1000, H = 440, MAX_ZOOM = 8;
+type View = { x: number; y: number; zoom: number };
+const fit = ({ x, y, zoom }: View): View => {
+  zoom = Math.min(Math.max(zoom, 1), MAX_ZOOM);
+  return { zoom, x: Math.min(Math.max(x, 0), W - W / zoom), y: Math.min(Math.max(y, 0), H - H / zoom) };
+};
+
 export function InstallationDots({ land, hideDirectory }: { land: ReactNode; hideDirectory: boolean }) {
   const installations = useInstallations();
+  const [view, setView] = useState<View>({ x: 0, y: 0, zoom: 1 });
+  const svg = useRef<SVGSVGElement>(null);
+  const drag = useRef<{ px: number; py: number; x: number; y: number; moved: boolean } | null>(null);
+  const moved = useRef(false);
+  const w = W / view.zoom, h = H / view.zoom;
+
+  // Zoom by a factor, keeping the map point (cx, cy) where it is on screen.
+  const zoomAt = (factor: number, cx = view.x + w / 2, cy = view.y + h / 2) => setView((v) => {
+    const zoom = Math.min(Math.max(v.zoom * factor, 1), MAX_ZOOM);
+    return fit({ zoom, x: cx - (cx - v.x) * v.zoom / zoom, y: cy - (cy - v.y) * v.zoom / zoom });
+  });
+  const toMap = (event: { clientX: number; clientY: number }) => {
+    const point = new DOMPoint(event.clientX, event.clientY).matrixTransform(svg.current!.getScreenCTM()!.inverse());
+    return [point.x, point.y];
+  };
+
+  const onPointerDown = (event: PointerEvent<SVGSVGElement>) => {
+    moved.current = false;
+    if (view.zoom > 1 && event.button === 0) drag.current = { px: event.clientX, py: event.clientY, x: view.x, y: view.y, moved: false };
+  };
+  const onPointerMove = (event: PointerEvent<SVGSVGElement>) => {
+    const d = drag.current;
+    if (!d) return;
+    const dx = event.clientX - d.px, dy = event.clientY - d.py;
+    if (!d.moved && Math.hypot(dx, dy) < 4) return;
+    if (!d.moved) { d.moved = moved.current = true; event.currentTarget.setPointerCapture(event.pointerId); }
+    const scale = event.currentTarget.getScreenCTM()!.a; // screen pixels per map unit
+    setView(fit({ zoom: view.zoom, x: d.x - dx / scale, y: d.y - dy / scale }));
+  };
+  const endDrag = () => { drag.current = null; };
+  // A dot tabbed to outside the zoomed view: centre the map on it.
+  const onFocus = (event: FocusEvent<SVGSVGElement>) => {
+    const dot = (event.target as Element).querySelector?.(".map-location-dot");
+    if (!dot || view.zoom === 1) return;
+    const cx = Number(dot.getAttribute("cx")), cy = Number(dot.getAttribute("cy"));
+    if (cx < view.x || cx > view.x + w || cy < view.y || cy > view.y + h) setView(fit({ zoom: view.zoom, x: cx - w / 2, y: cy - h / 2 }));
+  };
+
   return <>
     <p className="sr-only" id="installation-map-description">{mapSummary(installations)}</p>
     <div className="installation-map-container">
       <p className="installation-map-count">{`${installations.length} Installations Worldwide`}</p>
-      <svg className="installation-map" viewBox="0 0 1000 440" role="group" aria-labelledby="installation-map-title" aria-describedby="installation-map-description">
+      <div className="map-zoom" role="group" aria-label="Map zoom">
+        <button type="button" onClick={() => zoomAt(2)} disabled={view.zoom >= MAX_ZOOM} aria-label="Zoom in">+</button>
+        <button type="button" onClick={() => zoomAt(0.5)} disabled={view.zoom <= 1} aria-label="Zoom out">−</button>
+        {view.zoom > 1 && <button type="button" className="map-zoom-reset" onClick={() => setView({ x: 0, y: 0, zoom: 1 })}>Reset</button>}
+      </div>
+      <svg ref={svg} className={`installation-map${view.zoom > 1 ? " zoomed" : ""}`} viewBox={`${view.x} ${view.y} ${w} ${h}`} style={{ "--map-zoom": view.zoom } as CSSProperties} role="group" aria-labelledby="installation-map-title" aria-describedby="installation-map-description"
+        onMouseDown={(event) => { if (event.detail > 1) event.preventDefault(); }} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={endDrag} onPointerCancel={endDrag} onFocus={onFocus}
+        onClickCapture={(event) => { if (moved.current) { event.preventDefault(); event.stopPropagation(); moved.current = false; } }}
+        onDoubleClick={(event) => { if (!(event.target as Element).closest(".map-repository-link")) { const [cx, cy] = toMap(event); zoomAt(2, cx, cy); } }}>
         <title id="installation-map-title">Dataverse installations around the world</title>
         {land}
         <g className="map-locations">{installations.map((item) => <a className="map-repository-link" key={item.url} href={item.url} target="_blank" rel="noopener noreferrer" data-name={item.name} data-meta={`${item.country}${since(item)}`} data-desc={blurb(item.description)} data-stats={stats(item.url)} aria-label={`${item.name} — ${item.country}${item.launch_year ? `, since ${item.launch_year}` : ""} (opens in a new tab)`}>
-          <circle className="map-location-halo" cx={item.point[0]} cy={item.point[1]} r="7" aria-hidden="true"/>
-          <circle className="map-location-dot" cx={item.point[0]} cy={item.point[1]} r="4"/>
+          <circle className="map-location-halo" cx={item.point[0]} cy={item.point[1]} r={7 / view.zoom} aria-hidden="true"/>
+          <circle className="map-location-dot" cx={item.point[0]} cy={item.point[1]} r={4 / view.zoom}/>
         </a>)}</g>
       </svg>
       <MapTooltip />
