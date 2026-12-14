@@ -13,6 +13,7 @@ import "./node-cloudflare-shim.mjs"; // must run before the worker is imported
 import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { dirname, extname, join } from "node:path";
 import { pathToFileURL } from "node:url";
+import { staticRequest } from "./static-request.mjs";
 
 const args = Object.fromEntries(process.argv.slice(2).map((a, i, all) => a.startsWith("--") ? [a.slice(2), all[i + 1] !== undefined && !all[i + 1].startsWith("--") ? all[i + 1] : "true"] : []).filter(Boolean));
 const out = args.out || "site-static";
@@ -30,7 +31,7 @@ const env = { ASSETS: { fetch: async () => new Response("", { status: 404 }) }, 
 const ctx = { waitUntil() {}, passThroughOnException() {} };
 
 const render = async (path) => {
-  const res = await worker.fetch(new Request(`http://localhost${path}`, { headers: { accept: "text/html" } }), env, ctx);
+  const res = await worker.fetch(staticRequest(path), env, ctx);
   return { status: res.status, html: await res.text(), type: res.headers.get("content-type") || "" };
 };
 
