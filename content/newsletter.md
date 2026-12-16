@@ -109,9 +109,9 @@ We also have [new ways to contribute to the community](https://dataverse.org/eve
 
 Community members presented several tools on community calls this quarter:
 
-  - [HEAL data packaging tool](https://norc-heal.github.io/heal-data-pkg-tool-docs/) (November 3): Andrea Tentner showed a tool that prepares Dataverse-ready deposits, with JSON schemas for file and variable-level metadata.
-  - Metadata harvester and Semantic Croissant (October 6): Pascal Heus presented a Dataverse metadata harvester, and Slava Tykhonov presented Semantic Croissant AI infrastructure.
-  - README generators (September 1): the Universal Readme file Generator (URGE) and the Borealis README Generator.
+  - [HEAL data packaging tool](https://norc-heal.github.io/heal-data-pkg-tool-docs/) ([November 3](https://groups.google.com/g/dataverse-community/c/IBLrN5lD_lI/m/sRUv4o9IBAAJ)): Andrea Tentner showed a tool that prepares Dataverse-ready deposits, with JSON schemas for file and variable-level metadata.
+  - Metadata harvester and Semantic Croissant ([October 6](https://groups.google.com/g/dataverse-community/c/oMAFgE9279A/m/J-iQHdamAQAJ)): Pascal Heus presented a Dataverse metadata harvester, and Slava Tykhonov presented Semantic Croissant AI infrastructure.
+  - README generators ([September 1](https://groups.google.com/g/dataverse-community/c/cbUc4hsVTnk/m/MW0KtULQDgAJ)): the Universal Readme file Generator (URGE) by Dag-Even Torsøe and Ali Abdurhman Kelil and the Borealis README Generator by Tameem Hamid.
 
 Notes and recordings for each call are on the [Community Calls page](https://dataverse.org/community-calls).
 
