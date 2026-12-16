@@ -283,7 +283,7 @@ With Dataverse 6.7 and improvements in 6.9 and 6.11, the Dataverse community can
 
 1.  A depositor creates a dataset in Dataverse and copies the draft dataset DOI.
 2.  The depositor or authorized admin signs in to the Local Contexts Hub, creates a project (or opens an existing one), and adds the dataset DOI in the project's identifiers section. The DOI must be entered with "doi:" or "https://doi.org".
-3.  ****Back in Dataverse, from within the Local Contexts metadata block in the dataset metadata, a matching project is linked using the "Add Link" button that appears when the depositor edits the dataset metadata.****
+3.  Back in Dataverse, from within the Local Contexts metadata block in the dataset metadata, a matching project is linked using the "Add Link" button that appears when the depositor edits the dataset metadata.
 4.  Once the dataset is linked to the Local Contexts project and published, the project's Labels and Notices are retrieved from the Local Contexts Hub and displayed on the public dataset page in Dataverse. If changes are made in the Local Contexts project, the new Notices or Labels are also visible in Dataverse.  
       
 
