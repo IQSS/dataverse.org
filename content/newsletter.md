@@ -31,7 +31,7 @@ The December 2026 holiday edition. In this issue:
 - [Sustaining Dataverse Together: A New Milestone with SCOSS Round 7](#scoss-round-7)
 - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
 - [Building a Dataverse README Generator Tool](#readme-generator)
-- Quality Check: A Set of Tools for Curators
+- [Quality Check: A Set of Tools for Curators](#quality-check-tools)
 - [Building German National Research Data Portals with Dataverse Across Health and Agriculture](#nfdi-portals)
 - [Spotted: Dataverse at EDDI 2026](#eddi-2026)
 - [A New Beginning](#a-new-beginning)
@@ -407,7 +407,7 @@ The prototype README Generator tool uses a template based on the findings of the
 
 [Try the prototype README Generator](https://scholarsportal.github.io/README-generator-prototype/) now. It works with any public Borealis dataset DOI. The team welcomes your feedback as it prepares to release the tool for use with any installation, and you can contact them at <info@borealisdata.ca>.
 
-## Quality Check: A Set of Tools for Curators
+## Quality Check: A Set of Tools for Curators {#quality-check-tools}
 
 Submitted by Dario, Repository Manager, DATA@Unimi, University of Milan.
 
