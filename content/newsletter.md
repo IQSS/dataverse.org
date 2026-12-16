@@ -22,8 +22,8 @@ The December 2026 holiday edition. In this issue:
 - [Sustaining Dataverse Together: A New Milestone with SCOSS Round 7](#scoss-round-7)
 - [New Installations in 2026](#new-installations-2026)
 - [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
-- [Certify: A Replication Certificate for Dataverse Datasets](#certify)
 - [Community Tools](#community-tools)
+- [Certify: A Replication Certificate for Dataverse Datasets](#certify)
 - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
 - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
 - [Internationalization Working Group…reborn!](#internationalization-wg)
@@ -112,6 +112,16 @@ Two software releases arrived this quarter. Dataverse 6.12, released September 1
 
 Administrators: 6.12.1 upgrades Payara to 7.2026.9 and requires a Solr schema update and reindex, and new installations require PostgreSQL 17 or later. 6.12 also includes breaking API changes, so read the [release notes](https://dataverse.org/releases) before you upgrade.
 
+## Community Tools {#community-tools}
+
+Community members presented several tools on community calls this quarter:
+
+  - [HEAL data packaging tool](https://norc-heal.github.io/heal-data-pkg-tool-docs/) ([November 3](https://groups.google.com/g/dataverse-community/c/IBLrN5lD_lI/m/sRUv4o9IBAAJ)): Andrea Tentner showed a tool that prepares Dataverse-ready deposits, with JSON schemas for file and variable-level metadata.
+  - Metadata harvester and Semantic Croissant ([October 6](https://groups.google.com/g/dataverse-community/c/oMAFgE9279A/m/J-iQHdamAQAJ)): Pascal Heus presented a Dataverse metadata harvester, and Slava Tykhonov presented Semantic Croissant AI infrastructure.
+  - README generators ([September 1](https://groups.google.com/g/dataverse-community/c/cbUc4hsVTnk/m/MW0KtULQDgAJ)): the Universal Readme file Generator (URGE) by Dag-Even Torsøe and Ali Abdurhman Kelil and the Borealis README Generator by Tameem Hamid.
+
+Notes and recordings for each call are on the [Community Calls page](https://dataverse.org/community-calls).
+
 ## Certify: A Replication Certificate for Dataverse Datasets {#certify}
 
 [Certify](https://certify.iq.harvard.edu), new software from Harvard's Institute for Quantitative Social Science (IQSS), adds a replication certificate to a Dataverse dataset. The certificate is a sealed, dated record showing that the author's analysis was rerun from the deposited files and produced the reported results. Katalina Toth presented Certify on the December 1 community call, and version 0 is now available for beta testing.
@@ -137,16 +147,6 @@ During the beta, datasets remain on Demo Dataverse, Dataverse's test site, and t
 Certify is free for academic and non-commercial research use under its license, and the checking program is open source. To run it on your own infrastructure, or to share feedback, email Katalina Toth at <ktoth@iq.harvard.edu>.
 
 Watch the [recording](https://drive.google.com/file/d/1pNW3o5kK7Hr4TJK9wRP5eRuoIxrvBCCV/view?usp=drive_link), view the [slides](https://docs.google.com/presentation/d/1R_EH488v3NQo5JC_LO3jNGj01mfTwpMY/edit?usp=sharing&ouid=117275479921759507378&rtpof=true&sd=true), or read the [notes](https://docs.google.com/document/d/1H0qGR_xtUvNjfO62pfXkOhM8GO7hZAMNJjJHF8lAcAc/edit?usp=sharing) from the call. The recording and slides are also on [DataverseTV](https://dataverse.org/dataversetv). Join the discussion on [Zulip](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/Certify.20Replication.20Software.20Version.200.20is.20Live/near/637557644) or [Google Groups](https://groups.google.com/g/dataverse-community/c/-nToKJKKxUs/m/IpYHqqySBAAJ).
-
-## Community Tools {#community-tools}
-
-Community members presented several tools on community calls this quarter:
-
-  - [HEAL data packaging tool](https://norc-heal.github.io/heal-data-pkg-tool-docs/) ([November 3](https://groups.google.com/g/dataverse-community/c/IBLrN5lD_lI/m/sRUv4o9IBAAJ)): Andrea Tentner showed a tool that prepares Dataverse-ready deposits, with JSON schemas for file and variable-level metadata.
-  - Metadata harvester and Semantic Croissant ([October 6](https://groups.google.com/g/dataverse-community/c/oMAFgE9279A/m/J-iQHdamAQAJ)): Pascal Heus presented a Dataverse metadata harvester, and Slava Tykhonov presented Semantic Croissant AI infrastructure.
-  - README generators ([September 1](https://groups.google.com/g/dataverse-community/c/cbUc4hsVTnk/m/MW0KtULQDgAJ)): the Universal Readme file Generator (URGE) by Dag-Even Torsøe and Ali Abdurhman Kelil and the Borealis README Generator by Tameem Hamid.
-
-Notes and recordings for each call are on the [Community Calls page](https://dataverse.org/community-calls).
 
 ## Launched: Rijksmuseum Research Data Repository {#rijksmuseum}
 
