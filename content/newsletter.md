@@ -19,12 +19,12 @@ The December 2026 holiday edition. In this issue:
 - [2026 in Review: A Year of Growth and Steady Releases](#2026-in-review)
 - [A New dataverse.org](#new-dataverse-org)
 - [Save the Date: Dataverse Community Meeting 2027, May 25 to 28 in Leuven](#dcm-2027)
+- [New Installations in 2026](#new-installations-2026)
 - [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
 - [Certify: A Replication Certificate for Dataverse Datasets](#certify)
 - [Community Tools](#community-tools)
 - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
 - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
-- [New Installations in 2026](#new-installations-2026)
 - [Internationalization Working Group…reborn!](#internationalization-wg)
 - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
 - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
@@ -72,6 +72,23 @@ The call for papers is open. Abstracts for presentations, posters, panels, and w
 [Submit your abstract](https://dcm2027.org/call-for-papers) | [Learn more about the meeting](https://dcm2027.org/)
 
 Talks from the 2026 meeting are available at [talks.dataverse.org](https://talks.dataverse.org).
+
+## New Installations in 2026 {#new-installations-2026}
+
+In 2026 we welcomed the following installations of Dataverse. Each name links to the installation.
+
+  - [DATADOI](https://datadoi.ee/)
+  - [DATAPB](https://dataverse.ideal.ufpb.br/)
+  - [The Health Study Hub](https://health-study-hub.de/) ([read about their portal](https://dataverse.org/newsletter#nfdi-portals))
+  - [The Irish Social Science Data Archive (ISSDA)](https://issda.ucd.ie/)
+  - [The Luxembourg Institute of Science and Technology](https://lore.list.lu/)
+  - [Ministerio de las Culturas, las Artes y los Saberes](https://investigacionartes.mincultura.gov.co/)
+  - [Universidad Católica Boliviana](https://dataverse.ucb.edu.bo/)
+  - [Universidade Federal do Rio Grande do Sul](https://cedapdados.ufrgs.br/)
+  - [The University of Delaware](https://dataverse.udel.edu/)
+  - [The University of Southern California](https://dataverse.carc.usc.edu/)
+
+Is your installation missing from the map? [Let us know how to add it](https://guides.dataverse.org/en/6.12.1/installation/config.html#putting-your-dataverse-installation-on-the-map-at-dataverse-org). You can explore all installations on the map at [dataverse.org/installations](https://dataverse.org/installations), and read about Dataverse’s growth to more than 150 installations, and the Barcelona meeting, on [the IQSS blog](https://www.iq.harvard.edu/news/2026/06/dataverse-going-global-expanding-international-data-sharing-community).
 
 ## What’s New in Dataverse 6.12 and 6.12.1 {#whats-new-6-12}
 
@@ -229,23 +246,6 @@ We would also like to be asked about people: about the librarians in universitie
 ***How has The Dataverse Project helped your community launch and receive the support it needs?***
 
 Dataverse gave us what we could not have built ourselves in a year: a mature, open platform with ready-made institutional collections, roles and a dataset review workflow, versioning, integration with DataCite and ORCID, and support for localization. Open source means our national infrastructure does not depend on licenses or a commercial vendor. The documentation and experience of other installations meant we did not have to reinvent the wheel.
-
-## New Installations in 2026 {#new-installations-2026}
-
-In 2026 we welcomed the following installations of Dataverse. Each name links to the installation.
-
-  - [DATADOI](https://datadoi.ee/)
-  - [DATAPB](https://dataverse.ideal.ufpb.br/)
-  - [The Health Study Hub](https://health-study-hub.de/) ([read about their portal](https://dataverse.org/newsletter#nfdi-portals))
-  - [The Irish Social Science Data Archive (ISSDA)](https://issda.ucd.ie/)
-  - [The Luxembourg Institute of Science and Technology](https://lore.list.lu/)
-  - [Ministerio de las Culturas, las Artes y los Saberes](https://investigacionartes.mincultura.gov.co/)
-  - [Universidad Católica Boliviana](https://dataverse.ucb.edu.bo/)
-  - [Universidade Federal do Rio Grande do Sul](https://cedapdados.ufrgs.br/)
-  - [The University of Delaware](https://dataverse.udel.edu/)
-  - [The University of Southern California](https://dataverse.carc.usc.edu/)
-
-Is your installation missing from the map? [Let us know how to add it](https://guides.dataverse.org/en/6.12.1/installation/config.html#putting-your-dataverse-installation-on-the-map-at-dataverse-org). You can explore all installations on the map at [dataverse.org/installations](https://dataverse.org/installations), and read about Dataverse’s growth to more than 150 installations, and the Barcelona meeting, on [the IQSS blog](https://www.iq.harvard.edu/news/2026/06/dataverse-going-global-expanding-international-data-sharing-community).
 
 ## Internationalization Working Group…reborn! {#internationalization-wg}
 
