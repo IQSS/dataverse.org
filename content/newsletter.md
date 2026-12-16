@@ -403,6 +403,17 @@ Submitted by Dario, Repository Manager, DATA@Unimi, University of Milan.
 
 Dario, repository manager of DATA@Unimi, the Dataverse repository of the University of Milan, has shared a set of tools for curators with the Dataverse community. The tools were described in [a post on the Dataverse Community Google Group](https://groups.google.com/g/dataverse-community/c/COlM4F5Ke94/m/XfE-mqPBAQAJ).
 
+The four tools are described in detail in [a dataset on the DATA@Unimi repository](https://dataverse.unimi.it/dataset.xhtml?persistentId=doi:10.13130/RD_UNIMI/WRT90B). All four are for the support team, meaning the data stewards and Dario, and they mainly help check the FAIRness of datasets and keep the publishing workflow on track.
+
+- CheckDs.py analyzes a selected collection and its subcollections and reports a lot of information in CSV format, which makes it simpler to manage the FAIRness characteristics of datasets.
+- ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, the user automatically becomes its admin, and the team downgrades that permission.
+- CheckNewDs.py monitors newly published datasets, so the team can keep track of everything that is published.
+- CheckDraftDs.py monitors unpublished dataset drafts to identify records that need attention and to give an overview of dataset preparation and publication activity.
+
+Dario implemented the tools with help from the data stewards, who helped define the requirements. Together they listed everything the tools should do, and then he started building them.
+
+Because the tools are built for the support team, their impact is limited to the team itself. They are meant to make the team’s work easier, and there is no immediate impact on the DATA@Unimi user community.
+
 ## Building German National Research Data Portals with Dataverse Across Health and Agriculture {#nfdi-portals}
 
 Submitted by Vera Clemens, Developer, ZB MED – Information Centre for Life Sciences (NFDI4Health Health Study Hub).
