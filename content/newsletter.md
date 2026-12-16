@@ -123,8 +123,6 @@ The Rijksmuseum in Amsterdam has launched a research data repository to make its
 
 Tetyana Yaroshenko, Deputy Director for Research and International Cooperation, State Scientific and Technical Library of Ukraine (SSTL of Ukraine); Head of the Open Science Centre. The repository is at [uard.dntb.gov.ua](https://uard.dntb.gov.ua/).
 
-### **1. People and community**
-
 ***Tell us about your team. Who are you, and how did you come to be working together? What did your lives and work look like before the war began?***
 
 We are a team at the State Scientific and Technical Library of Ukraine, one of the country's main libraries. Our work together grew out of the need for scientific data infrastructure. The library develops and runs URIS, the National Electronic Scientific Information System, which manages research funding competitions and institutional research assessment and reporting for research institutions across Ukraine. We also run the Science Data Portal and OUCI (a platform that provides open access to Ukrainian scholarly content). And we coordinate national consortia, including the national ORCID consortium, EIFL and Research4Life.
@@ -134,8 +132,6 @@ So we know data about science very well. The repository is our step towards the 
 The project group building the National Research Data Repository of Ukraine on the Dataverse platform is still small: seven people. Two of them are researchers who also work at Vinnytsia National Technical University and live in Vinnytsia. The others live and work in Kyiv, Ukraine's capital.
 
 In the early stage of the project, when we were choosing and configuring the software, we received invaluable help from the Harvard Dataverse Ambassador, Slava (Vyacheslav) Tykhonov, who is originally from Ukraine. Slava is Head of AI and Interoperability at CODATA. He has worked for more than 25 years in AI, research, and innovation for national and international research infrastructures; has long been an active member of the open-source community; and since June 2025 has served as a Harvard Dataverse Ambassador. We sincerely thank him for his work on our repository and very much hope to keep working together.
-
-### **2. The spark**
 
 ***When did you decide you needed a data repository? Was there a specific moment or event that made it feel urgent? What did you hope this repository would do for your community, your field, or future generations?***
 
@@ -161,8 +157,6 @@ We wanted to give every Ukrainian institution a place where data receive a DOI, 
 
 For the country, this is part of joining the European Research Area: Ukrainian data should be visible in OpenAIRE and EOSC alongside colleagues' data from other countries. For future generations, it guarantees that data collected in hard times will not vanish with one lab's laptop or server.
 
-### **3. Obstacles**
-
 ***What did the first week of building this look like? What was the hardest practical challenge: power outages, internet access, security, funding, equipment, or people leaving? Was there a moment you thought it wouldn't work? What kept you going? How do you protect the data, and the people connected to it, under these conditions?***
 
 Our first step was to deploy an experimental beta version on Dataverse 6.x. It quickly became clear that the platform is only half the job. We translated the interface into Ukrainian, integrated ORCID login, and prepared the first set of documents: draft Regulations of the National Research Data Repository, its operating procedures, and guidelines for data curators and researchers.  
@@ -182,8 +176,6 @@ We build the protection of data and people into the repository's rules. The coll
 
 I want to stress that, under these conditions, openness does not mean "everything is public". We follow the principle "as open as possible, as closed as necessary", and the war moves the line of what is necessary.
 
-### **4. The human side**
-
 ***Is there a moment or a piece of data that made the work feel especially meaningful? How has the work changed the way your team relates to each other? What does a typical day look like right now?***
 
 Working on the repository has changed the team itself. Researchers, developers and librarians used to work on separate projects. Now a single conversation about a dataset often needs all three perspectives: how to configure it, how to describe it, and how to explain it to a scientist. We share a team chat, meet every week, and plan and track our tasks in Trello.  
@@ -192,8 +184,6 @@ Working on the repository has changed the team itself. Researchers, developers a
 We don't have published datasets yet, so for us the meaningful moments are about people. After one of our webinars, a librarian from several universities wrote to us that she wanted to become her institution's data curator, even though data had never been part of her job. That is when we understood the repository will not be built by servers alone, but by people like her in every university. The most meaningful moment is still ahead of us: the first real dataset deposited by a Ukrainian researcher. We often think about which one it will be, perhaps data collected under shelling, in a lab that no longer exists. Whatever it is, it will be preserved.
 
 A typical day? Well, it starts with checking the news and the air-raid alert map. If there was an attack at night, the first question is whether everyone in the team is safe. Then we work around the power schedule: servers run on backup power, and laptops are charged whenever there is electricity. Much of the day now goes to testing with partner institutions: answering curators' questions, fixing settings, translating help pages, and preparing the next webinar. The Kyiv and Vinnytsia parts of the team meet online every week and track tasks in Trello. When the alert sounds, work moves to the shelter and often simply continues there, on a phone.
-
-### **5. The big picture**
 
 ***Why does preserving the data matter beyond the war itself? What would you want people in other countries to understand about the work you're doing? What does success look like for you in five years?***
 
@@ -212,8 +202,6 @@ For us, success in five years looks like this:
   - depositing data has become a routine step in research rather than the exception, and the share of researchers who share their data has grown from 34% to 80%;
   - Ukrainian datasets are found through OpenAIRE and EOSC and cited in international publications;
   - the repository holds an internationally recognized trustworthiness certification, CoreTrustSeal.
-
-### **6. Closing**
 
 ***How can people outside your country support you, if at all?***
 
