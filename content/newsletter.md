@@ -17,10 +17,10 @@ The December 2026 holiday edition. In this issue:
 
 - [Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery](#technological-frontier)
 - [2026 in Review: A Year of Growth and Steady Releases](#2026-in-review)
+- [A New dataverse.org](#new-dataverse-org)
 - [Save the Date: Dataverse Community Meeting 2027, May 25 to 28 in Leuven](#dcm-2027)
 - [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
 - [Certify: A Replication Certificate for Dataverse Datasets](#certify)
-- [A New dataverse.org](#new-dataverse-org)
 - [Community Tools](#community-tools)
 - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
 - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
@@ -46,6 +46,16 @@ The largest generalist repository in the world, Harvard Dataverse is leading sci
 ### **2026 in Review: A Year of Growth and Steady Releases**
 
 2026 has been a year of growth for the Dataverse community, which now spans more than 150 installations worldwide. This year, the team has made four releases adding support for REFI-QDA Codebook and Project files, Review datasets, and an optional disclaimer when publishing ([6.10](https://github.com/IQSS/dataverse/releases#release-v6.10)); support for Locally FAIR data and a new expanded geospatial metadata block developed at Borealis ([6.11](https://github.com/IQSS/dataverse/releases#release-v6.11)); new and improved APIs and performance enhancements ([6.12](https://github.com/IQSS/dataverse/releases#release-v6.12)); and DataCite and OpenAIRE metadata alignment and security and performance improvements ([6.13](https://github.com/IQSS/dataverse/releases#release-v6.13)), among the many software contributions from the Dataverse core team and the Community.
+
+## A New dataverse.org {#new-dataverse-org}
+
+We have launched our new [dataverse.org](http://dataverse.org)! 
+
+  
+
+Harvard Dataverse, the largest generalist research data repository in the world, now reports up-to-the-minute metrics to measure our total scientific impact. As of December 14, we record a total of 4,583,601 unique citations into datasets and supporting research papers in the Harvard Dataverse. Harvard Dataverse is home to 121,380 datasets, and the Dataverse Project network of 152 installations, which includes universities, research labs, and sovereign governments, is home to over 623,859 research datasets around the world. Credit for data has always been hard to track, and these numbers, updated daily at [dataverse.org/numbers](https://dataverse.org/numbers), provide researchers with concrete empirical evidence of their datasets' contribution to the advancement of science.
+
+We also have [new ways to contribute to the community](https://dataverse.org/events/)—whether through scientific collaboration, software development, or a gift. The code is available on GitHub at [github.com/IQSS/dataverse.org](https://github.com/IQSS/dataverse.org).
 
 ## Save the Date: Dataverse Community Meeting 2027, May 25 to 28 in Leuven {#dcm-2027}
 
@@ -94,16 +104,6 @@ During the beta, datasets remain on Demo Dataverse, Dataverse's test site, and t
 Certify is free for academic and non-commercial research use under its license, and the checking program is open source. To run it on your own infrastructure, or to share feedback, email Katalina Toth at <ktoth@iq.harvard.edu>.
 
 Watch the [recording](https://drive.google.com/file/d/1pNW3o5kK7Hr4TJK9wRP5eRuoIxrvBCCV/view?usp=drive_link), view the [slides](https://docs.google.com/presentation/d/1R_EH488v3NQo5JC_LO3jNGj01mfTwpMY/edit?usp=sharing&ouid=117275479921759507378&rtpof=true&sd=true), or read the [notes](https://docs.google.com/document/d/1H0qGR_xtUvNjfO62pfXkOhM8GO7hZAMNJjJHF8lAcAc/edit?usp=sharing) from the call. The recording and slides are also on [DataverseTV](https://dataverse.org/dataversetv). Join the discussion on [Zulip](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/Certify.20Replication.20Software.20Version.200.20is.20Live/near/637557644) or [Google Groups](https://groups.google.com/g/dataverse-community/c/-nToKJKKxUs/m/IpYHqqySBAAJ).
-
-## A New dataverse.org {#new-dataverse-org}
-
-We have launched our new [dataverse.org](http://dataverse.org)! 
-
-  
-
-Harvard Dataverse, the largest generalist research data repository in the world, now reports up-to-the-minute metrics to measure our total scientific impact. As of December 14, we record a total of 4,583,601 unique citations into datasets and supporting research papers in the Harvard Dataverse. Harvard Dataverse is home to 121,380 datasets, and the Dataverse Project network of 152 installations, which includes universities, research labs, and sovereign governments, is home to over 623,859 research datasets around the world. Credit for data has always been hard to track, and these numbers, updated daily at [dataverse.org/numbers](https://dataverse.org/numbers), provide researchers with concrete empirical evidence of their datasets' contribution to the advancement of science.
-
-We also have [new ways to contribute to the community](https://dataverse.org/events/)—whether through scientific collaboration, software development, or a gift. The code is available on GitHub at [github.com/IQSS/dataverse.org](https://github.com/IQSS/dataverse.org).
 
 ## Community Tools {#community-tools}
 
