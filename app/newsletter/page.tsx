@@ -30,7 +30,7 @@ export default function NewsletterPage() {
   return <ArchiveShell>
     <article className="community-calls-page">
       <a href="/events">Back to Contribute</a>
-      <div className="community-markdown">
+      <div className="community-markdown newsletter-markdown">
         <Markdown skipHtml components={{ h2: StoryHeading }}>{newsletter}</Markdown>
       </div>
     </article>

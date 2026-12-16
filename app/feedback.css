@@ -279,6 +279,24 @@ footer > div:last-child { flex-wrap: wrap; }
 .community-markdown h2 { font-size: 30px; line-height: 1.25; margin: 40px 0 20px; padding-top: 24px; border-top: 1px solid var(--dv-border); }
 .community-markdown a { color: var(--dv-orange-ink); text-decoration: underline; text-underline-offset: 4px; }
 .community-markdown li { margin-bottom: 16px; padding-left: 6px; }
+
+/* Newsletter page: readable measure, even spacing, and a tidy "In this issue" list. */
+.newsletter-markdown { max-width: 760px; line-height: 1.7; }
+.newsletter-markdown h1 { margin: 24px 0 24px; }
+.newsletter-markdown p { margin: 0 0 18px; }
+.newsletter-markdown > h2:not([id]) { font-size: 24px; margin: 48px 0 12px; padding-top: 28px; }
+.newsletter-markdown > h2:not([id]) + p { margin-bottom: 16px; }
+.newsletter-markdown > ul:first-of-type { list-style: none; margin: 0 0 24px; padding: 24px 28px; border: 1px solid var(--dv-border); background: #fff; columns: 2; column-gap: 40px; font-size: 15px; line-height: 1.45; }
+.newsletter-markdown > ul:first-of-type li { margin: 0 0 12px; padding: 0; break-inside: avoid; }
+.newsletter-markdown h2[id] { font-size: 28px; margin: 64px 0 24px; padding-top: 32px; scroll-margin-top: 24px; }
+.newsletter-markdown h3 { font-size: 21px; line-height: 1.3; margin: 36px 0 12px; }
+.newsletter-markdown ul:not(:first-of-type), .newsletter-markdown ol { margin: 0 0 20px; padding-left: 24px; }
+.newsletter-markdown ul:not(:first-of-type) { list-style: disc; }
+.newsletter-markdown ol { list-style: decimal; }
+.newsletter-markdown ul:not(:first-of-type) li, .newsletter-markdown ol li { margin: 0 0 8px; padding-left: 4px; }
+.newsletter-markdown blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--dv-border); }
+.newsletter-markdown blockquote p { margin-bottom: 12px; }
+@media (max-width: 700px) { .newsletter-markdown > ul:first-of-type { columns: 1; padding: 20px; } .newsletter-markdown h2[id] { font-size: 24px; margin-top: 48px; } }
 @media (max-width: 900px) { .community-connection-grid { grid-template-columns: 1fr; } }
 .ecosystem-context, .collection-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 36px; }
 .ecosystem-context article, .collection-grid article { display: flex; flex-direction: column; align-items: flex-start; }
