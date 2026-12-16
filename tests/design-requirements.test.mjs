@@ -124,6 +124,12 @@ test("newsletter page renders from hand-editable Markdown and is linked from Com
   assert.ok(page.includes('href="#main-content">Skip to main content</a>'));
   assert.ok(page.includes('href="/events">Back to Contribute</a>'));
   assert.ok(!page.includes("Story headline"));
+  // Every "{#anchor}" in the Markdown becomes the heading's id and is hidden from the visible text.
+  const anchors = [...markdown.matchAll(/^## .*\{#([a-z0-9-]+)\}\s*$/gm)].map(match => match[1]);
+  for (const anchor of anchors) assert.ok(page.includes(`id="${anchor}"`), anchor);
+  assert.ok(!page.includes("{#"));
+  // The "In this issue" list links to anchors that exist.
+  for (const match of markdown.matchAll(/\]\(#([a-z0-9-]+)\)/g)) assert.ok(anchors.includes(match[1]), match[1]);
 });
 
 test("unknown addresses get the Page Not Found title", async () => {
