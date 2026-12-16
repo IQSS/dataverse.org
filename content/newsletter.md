@@ -97,7 +97,7 @@ Watch the [recording](https://drive.google.com/file/d/1pNW3o5kK7Hr4TJK9wRP5eRuoI
 
 ## A New dataverse.org {#new-dataverse-org}
 
-We are launching our new [dataverse.org](http://dataverse.org)! 
+We have launched our new [dataverse.org](http://dataverse.org)! 
 
   
 
