@@ -305,6 +305,13 @@ footer > div:last-child { flex-wrap: wrap; }
 .newsletter-markdown p > img[src*="ash-manda"] { max-width: 200px; }
 .newsletter-markdown blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--dv-border); }
 .newsletter-markdown blockquote p { margin-bottom: 12px; }
+/* Wide screens: "In this issue" becomes a right-hand rail that stays in view while the stories scroll in their own column.
+   Below 1180px (including at 200% zoom and phone widths) the page stays a single column with the list above the stories. */
+@media (min-width: 1180px) {
+  .newsletter-markdown { max-width: 1140px; display: grid; grid-template-columns: minmax(0, 760px) 320px; column-gap: 60px; }
+  .newsletter-markdown > * { grid-column: 1; }
+  .newsletter-markdown > ul:first-of-type { grid-column: 2; grid-row: 5 / span 999; position: sticky; top: 24px; align-self: start; columns: 1; margin: 56px 0 0; max-height: calc(100vh - 48px); overflow-y: auto; }
+}
 @media (max-width: 700px) { .newsletter-markdown > ul:first-of-type { columns: 1; padding: 20px; } .newsletter-markdown h2[id] { font-size: 26px; margin-top: 48px; } .newsletter-markdown h3[id], .newsletter-markdown h2[id] + h2[id] { font-size: 22px; } }
 @media (max-width: 900px) { .community-connection-grid { grid-template-columns: 1fr; } }
 .ecosystem-context, .collection-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 36px; }
