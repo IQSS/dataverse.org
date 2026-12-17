@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function NewsletterPage() {
   return <ArchiveShell>
     <article className="community-calls-page">
-      <a href="/events">Back to Contribute</a>
+      <a href="/community">Back to Community</a>
       <div className="community-markdown">
         <Markdown skipHtml>{newsletter}</Markdown>
       </div>

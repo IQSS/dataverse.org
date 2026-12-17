@@ -57,7 +57,7 @@ need separate authorization.
 
 ## Where things live
 
-- Homepage and pages: `app/page.tsx`, `app/numbers`, `app/releases`, `app/roadmap`,
+- Homepage and pages: `app/page.tsx`, `app/numbers`, `app/software/releases`, `app/software/roadmap`,
   `app/community-calls`; migrated pages render from `data/archive.json` through
   `app/archive-data.ts` and `app/[...slug]/page.tsx`.
 - Community calls: `content/community-calls.md` (hand-edited Markdown).

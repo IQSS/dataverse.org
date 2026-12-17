@@ -2,7 +2,7 @@ export default function HowToContribute() {
   return <section className="community-connections" id="contribute" aria-labelledby="contribute-heading">
     <h2 id="contribute-heading">How to Contribute</h2>
     <ul className="contribute-list">
-      <li><a href="#community-connections-heading">Join the community groups</a></li>
+      <li><a href="/community#community-connections-heading">Join the community groups</a></li>
       <li><a href="https://guides.dataverse.org/en/latest/contributor/index.html">Write code</a></li>
       <li><a href="https://github.com/IQSS/dataverse/issues">Find and report bugs</a></li>
       <li><a href="/explore">Use the data</a></li>

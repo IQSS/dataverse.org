@@ -20,9 +20,9 @@ const out = args.out || "site-static";
 const base = (args.base ?? process.env.SITE_BASE_PATH ?? "").replace(/\/+$/, ""); // "/" or "" means the site root
 const archive = JSON.parse(await readFile(new URL("../data/archive.json", import.meta.url), "utf8"));
 const archivedPages = archive.pages.map((page) => new URL(page.url).pathname.replace(/\/+$/, "") || "/");
-const seeds = [...new Set(["/", "/numbers", "/community-calls", "/newsletter", "/releases", "/roadmap", "/search", "/404", ...archivedPages])];
+const seeds = [...new Set(["/", "/numbers", "/community-calls", "/newsletter", "/software/releases", "/software/roadmap", "/search", "/404", ...archivedPages])];
 // Old URLs that now live elsewhere: a static page that sends the browser on.
-const redirects = { "/software-features": "/software", "/community": "/events" };
+const redirects = { "/software-features": "/software", "/events": "/community", "/roadmap": "/software/roadmap", "/releases": "/software/releases" };
 
 const workerUrl = pathToFileURL(join(process.cwd(), "dist/server/index.js"));
 workerUrl.searchParams.set("export", String(Date.now()));
@@ -58,7 +58,7 @@ while (queue.length) {
       pages.set(path, html);
       for (const [, href] of html.matchAll(/\bhref="([^"]+)"/g)) {
         const next = normalize(href);
-        if (next && !seen.has(next)) { seen.add(next); queue.push(next); }
+        if (next && !seen.has(next) && !(next in redirects) && !next.startsWith("/events/")) { seen.add(next); queue.push(next); }
       }
     } catch (error) {
       failures.push(`ERR ${path}: ${error.message}`);
@@ -91,6 +91,9 @@ for (const [path, html] of pages) {
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, rewrite(html));
 }
+
+// Community meeting pages moved from /events/<meeting> to /community/<meeting>.
+for (const path of pages.keys()) if (path.startsWith("/community/")) redirects[path.replace("/community/", "/events/")] = path;
 
 for (const [from, to] of Object.entries(redirects)) {
   const target = `${base}${to}/`;

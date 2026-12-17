@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { ArchiveShell } from "../components/SiteChrome";
-import releases from "../../data/releases.json";
+import { ArchiveShell } from "../../components/SiteChrome";
+import SoftwareSubnav from "../../components/SoftwareSubnav";
+import releases from "../../../data/releases.json";
 import "./releases.css";
 
 export const metadata: Metadata = {
@@ -63,12 +64,13 @@ function ReleaseChart() {
 export default function ReleasesPage() {
   return <ArchiveShell>
     <section className="release-hero">
-      <a className="roadmap-back" href="/">Dataverse Project</a>
+      <a className="roadmap-back" href="/software">Software</a>
       <div className="section-kicker">SOFTWARE</div>
       <h1>Release Timeline</h1>
       <p>Dataverse software releases from 2015 to 2026.</p>
-      <div className="release-intro"><p>Dataverse plans to release quarterly, with additional hotfix releases when critical bugs need attention.</p><a href="/roadmap">See what’s ahead in the roadmap <span aria-hidden="true">→</span></a></div>
+      <div className="release-intro"><p>Dataverse plans to release quarterly, with additional hotfix releases when critical bugs need attention.</p><a href="/software/roadmap">See what’s ahead in the roadmap <span aria-hidden="true">→</span></a></div>
     </section>
+    <SoftwareSubnav current="/software/releases" />
     <section className="release-content" aria-label="Dataverse release history">
       <ReleaseChart />
       <section className="release-directory" aria-labelledby="release-directory-title">

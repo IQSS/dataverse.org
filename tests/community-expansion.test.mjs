@@ -33,7 +33,7 @@ test("homepage keeps the reviewed order: principle, Harvard, community, spotligh
 
 test("Dataverse Contributors, Danny's website and Dataverse TV are easy to reach", async () => {
   const about = await render("/about");
-  const community = await render("/events");
+  const community = await render("/community");
   const tv = await render("/dataversetv");
   assert.ok(!about.includes('href="https://people.dataverse.org/">People</a>'), "People left the top navigation on 2026-11-06");
   assert.ok(/<h3>Dataverse Contributors<\/h3>[\s\S]*?href="https:\/\/people\.dataverse\.org\/"/.test(community));

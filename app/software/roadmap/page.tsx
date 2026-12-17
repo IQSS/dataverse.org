@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { ArchiveShell } from "../components/SiteChrome";
+import { ArchiveShell } from "../../components/SiteChrome";
+import SoftwareSubnav from "../../components/SoftwareSubnav";
 
 export const metadata: Metadata = {
   title: "Roadmap | The Dataverse Project",
@@ -45,11 +46,12 @@ const themes = [
 export default function RoadmapPage() {
   return <ArchiveShell>
     <section className="roadmap-hero">
-      <a className="roadmap-back" href="/">Dataverse Project</a>
+      <a className="roadmap-back" href="/software">Software</a>
       <div className="section-kicker">FY27</div>
       <h1>Roadmap</h1>
       <p>Priorities and ongoing work for July 2026–June 2027.</p>
     </section>
+    <SoftwareSubnav current="/software/roadmap" />
     <section className="roadmap-content" aria-label="Roadmap and release plans">
       <section className="roadmap-themes" aria-labelledby="roadmap-priorities">
         <h2 id="roadmap-priorities">The Big Picture for FY27</h2><p className="roadmap-lede">Six directions shape the year: making biomedical and Indigenous data easier to share responsibly, finishing the modern interface, using AI to improve metadata without giving up curation, running repository services for institutions that need them, and keeping the community and Harvard Dataverse healthy. The release timeline and technical milestones follow.</p>

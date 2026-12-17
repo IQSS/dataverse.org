@@ -7,7 +7,8 @@ test("link previews use the page title on the homepage, community calls and arch
   for (const [path, title] of [
     ["/", "Dataverse Project — Open Research, Connected"],
     ["/community-calls", "Community Calls — Dataverse Project"],
-    ["/events", "Contribute — Dataverse Project"],
+    ["/community", "Community — Dataverse Project"],
+    ["/contribute", "Contribute — Dataverse Project"],
   ]) {
     const response = await worker.fetch(staticRequest(path), {
       ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) },

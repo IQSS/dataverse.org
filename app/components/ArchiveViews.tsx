@@ -36,7 +36,7 @@ function ArchiveHero({
 }: {
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
   count?: number;
 }) {
   return (
@@ -45,7 +45,7 @@ function ArchiveHero({
       <div className="archive-hero-grid">
         <h1>{title}</h1>
         <div>
-          <p>{description}</p>
+          {description && <p>{description}</p>}
           {typeof count === "number" && <strong>{count}</strong>}
         </div>
       </div>
@@ -248,16 +248,24 @@ export function EventIndexPage() {
     <ArchiveShell>
       <ArchiveHero
         eyebrow="Dataverse Project community"
-        title="Contribute"
+        title="Community"
         description="Community calls, conversations, and annual Dataverse Community Meetings."
       />
-      <HowToContribute />
       <CommunityConnections />
       <ZulipLatest />
       <section className="community-meetings" aria-labelledby="community-meetings-heading">
       <h2 id="community-meetings-heading">Community Meetings</h2>
       <ArchiveIndex items={items} noun="events" />
       </section>
+    </ArchiveShell>
+  );
+}
+
+export function ContributeIndexPage() {
+  return (
+    <ArchiveShell>
+      <ArchiveHero eyebrow="Dataverse Project community" title="Contribute" />
+      <HowToContribute />
     </ArchiveShell>
   );
 }

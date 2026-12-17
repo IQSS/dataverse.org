@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ArchiveShell } from "../components/SiteChrome";
+import SoftwareSubnav from "../components/SoftwareSubnav";
 import "./software.css";
 
 export const metadata: Metadata = {
@@ -77,8 +78,9 @@ export default function SoftwarePage() {
   return <ArchiveShell>
     <article className="archive-detail software-page">
       <header className="archive-detail-head"><p>Dataverse Project</p><h1>The Software</h1></header>
+      <SoftwareSubnav current="/software" />
       <div className="software-body">
-        <p className="software-lede">The technical detail behind the project, for people who run repositories, write integrations, or want to know what they are adopting. Everything here is open source and documented in the <a href="https://guides.dataverse.org/">Dataverse Guides</a>, which remain the reference; this page is the map. <a href="/releases">Releases</a> and the <a href="/roadmap">roadmap</a> show what is shipping and what comes next.</p>
+        <p className="software-lede">The technical detail behind the project, for people who run repositories, write integrations, or want to know what they are adopting. Everything here is open source and documented in the <a href="https://guides.dataverse.org/">Dataverse Guides</a>, which remain the reference; this page is the map. <a href="/software/releases">Releases</a> and the <a href="/software/roadmap">roadmap</a> show what is shipping and what comes next.</p>
         <div className="software-grid">
           {sections.map((section) => <section key={section.title} aria-labelledby={`software-${section.title.replace(/\W+/g, "-").toLowerCase()}`}>
             <h2 id={`software-${section.title.replace(/\W+/g, "-").toLowerCase()}`}>{section.title}</h2>
