@@ -32,12 +32,14 @@ The December 2026 holiday edition. In this issue:
 - [New in Working Groups](#working-groups)
   - [Internationalization Working Group…reborn!](#internationalization-wg)
   - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
-- [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
-- [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
+- [Dataverse and Data Sovereignty in Action](#data-sovereignty-in-action)
+  - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
 - [Community Voices](#community-voices)
   - [Building German National Research Data Portals with Dataverse Across Health and Agriculture](#nfdi-portals)
   - [Spotted: Dataverse at EDDI 2026](#eddi-2026)
   - [A New Beginning](#a-new-beginning)
+- [Team Arrivals and Departures](#team-arrivals-departures)
+  - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
 - [Season’s Greetings from the Dataverse Team](#seasons-greetings)
 
 ## Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery {#technological-frontier}
@@ -319,6 +321,8 @@ At its December meeting, the group discussed upcoming improvements to the DataCi
 
 The group is forming a wider community through the Global Dataverse Community Consortium (GDCC), and [membership](https://www.gdcc.io/working-groups/ids.html) is open. Everyone interested is welcome, including repository managers, Indigenous community representatives, researchers, librarians, archivists, developers and data stewards. To join, email <support@dataverse.org>. To read about the integration itself, see [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](https://dataverse.org/newsletter#local-contexts).
 
+## Dataverse and Data Sovereignty in Action {#data-sovereignty-in-action}
+
 ## Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty {#local-contexts}
 
 Dataverse can now connect datasets to Traditional Knowledge (TK) Labels and Notices, offered through [Local Contexts](https://localcontexts.org), the Indigenous-led organization that supports Indigenous data sovereignty and cultural authority. The result of a working partnership that began in 2025, this functionality can now be tested by users and installations.
@@ -411,16 +415,6 @@ Thank you also to the early testers and design reviewers. The integration projec
 
 To learn more, visit [localcontexts.org](https://localcontexts.org) or contact the Dataverse team.
 
-## Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS {#ash-manda}
-
-Snehashish “Ash” Manda joined UNC’s Research Data Management Core (RDMC) in January 2026 as a research graduate assistant while completing a Master’s in Computer Science. RDMC introduced him to Dataverse by asking him to update the declarative infrastructure for an internal installation, and then to automate RDMC’s internal Dataverse GUI tests in containers. He went further, automating the entire Dataverse test suite in GitHub Actions, then contributing both test suites upstream to IQSS through a pull request.
-
-When the Dataverse team posted an opening for a quality assurance engineer and production support, the duties closely matched Ash’s existing work. He started working remotely on December 14 while completing his move to Cambridge.
-
-“Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
-
-Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
-
 ## Community Voices {#community-voices}
 
 ### Building German National Research Data Portals with Dataverse Across Health and Agriculture {#nfdi-portals}
@@ -461,6 +455,18 @@ To increase awareness, we organize workshops on DataverseNL in collaboration wit
 Our ultimate goal is to make research data management and archiving a more integral part of research practice at our institution and to encourage greater engagement with Open Science.
 
 The initiative involves the two members of the Research Data Management team at the PThU Library, together with the Digital Competence Centre (DCC) of the Dutch philosophical universities.
+
+## Team Arrivals and Departures {#team-arrivals-departures}
+
+### Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS {#ash-manda}
+
+Snehashish “Ash” Manda joined UNC’s Research Data Management Core (RDMC) in January 2026 as a research graduate assistant while completing a Master’s in Computer Science. RDMC introduced him to Dataverse by asking him to update the declarative infrastructure for an internal installation, and then to automate RDMC’s internal Dataverse GUI tests in containers. He went further, automating the entire Dataverse test suite in GitHub Actions, then contributing both test suites upstream to IQSS through a pull request.
+
+When the Dataverse team posted an opening for a quality assurance engineer and production support, the duties closely matched Ash’s existing work. He started working remotely on December 14 while completing his move to Cambridge.
+
+“Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
+
+Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
 
 ## Season’s Greetings from the Dataverse Team {#seasons-greetings}
 
