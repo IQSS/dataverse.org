@@ -32,8 +32,8 @@ The December 2026 holiday edition. In this issue:
 - [New in Working Groups](#working-groups)
   - [Internationalization Working Group…reborn!](#internationalization-wg)
   - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
-- [Dataverse and Data Sovereignty in Action](#data-sovereignty-in-action)
-  - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
+- [New Integrations](#new-integrations)
+  - [Supporting Indigenous Data Sovereignty](#local-contexts)
 - [Community Voices](#community-voices)
   - [Building German National Research Data Portals with Dataverse Across Health and Agriculture](#nfdi-portals)
   - [Spotted: Dataverse at EDDI 2026](#eddi-2026)
@@ -319,11 +319,11 @@ The group's work includes installation-level policies and workflows, controlled 
 At its December meeting, the group discussed upcoming improvements to the DataCite export, so that rights and terms metadata includes the names of Labels and Notices as well as the Local Contexts project URL. It also discussed the long-term sustainability of the integration, in particular what happens to the connection with the Local Contexts Hub if an institution is no longer a Local Contexts member. According to Local Contexts, a public project stays accessible through the Hub in a browser.  
   
 
-The group is forming a wider community through the Global Dataverse Community Consortium (GDCC), and [membership](https://www.gdcc.io/working-groups/ids.html) is open. Everyone interested is welcome, including repository managers, Indigenous community representatives, researchers, librarians, archivists, developers and data stewards. To join, email <support@dataverse.org>. To read about the integration itself, see [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](https://dataverse.org/newsletter#local-contexts).
+The group is forming a wider community through the Global Dataverse Community Consortium (GDCC), and [membership](https://www.gdcc.io/working-groups/ids.html) is open. Everyone interested is welcome, including repository managers, Indigenous community representatives, researchers, librarians, archivists, developers and data stewards. To join, email <support@dataverse.org>. To read about the integration itself, see [Supporting Indigenous Data Sovereignty](https://dataverse.org/newsletter#local-contexts).
 
-## Dataverse and Data Sovereignty in Action {#data-sovereignty-in-action}
+## New Integrations {#new-integrations}
 
-## Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty {#local-contexts}
+## Supporting Indigenous Data Sovereignty {#local-contexts}
 
 Dataverse can now connect datasets to Traditional Knowledge (TK) Labels and Notices, offered through [Local Contexts](https://localcontexts.org), the Indigenous-led organization that supports Indigenous data sovereignty and cultural authority. The result of a working partnership that began in 2025, this functionality can now be tested by users and installations.
 
