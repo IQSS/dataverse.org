@@ -83,13 +83,13 @@ Talks from the 2026 meeting are available at [talks.dataverse.org](https://talks
 
 The global Dataverse ecosystem continues to grow! By November 2026, Dataverse had reached more than **150 reported installations serving approximately 840 institutions worldwide**. This success also brings growing demands for community coordination, technical development, and long-term sustainability.
 
-The **[Global Dataverse Community Consortium (GDCC)](https://www.gdcc.io/sustainability)** has been working to address these challenges. Building on the [2024 Sustainability Working Group report](https://doi.org/10.5281/zenodo.13981770), which identified ten key recommendations, GDCC outlined an ambitious [Sustainability & Fundraising Initiative in its 2026 Annual Report](https://doi.org/10.5281/zenodo.22116829). The initiative aims to strengthen governance, diversify funding, improve shared infrastructure, and establish dedicated capacity to support the growing Dataverse community.
+The **Global Dataverse Community Consortium (GDCC)** has been working to address these challenges. Building on the [2024 Sustainability Working Group report](https://doi.org/10.5281/zenodo.13981770), which identified ten key recommendations, GDCC outlined an ambitious [Sustainability & Fundraising Initiative in its 2026 Annual Report](https://doi.org/10.5281/zenodo.22116829). The initiative aims to strengthen governance, diversify funding, improve shared infrastructure, and establish dedicated capacity to support the growing Dataverse community.
 
 **We are now delighted to announce an important milestone: the Dataverse Project has been selected for** [**SCOSS Round 7**](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/)**!** This recognition places Dataverse among a distinguished group of essential, non-commercial open science infrastructures endorsed for coordinated international fundraising.
 
-Through the SCOSS campaign and complementary GDCC sustainability efforts, we aim to mobilise support for stronger community coordination, accelerated technical modernisation, and more resilient governance and shared services.
+Through the SCOSS campaign and complementary GDCC sustainability efforts, we aim to mobilize support for stronger community coordination, accelerated technical modernization, and more resilient governance and shared services.
 
-**Now it's time to turn recognition into action!** As highlighted in our [recent announcement to the Dataverse community](https://groups.google.com/g/dataverse-community/c/KNeki8UZJ_k), we will soon share more information about the SCOSS campaign, including how community members and their institutions can get involved and contribute to its success.
+**Now it's time to turn recognition into action!** As highlighted in our [recent announcement to the Dataverse community](https://groups.google.com/g/dataverse-community/c/KNeki8UZJ_k), the [GDCC’s Dataverse Sustainability Initiative](https://www.gdcc.io/sustainability), is seeking community members and their institutions to pledge to the initiative and get involved and contribute to its success.
 
 In the meantime, we encourage everyone to spread the word, engage institutional decision-makers, and help build support for Dataverse's long-term sustainability.
 
