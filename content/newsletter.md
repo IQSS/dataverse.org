@@ -32,9 +32,9 @@ The December 2026 holiday edition. In this issue:
 - [New in Working Groups](#working-groups)
   - [Internationalization Working Group…reborn!](#internationalization-wg)
   - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
+- [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
 - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
 - [Community Voices](#community-voices)
-  - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
   - [Building German National Research Data Portals with Dataverse Across Health and Agriculture](#nfdi-portals)
   - [Spotted: Dataverse at EDDI 2026](#eddi-2026)
   - [A New Beginning](#a-new-beginning)
@@ -319,31 +319,19 @@ At its December meeting, the group discussed upcoming improvements to the DataCi
 
 The group is forming a wider community through the Global Dataverse Community Consortium (GDCC), and [membership](https://www.gdcc.io/working-groups/ids.html) is open. Everyone interested is welcome, including repository managers, Indigenous community representatives, researchers, librarians, archivists, developers and data stewards. To join, email <support@dataverse.org>. To read about the integration itself, see [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](https://dataverse.org/newsletter#local-contexts).
 
-## Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS {#ash-manda}
-
-Snehashish “Ash” Manda joined UNC’s Research Data Management Core (RDMC) in January 2026 as a research graduate assistant while completing a Master’s in Computer Science. RDMC introduced him to Dataverse by asking him to update the declarative infrastructure for an internal installation, and then to automate RDMC’s internal Dataverse GUI tests in containers. He went further, automating the entire Dataverse test suite in GitHub Actions, then contributing both test suites upstream to IQSS through a pull request.
-
-When the Dataverse team posted an opening for a quality assurance engineer and production support, the duties closely matched Ash’s existing work. He started working remotely on December 14 while completing his move to Cambridge.
-
-“Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
-
-Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
-
-## Community Voices {#community-voices}
-
-### Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty {#local-contexts}
+## Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty {#local-contexts}
 
 Dataverse can now connect datasets to Traditional Knowledge (TK) Labels and Notices, offered through [Local Contexts](https://localcontexts.org), the Indigenous-led organization that supports Indigenous data sovereignty and cultural authority. The result of a working partnership that began in 2025, this functionality can now be tested by users and installations.
 
-#### **Why it matters**
+### **Why it matters**
 
 Many institutions, archives, museums, libraries and repositories hold large collections of Indigenous knowledge and data. Information about these collections, including the names of people and communities and their provenance, is often missing or wrong, and Indigenous communities are largely not the legal rights holders. More researchers than ever collect data from Indigenous communities. To address this issue, Local Contexts created Traditional Knowledge (TK) and Biocultural (BC) Labels in 2010, followed by Notices, which mark Indigenous rights, interests, and cultural authority. They sit alongside the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples) (Collective benefit, Authority to control, Responsibility, Ethics), which are global principles developed to complement the FAIR Principles.
 
-#### **What the integration does**
+### **What the integration does**
 
 With Dataverse 6.7 and improvements in 6.9 and 6.11, the Dataverse community can now test this integration. A dataset in Dataverse can be linked to a project in the Local Contexts Hub. The project's TK Labels and Notices then appear on the dataset page in Dataverse, in the summary section where license information is shown, with a link to the project in the Hub. The goal is to make Labels and Notices as visible as licenses. Setup instructions are in the [Dataverse Guide](https://guides.dataverse.org/en/latest/installation/localcontexts.html).
 
-#### **How it works**
+### **How it works**
 
 1.  A depositor creates a dataset in Dataverse and copies the draft dataset DOI.
 2.  The depositor or authorized admin signs in to the Local Contexts Hub, creates a project (or opens an existing one), and adds the dataset DOI in the project's identifiers section. The DOI must be entered with "doi:" or "https://doi.org".
@@ -353,14 +341,14 @@ With Dataverse 6.7 and improvements in 6.9 and 6.11, the Dataverse community can
 
 Behind the scenes, the integration uses Dataverse's external vocabulary mechanism, with a single project URL field in a custom metadata block. A small authentication proxy in Dataverse lets the integration use the Local Contexts Hub API key that is required to link to Local Contexts projects. Since Dataverse 6.11, the Local Contexts project link is also included in the Rights field of DataCite and other metadata exports.
 
-#### **Who can use it**
+### **Who can use it**
 
 Indigenous communities can create and review [TK Labels](https://localcontexts.org/labels/about-the-labels/) and apply them in the Local Contexts Hub with a free account. Researchers can create up to five Hub projects for free and generate [Notices](https://localcontexts.org/notices/about-the-notices/). Institutions and repositories can become paid members of Local Contexts.  
   
 
 To show these TK Labels and Notices in a Dataverse installation, the institution or hosting repository joins Local Contexts as a member and joins the Dataverse Integration Partnership. This is a sponsored agreement, begun in 2025, between Local Contexts and Harvard Dataverse on behalf of the Dataverse community. The installation applies for membership with Local Contexts, connects by entering its Dataverse address, and receives an API key to add to its configuration (Dataverse 6.9 or later). The integration partner account was created on April 2, 2025, and certified on October 30, 2025, and Harvard Dataverse Repository was the first institution-level member to connect. Administrators can switch the metadata block on for selected collections only, which is the recommended approach, so that only authorized depositors and curators create links.
 
-#### **Policy, pilot and governance**
+### **Policy, pilot and governance**
 
 Technology is only part of the work. Repositories also need policies for how Labels and Notices fit with licenses, terms of use and access settings. The Dataverse Local Contexts Integration Working Group, established as part of this integration work and now expanding to support policy development, includes members from Harvard Dataverse, [Borealis](https://borealisdata.ca/) (the Canadian Dataverse repository), the [Australian Data Archive](https://ada.edu.au/), the [Qualitative Data Repository](https://qdr.syr.edu/) (QDR) and other institutions, and has been meeting since 2025. Its work includes explorations into installation-level policies and workflows, controlled access to the metadata block, collection setup, intake forms, deposit agreements, and questions such as how to handle harvesting.
 
@@ -373,15 +361,15 @@ We are also seeking input and guidance from Indigenous elders and community lead
 
 [Call for Members to Join the Dataverse Local Contexts Integration Working Group](https://www.gdcc.io/working-groups/ids.html)
 
-#### **Community use cases**
+### **Community use cases**
 
 QDR is curating a case study, as part of the [Data Services for Indigenous Scholarship and Sovereignty (DSISS)](https://sites.uw.edu/dsissresearch/home/about-the-project/) project supported by the Andrew W. Mellon Foundation. It looks at how to keep community authority and provenance attached to Indigenous data at the project and file level, and QDR plans to republish its curation handbook with Indigenous data processes included.
 
-#### **Try it**
+### **Try it**
 
 You can test the integration on the Demo Dataverse in the Local Contexts testing collection ([demo.dataverse.org/dataverse/LCtests](https://demo.dataverse.org/dataverse/LCtests/)) using the Local Contexts sandbox Hub ([sandbox.localcontextshub.org](https://sandbox.localcontextshub.org)). Create a dataset, create a project in the sandbox, add the dataset DOI to the project, and click "Add Link" in Dataverse. If something does not work, tell the team or bring it to a meeting.
 
-#### **What comes next**
+### **What comes next**
 
   - An update, most likely in Dataverse 6.14, so that Label and Notice metadata stays in exports when Local Contexts retires its version 1 API.
   - Documentation in the Dataverse Guide, tooltips, and a webinar with Local Contexts and community partners.
@@ -389,7 +377,7 @@ You can test the integration on the Demo Dataverse in the Local Contexts testing
   - The pilot, installation-level policies, and the [call for members](https://www.gdcc.io/working-groups/ids.html) to join the Local Contexts Integration Working Group.
   - If you want to be part of either a working group or an advisory group, send an email to <support@dataverse.org>.
 
-#### **Talks and presentations**
+### **Talks and presentations**
 
 Presentations on the integration and related work. More talks are at [talks.dataverse.org](https://talks.dataverse.org).
 
@@ -398,7 +386,7 @@ Presentations on the integration and related work. More talks are at [talks.data
   - [IDS Toolkit Demo/Local Contexts - Dataverse (slides)](https://drive.google.com/file/d/1lnYVYsTdPwIjn-QY8hXOeaZ1BiAvbWsT/view?usp=share_link). April 3, 2023. [Ramin Soleymani-Fard](https://talks.dataverse.org/#/speaker/Ramin%20Soleymani-Fard). [Video](https://drive.google.com/file/d/1kWMdMDlqm-kDK5yexBqKhaYuPBgefZD6/view?usp=sharing).
   - [Keynote: Local Contexts - Traditional Knowledge Labels & Notices](https://osf.io/dafuy/). Dataverse Community Meeting 2022, June 14, 2022. [Jane Anderson](https://talks.dataverse.org/#/speaker/Jane%20Anderson).
 
-#### **Who built it**
+### **Who built it**
 
 The integration is the work of many people. A huge thank you to the following, with their affiliations:
 
@@ -422,6 +410,18 @@ The integration is the work of many people. A huge thank you to the following, w
 Thank you also to the early testers and design reviewers. The integration project is supported by Harvard IQSS and the NIH Generalist Repository Ecosystem Initiative (GREI). QDR's work is part of the Data Services for Indigenous Scholarship and Sovereignty (DSISS) project, supported by the Andrew W. Mellon Foundation.
 
 To learn more, visit [localcontexts.org](https://localcontexts.org) or contact the Dataverse team.
+
+## Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS {#ash-manda}
+
+Snehashish “Ash” Manda joined UNC’s Research Data Management Core (RDMC) in January 2026 as a research graduate assistant while completing a Master’s in Computer Science. RDMC introduced him to Dataverse by asking him to update the declarative infrastructure for an internal installation, and then to automate RDMC’s internal Dataverse GUI tests in containers. He went further, automating the entire Dataverse test suite in GitHub Actions, then contributing both test suites upstream to IQSS through a pull request.
+
+When the Dataverse team posted an opening for a quality assurance engineer and production support, the duties closely matched Ash’s existing work. He started working remotely on December 14 while completing his move to Cambridge.
+
+“Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
+
+Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
+
+## Community Voices {#community-voices}
 
 ### Building German National Research Data Portals with Dataverse Across Health and Agriculture {#nfdi-portals}
 
