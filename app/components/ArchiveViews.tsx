@@ -23,6 +23,7 @@ import { formatPresentationDate,
   type BlogPost,
   type CitationRecord,
   type EventRecord,
+  type LinkItem,
   type ProjectPage,
   type ReportRecord,
 } from "../archive-data";
@@ -69,16 +70,40 @@ function externalSource(href: string) {
   }
 }
 
+type FullUrls = Map<string, string>;
+
+/**
+ * Turn bare http(s) URLs in imported text into links, leaving trailing punctuation outside.
+ * The import shortened some long URLs with "…"; those link to the full address from the
+ * page's own links, or stay plain text when it has none.
+ */
+function Linkify({ text, full }: { text: string; full?: FullUrls }) {
+  const parts = text.split(/(https?:\/\/[^\s<>"]+)/g);
+  if (parts.length === 1) return <>{text}</>;
+  return (
+    <>
+      {parts.map((part, index) => {
+        if (index % 2 === 0) return part;
+        const url = part.replace(/[.,;:!?)\]'’”\\]+$/, "");
+        const href = url.endsWith("…") ? full?.get(url) : url;
+        if (!href) return part;
+        return <span key={index}><a href={href}>{url}</a>{part.slice(url.length)}</span>;
+      })}
+    </>
+  );
+}
+
 const listItem = (line: string) => line.length <= 110 && !/[.!?]$/.test(line);
 
 /** Render imported prose: paragraphs, with bullet and bare-line lists restored. */
-function TextContent({ text, title }: { text: string; title?: string }) {
+function TextContent({ text, title, links = [] }: { text: string; title?: string; links?: LinkItem[] }) {
   const blocks = textBlocks(text, title);
+  const full: FullUrls = new Map(links.map((link) => [link.text.trim(), link.href]));
   const nodes: React.ReactNode[] = [];
   let run: string[] = [];
   const flushRun = () => {
-    if (run.length >= 2) nodes.push(<ul key={nodes.length}>{run.map((line) => <li key={line}>{line}</li>)}</ul>);
-    else run.forEach((line) => nodes.push(<p key={nodes.length}>{line}</p>));
+    if (run.length >= 2) nodes.push(<ul key={nodes.length}>{run.map((line) => <li key={line}><Linkify full={full} text={line} /></li>)}</ul>);
+    else run.forEach((line) => nodes.push(<p key={nodes.length}><Linkify full={full} text={line} /></p>));
     run = [];
   };
   for (const block of blocks) {
@@ -86,14 +111,14 @@ function TextContent({ text, title }: { text: string; title?: string }) {
     if (lines.length === 1 && listItem(lines[0]) && !/:$/.test(lines[0])) { run.push(lines[0]); continue; }
     flushRun();
     if (lines.every((line) => /^[-•]/.test(line))) {
-      nodes.push(<ul key={nodes.length}>{lines.map((line) => <li key={line}>{line.replace(/^[-•]\s*/, "")}</li>)}</ul>);
+      nodes.push(<ul key={nodes.length}>{lines.map((line) => <li key={line}><Linkify full={full} text={line.replace(/^[-•]\s*/, "")} /></li>)}</ul>);
     } else if (lines.length >= 2 && lines.every(listItem)) {
-      nodes.push(<ul key={nodes.length}>{lines.map((line) => <li key={line}>{line}</li>)}</ul>);
+      nodes.push(<ul key={nodes.length}>{lines.map((line) => <li key={line}><Linkify full={full} text={line} /></li>)}</ul>);
     } else if (lines.length >= 3 && /:$/.test(lines[0]) && lines.slice(1).every((line) => line.length <= 200)) {
-      nodes.push(<p key={nodes.length}>{lines[0]}</p>);
-      nodes.push(<ul key={nodes.length}>{lines.slice(1).map((line) => <li key={line}>{line}</li>)}</ul>);
+      nodes.push(<p key={nodes.length}><Linkify full={full} text={lines[0]} /></p>);
+      nodes.push(<ul key={nodes.length}>{lines.slice(1).map((line) => <li key={line}><Linkify full={full} text={line} /></li>)}</ul>);
     } else {
-      nodes.push(<p key={nodes.length}>{block}</p>);
+      nodes.push(<p key={nodes.length}><Linkify full={full} text={block} /></p>);
     }
   }
   flushRun();
@@ -268,7 +293,7 @@ export function BlogDetailPage({ item }: { item: BlogPost }) {
           {item.images.map((image) => <img key={image.src} src={image.src} alt={image.alt} />)}
         </div>
       )}
-      <TextContent text={body} />
+      <TextContent text={body} links={item.links} />
     </DetailLayout>
   );
 }
@@ -354,7 +379,7 @@ export function ProjectContentPage({ item }: { item: ProjectPage }) {
           {item.images.map((image) => <img key={image.src} src={image.src} alt={image.alt} />)}
         </div>
       )}
-      {item.localPath === "/dataversetv" ? <DataverseTv /> : item.localPath === "/about" ? <AboutContent text={item.text} links={item.links} /> : ["/journals", "/institutions"].includes(item.localPath) ? <AudienceContent item={item} /> : <TextContent text={item.text} title={heading} />}
+      {item.localPath === "/dataversetv" ? <DataverseTv /> : item.localPath === "/about" ? <AboutContent text={item.text} links={item.links} /> : ["/journals", "/institutions"].includes(item.localPath) ? <AudienceContent item={item} /> : <TextContent text={item.text} title={heading} links={item.links} />}
     </DetailLayout>
   );
 }

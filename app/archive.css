@@ -358,9 +358,16 @@ h1, h2, h3, h4,
   padding-left: 23px;
 }
 
-.archive-prose a,
 .archive-resources a {
   color: var(--dv-ink);
+}
+
+/* Links inside imported prose, mostly bare URLs: styled like .markdown-prose links. */
+.archive-prose a {
+  color: var(--dv-orange-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
 
 /* Pages rewritten by hand in Markdown (content/best-practices/*.md). */

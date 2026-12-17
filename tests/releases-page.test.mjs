@@ -40,3 +40,20 @@ test("homepage and shared navigation reach the new releases page", async () => {
     assert.ok(page.includes('src="/dataverse-motion.js"'));
   }
 });
+
+test("bare URLs in blog post text are links, with trailing punctuation left outside", async () => {
+  for (const tag of ["v6.12.1", "v6.12", "v6.11"]) {
+    const slug = tag.slice(1).replaceAll(".", "");
+    const month = {"v6.12.1": "2026/10", "v6.12": "2026/09", "v6.11": "2026/07"}[tag];
+    const page = await render(`/news/${month}/dataverse-software-${slug}-release`);
+    const url = `https://github.com/IQSS/dataverse/releases/tag/${tag}`;
+    assert.ok(page.includes(`<a href="${url}">${url}</a>`), tag);
+  }
+  const blog = await render("/blog/latest-dataverse-update-adds-support-schemaorg");
+  assert.ok(!/<a href="[^"]*[.,;:)]">/.test(blog));
+});
+
+test("a URL the import shortened with an ellipsis links to its full address", async () => {
+  const page = await render("/blog/fighting-spam-dataverse-installations");
+  assert.ok(page.includes('href="https://www.4kcc.com/blog/2019/04/15/fighting-spam/?doing_wp_cron=1666975394.1482779979705810546875">https://www.4kcc.com/blog/2019/04/15/fighting-spam/?doing_wp_cron=16669…</a>'));
+});
