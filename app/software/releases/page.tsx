@@ -20,7 +20,7 @@ const inYear = (year: number) => releases.filter(r => r.date.startsWith(String(y
 function ReleaseChart() {
   return <figure className="release-chart" aria-labelledby="release-chart-title">
     <div className="release-chart-heading">
-      <div><h2 id="release-chart-title">Every Release, Year by Year</h2><p>Each point is a release. Select a version for its release notes.</p></div>
+      <div><h2 id="release-chart-title">Dataverse Releases over the Years</h2><p>Each point is a release. Select a version for its release notes.</p></div>
       <div className="release-legend" role="group" aria-label="Version series">{[4, 5, 6].map(series => <span key={series}><i className={`series-${series}`} aria-hidden="true" />{series}.x</span>)}</div>
     </div>
     <div className="release-chart-scroll" tabIndex={0} role="group" aria-label="Release timeline, 2015 through 2026. Scroll horizontally on small screens. Full dates are listed below.">
