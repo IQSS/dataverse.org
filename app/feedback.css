@@ -310,7 +310,7 @@ footer > div:last-child { flex-wrap: wrap; }
 @media (min-width: 1180px) {
   .newsletter-markdown { max-width: 1140px; display: grid; grid-template-columns: minmax(0, 760px) 320px; column-gap: 60px; }
   .newsletter-markdown > * { grid-column: 1; }
-  .newsletter-markdown > ul:first-of-type { grid-column: 2; grid-row: 5 / span 999; position: sticky; top: 24px; align-self: start; columns: 1; margin: 56px 0 0; max-height: calc(100vh - 48px); overflow-y: auto; }
+  .newsletter-markdown > ul:first-of-type { grid-column: 2; grid-row: 5 / span 999; position: sticky; top: 24px; align-self: start; columns: auto; column-count: auto; margin: 56px 0 0; max-height: calc(100vh - 48px); overflow-y: auto; }
 }
 @media (max-width: 700px) { .newsletter-markdown > ul:first-of-type { columns: 1; padding: 20px; } .newsletter-markdown h2[id] { font-size: 26px; margin-top: 48px; } .newsletter-markdown h3[id], .newsletter-markdown h2[id] + h2[id] { font-size: 22px; } }
 @media (max-width: 900px) { .community-connection-grid { grid-template-columns: 1fr; } }
