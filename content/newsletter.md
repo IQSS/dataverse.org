@@ -24,6 +24,7 @@ The December 2026 holiday edition. In this issue:
 - [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
 - [Community Tools](#community-tools)
   - [Certify: A Replication Certificate for Dataverse Datasets](#certify)
+  - [Building a Dataverse README Generator Tool](#readme-generator)
 - [Featured Installations](#featured-installations)
   - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
   - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
@@ -32,7 +33,6 @@ The December 2026 holiday edition. In this issue:
   - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
 - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
 - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
-- [Building a Dataverse README Generator Tool](#readme-generator)
 - [Quality Check: A Set of Tools for Curators](#quality-check-tools)
 - [Building German National Research Data Portals with Dataverse Across Health and Agriculture](#nfdi-portals)
 - [Spotted: Dataverse at EDDI 2026](#eddi-2026)
@@ -149,6 +149,18 @@ During the beta, datasets remain on Demo Dataverse, Dataverse's test site, and t
 Certify is free for academic and non-commercial research use under its license, and the checking program is open source. To run it on your own infrastructure, or to share feedback, email Katalina Toth at <ktoth@iq.harvard.edu>.
 
 Watch the [recording](https://drive.google.com/file/d/1pNW3o5kK7Hr4TJK9wRP5eRuoIxrvBCCV/view?usp=drive_link), view the [slides](https://docs.google.com/presentation/d/1R_EH488v3NQo5JC_LO3jNGj01mfTwpMY/edit?usp=sharing&ouid=117275479921759507378&rtpof=true&sd=true), or read the [notes](https://docs.google.com/document/d/1H0qGR_xtUvNjfO62pfXkOhM8GO7hZAMNJjJHF8lAcAc/edit?usp=sharing) from the call. The recording and slides are also on [DataverseTV](https://dataverse.org/dataversetv). Join the discussion on [Zulip](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/Certify.20Replication.20Software.20Version.200.20is.20Live/near/637557644) or [Google Groups](https://groups.google.com/g/dataverse-community/c/-nToKJKKxUs/m/IpYHqqySBAAJ).
+
+### Building a Dataverse README Generator Tool {#readme-generator}
+
+Submitted by Amber Leahey, Associate Director, Scholars Portal & Borealis.
+
+At [Borealis](https://borealisdata.ca), the Canadian Dataverse repository, we have been working closely with our community to understand how researchers can generate README files by reusing the metadata they enter during the deposit process. Fields from the Dataverse citation and other metadata blocks, as well as licensing, terms, file and folder hierarchy and variable metadata, can be reused to generate a README file that accompanies any deposit.
+
+A set of basic README fields, or optional advanced fields, can be used to generate the file. Users select the fields to include in the tool's interface and can add custom edits before saving the README to their dataset in Dataverse.
+
+The prototype README Generator tool uses a template based on the findings of the Borealis README Working Group, which also developed the [Borealis README Recommendations](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/CJ5X5O). Because it reuses metadata through the Dataverse system and its APIs, the tool is designed for use with any Dataverse installation.
+
+[Try the prototype README Generator](https://scholarsportal.github.io/README-generator-prototype/) now. It works with any public Borealis dataset DOI. The team welcomes your feedback as it prepares to release the tool for use with any installation, and you can contact them at <info@borealisdata.ca>.
 
 ## Featured Installations {#featured-installations}
 
@@ -390,18 +402,6 @@ When the Dataverse team posted an opening for a quality assurance engineer and p
 “Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
 
 Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
-
-## Building a Dataverse README Generator Tool {#readme-generator}
-
-Submitted by Amber Leahey, Associate Director, Scholars Portal & Borealis.
-
-At [Borealis](https://borealisdata.ca), the Canadian Dataverse repository, we have been working closely with our community to understand how researchers can generate README files by reusing the metadata they enter during the deposit process. Fields from the Dataverse citation and other metadata blocks, as well as licensing, terms, file and folder hierarchy and variable metadata, can be reused to generate a README file that accompanies any deposit.
-
-A set of basic README fields, or optional advanced fields, can be used to generate the file. Users select the fields to include in the tool's interface and can add custom edits before saving the README to their dataset in Dataverse.
-
-The prototype README Generator tool uses a template based on the findings of the Borealis README Working Group, which also developed the [Borealis README Recommendations](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/CJ5X5O). Because it reuses metadata through the Dataverse system and its APIs, the tool is designed for use with any Dataverse installation.
-
-[Try the prototype README Generator](https://scholarsportal.github.io/README-generator-prototype/) now. It works with any public Borealis dataset DOI. The team welcomes your feedback as it prepares to release the tool for use with any installation, and you can contact them at <info@borealisdata.ca>.
 
 ## Quality Check: A Set of Tools for Curators {#quality-check-tools}
 
