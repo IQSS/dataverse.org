@@ -41,6 +41,7 @@ The December 2026 holiday edition. In this issue:
 - [Team Arrivals and Departures](#team-arrivals-departures)
   - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
   - [Welcome, Vera Clemens: A New Developer on the Dataverse Core Team](#vera-clemens)
+  - [Thank You, Guillermo Portas, Germán Saracca, and Alexis Guanche](#agile-monkeys-farewell)
 - [Season’s Greetings from the Dataverse Team](#seasons-greetings)
 
 ## Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery {#technological-frontier}
@@ -470,6 +471,10 @@ Please join us in congratulating and welcoming Ash as he begins full-time work w
 ### Welcome, Vera Clemens: A New Developer on the Dataverse Core Team {#vera-clemens}
 
 Dataverse welcomed Vera Clemens, from the ZB MED – Information Centre for Life Sciences, to the Dataverse core team. Vera joins Jim Myers, Oliver Bertuch, and Eryk Kulikowski as the fourth external developer to partner with us in moving the Dataverse software platform forward.
+
+### Thank You, Guillermo Portas, Germán Saracca, and Alexis Guanche {#agile-monkeys-farewell}
+
+Guillermo Portas, Germán Saracca, and Alexis Guanche, who worked with the Dataverse Project as members of the [Agile Monkeys](https://www.theagilemonkeys.com) team, departed in 2025. We thank them for their contributions to Dataverse and wish them well in what comes next.
 
 ## Season’s Greetings from the Dataverse Team {#seasons-greetings}
 
