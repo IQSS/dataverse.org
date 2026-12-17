@@ -25,6 +25,7 @@ The December 2026 holiday edition. In this issue:
 - [Community Tools](#community-tools)
   - [Certify: A Replication Certificate for Dataverse Datasets](#certify)
   - [Building a Dataverse README Generator Tool](#readme-generator)
+  - [Quality Check: A Set of Tools for Curators](#quality-check-tools)
 - [Featured Installations](#featured-installations)
   - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
   - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
@@ -33,7 +34,6 @@ The December 2026 holiday edition. In this issue:
   - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
 - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
 - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
-- [Quality Check: A Set of Tools for Curators](#quality-check-tools)
 - [Building German National Research Data Portals with Dataverse Across Health and Agriculture](#nfdi-portals)
 - [Spotted: Dataverse at EDDI 2026](#eddi-2026)
 - [A New Beginning](#a-new-beginning)
@@ -161,6 +161,23 @@ A set of basic README fields, or optional advanced fields, can be used to genera
 The prototype README Generator tool uses a template based on the findings of the Borealis README Working Group, which also developed the [Borealis README Recommendations](https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/CJ5X5O). Because it reuses metadata through the Dataverse system and its APIs, the tool is designed for use with any Dataverse installation.
 
 [Try the prototype README Generator](https://scholarsportal.github.io/README-generator-prototype/) now. It works with any public Borealis dataset DOI. The team welcomes your feedback as it prepares to release the tool for use with any installation, and you can contact them at <info@borealisdata.ca>.
+
+### Quality Check: A Set of Tools for Curators {#quality-check-tools}
+
+Submitted by Dario, Repository Manager, DATA@Unimi, University of Milan.
+
+Dario, repository manager of DATA@Unimi, the Dataverse repository of the University of Milan, has shared a set of tools for curators with the Dataverse community. The tools were described in [a post on the Dataverse Community Google Group](https://groups.google.com/g/dataverse-community/c/COlM4F5Ke94/m/XfE-mqPBAQAJ).
+
+The four tools are described in detail in [a dataset on the DATA@Unimi repository](https://dataverse.unimi.it/dataset.xhtml?persistentId=doi:10.13130/RD_UNIMI/WRT90B). All four are for the support team, meaning the data stewards and Dario, and they mainly help check the FAIRness of datasets and keep the publishing workflow on track.
+
+- CheckDs.py analyzes a selected collection and its subcollections and reports a lot of information in CSV format, which makes it simpler to manage the FAIRness characteristics of datasets.
+- ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, the user automatically becomes its admin, and the team downgrades that permission.
+- CheckNewDs.py monitors newly published datasets, so the team can keep track of everything that is published.
+- CheckDraftDs.py monitors unpublished dataset drafts to identify records that need attention and to give an overview of dataset preparation and publication activity.
+
+Dario implemented the tools with help from the data stewards, who helped define the requirements. Together they listed everything the tools should do, and then he started building them.
+
+Because the tools are built for the support team, their impact is limited to the team itself. They are meant to make the team’s work easier, and there is no immediate impact on the DATA@Unimi user community.
 
 ## Featured Installations {#featured-installations}
 
@@ -402,23 +419,6 @@ When the Dataverse team posted an opening for a quality assurance engineer and p
 “Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
 
 Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
-
-## Quality Check: A Set of Tools for Curators {#quality-check-tools}
-
-Submitted by Dario, Repository Manager, DATA@Unimi, University of Milan.
-
-Dario, repository manager of DATA@Unimi, the Dataverse repository of the University of Milan, has shared a set of tools for curators with the Dataverse community. The tools were described in [a post on the Dataverse Community Google Group](https://groups.google.com/g/dataverse-community/c/COlM4F5Ke94/m/XfE-mqPBAQAJ).
-
-The four tools are described in detail in [a dataset on the DATA@Unimi repository](https://dataverse.unimi.it/dataset.xhtml?persistentId=doi:10.13130/RD_UNIMI/WRT90B). All four are for the support team, meaning the data stewards and Dario, and they mainly help check the FAIRness of datasets and keep the publishing workflow on track.
-
-- CheckDs.py analyzes a selected collection and its subcollections and reports a lot of information in CSV format, which makes it simpler to manage the FAIRness characteristics of datasets.
-- ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, the user automatically becomes its admin, and the team downgrades that permission.
-- CheckNewDs.py monitors newly published datasets, so the team can keep track of everything that is published.
-- CheckDraftDs.py monitors unpublished dataset drafts to identify records that need attention and to give an overview of dataset preparation and publication activity.
-
-Dario implemented the tools with help from the data stewards, who helped define the requirements. Together they listed everything the tools should do, and then he started building them.
-
-Because the tools are built for the support team, their impact is limited to the team itself. They are meant to make the team’s work easier, and there is no immediate impact on the DATA@Unimi user community.
 
 ## Building German National Research Data Portals with Dataverse Across Health and Agriculture {#nfdi-portals}
 
