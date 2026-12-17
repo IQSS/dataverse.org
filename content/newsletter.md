@@ -13,7 +13,7 @@ News and stories from the Dataverse Project and its global community, collected 
 
 ## December 2026
 
-The December 2026 holiday edition. In this issue:
+The December 2026 holiday edition. Use the menu to jump to any story in this issue.
 
 - [Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery](#technological-frontier)
 - [2026 in Review: A Year of Growth and Steady Releases](#2026-in-review)
