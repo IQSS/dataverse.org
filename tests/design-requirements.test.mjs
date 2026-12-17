@@ -132,6 +132,7 @@ test("newsletter page renders from hand-editable Markdown and is linked from Com
   for (const [tag, anchor] of [["h2", "community-tools"], ["h3", "certify"], ["h3", "readme-generator"], ["h3", "quality-check-tools"], ["h2", "community-voices"], ["h2", "new-integrations"], ["h2", "local-contexts"], ["h2", "team-arrivals-departures"], ["h3", "ash-manda"], ["h3", "vera-clemens"], ["h3", "durand-kraffmiller-farewell"], ["h3", "agile-monkeys-farewell"], ["h3", "nfdi-portals"], ["h3", "eddi-2026"], ["h3", "a-new-beginning"], ["h2", "featured-installations"], ["h3", "rijksmuseum"], ["h3", "ukraine-national-repository"], ["h2", "working-groups"], ["h3", "internationalization-wg"], ["h3", "local-contexts-working-group"]]) assert.match(page, new RegExp(`<${tag} id="${anchor}"`), anchor);
   // Ash Manda's photo renders with descriptive alt text.
   assert.match(page, /<img[^>]*src="\/newsletter\/ash-manda\.jpg"[^>]*alt="Ash Manda smiling and giving a thumbs up"|<img[^>]*alt="Ash Manda smiling and giving a thumbs up"[^>]*src="\/newsletter\/ash-manda\.jpg"/);
+  assert.match(page, /<img[^>]*src="\/newsletter\/ukraine-repository-team\.jpg"[^>]*alt="[^"]+"|<img[^>]*alt="[^"]+"[^>]*src="\/newsletter\/ukraine-repository-team\.jpg"/);
   // The "In this issue" list links to anchors that exist.
   for (const match of markdown.matchAll(/\]\(#([a-z0-9-]+)\)/g)) assert.ok(anchors.includes(match[1]), match[1]);
 });

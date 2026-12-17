@@ -205,6 +205,10 @@ So we know data about science very well. The repository is our step towards the 
 
 The project group building the National Research Data Repository of Ukraine on the Dataverse platform is still small: seven people. Two of them are researchers who also work at Vinnytsia National Technical University and live in Vinnytsia. The others live and work in Kyiv, Ukraine's capital.
 
+![The seven members of the repository project group in a video call, shown in a grid of two rows](/newsletter/ukraine-repository-team.jpg)
+
+*The project group, meeting online.*
+
 In the early stage of the project, when we were choosing and configuring the software, we received invaluable help from the Harvard Dataverse Ambassador, Slava (Vyacheslav) Tykhonov, who is originally from Ukraine. Slava is Head of AI and Interoperability at CODATA. He has worked for more than 25 years in AI, research, and innovation for national and international research infrastructures; has long been an active member of the open-source community; and since June 2025 has served as a Harvard Dataverse Ambassador. We sincerely thank him for his work on our repository and very much hope to keep working together.
 
 ***When did you decide you needed a data repository? Was there a specific moment or event that made it feel urgent? What did you hope this repository would do for your community, your field, or future generations?***
