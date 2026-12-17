@@ -40,6 +40,7 @@ The December 2026 holiday edition. In this issue:
   - [A New Beginning](#a-new-beginning)
 - [Team Arrivals and Departures](#team-arrivals-departures)
   - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
+  - [Welcome, Vera Clemens: A New Developer on the Dataverse Core Team](#vera-clemens)
 - [Season’s Greetings from the Dataverse Team](#seasons-greetings)
 
 ## Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery {#technological-frontier}
@@ -467,6 +468,10 @@ When the Dataverse team posted an opening for a quality assurance engineer and p
 “Ash is a force of nature, and a really nice guy to work with. IQSS made a great hire,” said Don Sizemore, Assistant Director of Data Information Systems at RDMC. Leonid Andreev added: “I am confident that he will continue contributing to efforts benefiting RDMC and all other Dataverse instances.”
 
 Please join us in congratulating and welcoming Ash as he begins full-time work with IQSS.
+
+### Welcome, Vera Clemens: A New Developer on the Dataverse Core Team {#vera-clemens}
+
+Dataverse welcomed Vera Clemens, from the ZB MED – Information Centre for Life Sciences, to the Dataverse core team. Vera joins Jim Myers, Oliver Bertuch, and Eryk Kulikowski as the fourth external developer to partner with us in moving the Dataverse software platform forward.
 
 ## Season’s Greetings from the Dataverse Team {#seasons-greetings}
 
