@@ -29,7 +29,7 @@ The December 2026 holiday edition. In this issue:
 - [Featured Installations](#featured-installations)
   - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
   - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
-- [Working Groups](#working-groups)
+- [New Working Groups](#working-groups)
   - [Internationalization Working Group…reborn!](#internationalization-wg)
   - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
 - [New Integrations](#new-integrations)
@@ -299,7 +299,7 @@ We would also like to be asked about people: about the librarians in universitie
 
 Dataverse gave us what we could not have built ourselves in a year: a mature, open platform with ready-made institutional collections, roles and a dataset review workflow, versioning, integration with DataCite and ORCID, and support for localization. Open source means our national infrastructure does not depend on licenses or a commercial vendor. The documentation and experience of other installations meant we did not have to reinvent the wheel.
 
-## Working Groups {#working-groups}
+## New Working Groups {#working-groups}
 
 ### Internationalization Working Group…reborn! {#internationalization-wg}
 
