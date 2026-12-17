@@ -461,6 +461,8 @@ The initiative involves the two members of the Research Data Management team at 
 
 ### Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS {#ash-manda}
 
+![Ash Manda smiling and giving a thumbs up](/newsletter/ash-manda.jpg)
+
 Snehashish “Ash” Manda joined UNC’s Research Data Management Core (RDMC) in January 2026 as a research graduate assistant while completing a Master’s in Computer Science. RDMC introduced him to Dataverse by asking him to update the declarative infrastructure for an internal installation, and then to automate RDMC’s internal Dataverse GUI tests in containers. He went further, automating the entire Dataverse test suite in GitHub Actions, then contributing both test suites upstream to IQSS through a pull request.
 
 When the Dataverse team posted an opening for a quality assurance engineer and production support, the duties closely matched Ash’s existing work. He started working remotely on December 14 while completing his move to Cambridge.
