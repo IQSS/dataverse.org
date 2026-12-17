@@ -449,6 +449,10 @@ body.midcentury .ecosystem-figure.community-figure .node-researchers, .community
 .archive-embed p a { color: #A84A1D; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 700px) { .archive-embed iframe { height: 640px; } }
 
+.site-search-page { padding: 48px var(--content-gutter) 80px; }
+.site-search-content { width: 100%; max-width: 1440px; margin-inline: auto; }
+.site-search-page .archive-category { margin: 0 0 20px; font-size: 12px; line-height: 1.5; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; color: var(--dv-orange-ink); }
+.site-search-page h1 { margin: 0 0 24px; font-size: clamp(46px, 6vw, 80px); font-weight: 600; line-height: 1.05; letter-spacing: -.04em; }
 .site-search form { display: grid; gap: 8px; margin: 8px 0 14px; }
 .site-search label { font: 600 13px/1.4 var(--font-montserrat), Montserrat, sans-serif; letter-spacing: .04em; text-transform: uppercase; }
 .site-search input { width: 100%; max-width: 640px; padding: 12px 16px; font-size: 18px; border: 2px solid var(--dv-orange); border-radius: 12px; background: #fff; color: var(--ink); }
