@@ -11,14 +11,14 @@ async function render(path) {
   return response.text();
 }
 
-test("release timeline preserves all 79 source entries and exposes every release note", async () => {
+test("release timeline preserves all 80 source entries and exposes every release note", async () => {
   const releases = JSON.parse(await readFile(new URL("../data/releases.json", import.meta.url), "utf8"));
-  assert.equal(releases.length, 79);
-  assert.equal(new Set(releases.map(r => r.tag)).size, 79);
-  assert.deepEqual(releases[0], {date: "2026-09-17", tag: "v6.12"});
+  assert.equal(releases.length, 80);
+  assert.equal(new Set(releases.map(r => r.tag)).size, 80);
+  assert.deepEqual(releases[0], {date: "2026-10-08", tag: "v6.12.1"});
   assert.deepEqual(releases.at(-1), {date: "2015-05-20", tag: "4.0"});
   const page = await render("/releases");
-  const expectedCounts = [6,8,9,8,11,7,7,6,4,4,5,4];
+  const expectedCounts = [6,8,9,8,11,7,7,6,4,4,5,5];
   for (let year = 2015; year <= 2026; year++) {
     assert.equal(releases.filter(r => r.date.startsWith(String(year))).length, expectedCounts[year-2015]);
   }

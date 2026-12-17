@@ -2,7 +2,7 @@
   "source": "https://dataverse.org/",
   "capturedAt": "2026-08-24",
   "counts": {
-    "blogPosts": 95,
+    "blogPosts": 97,
     "presentations": 174,
     "publications": 45,
     "events": 14,
@@ -10,6 +10,54 @@
     "pages": 48
   },
   "blogPosts": [
+    {
+      "title": "Dataverse Software 6.12.1 Release",
+      "href": "https://dataverse.org/news/2026/10/dataverse-software-6121-release",
+      "text": "Dataverse Software 6.12.1 Release\nOctober 08, 2026\n\nDataverse 6.12.1 is now available with performance improvements, bug fixes, and security updates.\n\nHighlights for Dataverse 6.12.1 include:\n\n- Faster \"Edit Metadata\" page, with languages loaded on demand\n\n- Faster dataset and file pages for datasets with many files\n\n- New and improved APIs\n\n- Bug fixes\n\n- Security fixes\n\n- Platform update: Payara upgraded to 7.2026.9\n\nNew installations require PostgreSQL 17 or later.\n\nThank you to all community members who contributed code, suggestions, bug reports, and other assistance across the project.\n\nView release details and upgrade instructions here:\n\nhttps://github.com/IQSS/dataverse/releases/tag/v6.12.1\n\nShare on:\nFacebook\nTwitter\nLinkedin",
+      "links": [
+        {
+          "href": "https://github.com/IQSS/dataverse/releases/tag/v6.12.1",
+          "text": "https://github.com/IQSS/dataverse/releases/tag/v6.12.1"
+        },
+        {
+          "href": "https://dataverse.org/#facebook",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://dataverse.org/#twitter",
+          "text": "Twitter"
+        },
+        {
+          "href": "https://dataverse.org/#linkedin",
+          "text": "Linkedin"
+        }
+      ],
+      "images": []
+    },
+    {
+      "title": "Dataverse Software 6.12 Release",
+      "href": "https://dataverse.org/news/2026/09/dataverse-software-612-release",
+      "text": "Dataverse Software 6.12 Release\nSeptember 17, 2026\n\nDataverse 6.12 is now available with several new features, bug fixes, and improvements.\n\nHighlights for Dataverse 6.12 include:\n\n- HTML support in file descriptions\n\n- \"Translator\" as a contributor type\n\n- Multiple PID services per field in external vocabulary scripts (for example, ORCID and ROR for Author)\n\n- New and improved APIs\n\n- Bug fixes\n\n- Security fixes\n\n- Performance improvements\n\nThank you to all community members who contributed code, suggestions, bug reports, and other assistance across the project.\n\nView release details and upgrade instructions here:\n\nhttps://github.com/IQSS/dataverse/releases/tag/v6.12\n\nShare on:\nFacebook\nTwitter\nLinkedin",
+      "links": [
+        {
+          "href": "https://github.com/IQSS/dataverse/releases/tag/v6.12",
+          "text": "https://github.com/IQSS/dataverse/releases/tag/v6.12"
+        },
+        {
+          "href": "https://dataverse.org/#facebook",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://dataverse.org/#twitter",
+          "text": "Twitter"
+        },
+        {
+          "href": "https://dataverse.org/#linkedin",
+          "text": "Linkedin"
+        }
+      ],
+      "images": []
+    },
     {
       "title": "Dataverse Software 6.11 Release",
       "href": "https://dataverse.org/news/2026/07/dataverse-software-611-release",
