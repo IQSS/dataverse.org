@@ -125,9 +125,11 @@ test("newsletter page renders from hand-editable Markdown and is linked from Com
   assert.ok(page.includes('href="/events">Back to Contribute</a>'));
   assert.ok(!page.includes("Story headline"));
   // Every "{#anchor}" in the Markdown becomes the heading's id and is hidden from the visible text.
-  const anchors = [...markdown.matchAll(/^## .*\{#([a-z0-9-]+)\}\s*$/gm)].map(match => match[1]);
+  const anchors = [...markdown.matchAll(/^#{2,3} .*\{#([a-z0-9-]+)\}\s*$/gm)].map(match => match[1]);
   for (const anchor of anchors) assert.ok(page.includes(`id="${anchor}"`), anchor);
   assert.ok(!page.includes("{#"));
+  // Stories inside a group are level-3 headings with their anchor; the group itself is level 2.
+  for (const [tag, anchor] of [["h2", "community-tools"], ["h3", "certify"], ["h2", "featured-installations"], ["h3", "rijksmuseum"], ["h3", "ukraine-national-repository"]]) assert.match(page, new RegExp(`<${tag} id="${anchor}"`), anchor);
   // The "In this issue" list links to anchors that exist.
   for (const match of markdown.matchAll(/\]\(#([a-z0-9-]+)\)/g)) assert.ok(anchors.includes(match[1]), match[1]);
 });

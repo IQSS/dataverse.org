@@ -23,9 +23,10 @@ The December 2026 holiday edition. In this issue:
 - [New Installations in 2026](#new-installations-2026)
 - [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
 - [Community Tools](#community-tools)
-- [Certify: A Replication Certificate for Dataverse Datasets](#certify)
-- [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
-- [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
+  - [Certify: A Replication Certificate for Dataverse Datasets](#certify)
+- [Featured Installations](#featured-installations)
+  - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
+  - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
 - [Internationalization Working Group…reborn!](#internationalization-wg)
 - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
 - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
@@ -122,11 +123,11 @@ Community members presented several tools on community calls this quarter:
 
 Notes and recordings for each call are on the [Community Calls page](https://dataverse.org/community-calls).
 
-## Certify: A Replication Certificate for Dataverse Datasets {#certify}
+### Certify: A Replication Certificate for Dataverse Datasets {#certify}
 
 [Certify](https://certify.iq.harvard.edu), new software from Harvard's Institute for Quantitative Social Science (IQSS), adds a replication certificate to a Dataverse dataset. The certificate is a sealed, dated record showing that the author's analysis was rerun from the deposited files and produced the reported results. Katalina Toth presented Certify on the December 1 community call, and version 0 is now available for beta testing.
 
-### **How it works**
+#### **How it works**
 
   - Authors put all the files needed for replication in one folder. Confidential data is the exception.
   - Authors run Certify on their own computer, and Certify never changes their original files.
@@ -135,11 +136,11 @@ Notes and recordings for each call are on the [Community Calls page](https://dat
   - Nothing becomes public until the author publishes the dataset. The certificate then appears on the dataset page as its own block of fields, and the certificate and README are listed in the file list.
   - A dataset that has entered certification must be issued a certificate before it can be published. A dataset that never entered certification can be published as usual.
 
-### **Repeatability grades**
+#### **Repeatability grades**
 
 Every certificate carries a repeatability grade, from T0 (identical to the byte) to T1-reported (equal to four significant figures). A dataset can still be published with a lower grade, and authors can make changes and certify again. A large difference (T2) prevents certification unless the author discloses it.
 
-### **During the beta**
+#### **During the beta**
 
 During the beta, datasets remain on Demo Dataverse, Dataverse's test site, and the Certify archive at Harvard keeps the certificates, where anyone can look them up. Certify works with R and Python, and Stata support is in progress.  
   
@@ -148,11 +149,13 @@ Certify is free for academic and non-commercial research use under its license, 
 
 Watch the [recording](https://drive.google.com/file/d/1pNW3o5kK7Hr4TJK9wRP5eRuoIxrvBCCV/view?usp=drive_link), view the [slides](https://docs.google.com/presentation/d/1R_EH488v3NQo5JC_LO3jNGj01mfTwpMY/edit?usp=sharing&ouid=117275479921759507378&rtpof=true&sd=true), or read the [notes](https://docs.google.com/document/d/1H0qGR_xtUvNjfO62pfXkOhM8GO7hZAMNJjJHF8lAcAc/edit?usp=sharing) from the call. The recording and slides are also on [DataverseTV](https://dataverse.org/dataversetv). Join the discussion on [Zulip](https://dataverse.zulipchat.com/#narrow/channel/375707-community/topic/Certify.20Replication.20Software.20Version.200.20is.20Live/near/637557644) or [Google Groups](https://groups.google.com/g/dataverse-community/c/-nToKJKKxUs/m/IpYHqqySBAAJ).
 
-## Launched: Rijksmuseum Research Data Repository {#rijksmuseum}
+## Featured Installations {#featured-installations}
+
+### Launched: Rijksmuseum Research Data Repository {#rijksmuseum}
 
 The Rijksmuseum in Amsterdam has launched a research data repository to make its research data openly available to everyone. The first data will come from Operation Night Watch, the museum's largest conservation and research project, including large scientific datasets. Data from other research and conservation projects is planned to follow over the coming years. 4Science implemented the repository on Dataverse. [Read the Rijksmuseum's announcement](https://theartofinformation.org/2026/11/18/the-rijksmuseum-research-data-repository-making-rijksmuseum-research-data-accessible-to-the-world/). [Read 4Science’s post](https://4science.com/the-new-rijksmuseum-research-data-repository/).
 
-## Building the National Research Data Repository of Ukraine {#ukraine-national-repository}
+### Building the National Research Data Repository of Ukraine {#ukraine-national-repository}
 
 The Dataverse Project team interviewed the team that manages the [uard.dntb.gov.ua](https://uard.dntb.gov.ua/) Dataverse installation. This is their story.
 
