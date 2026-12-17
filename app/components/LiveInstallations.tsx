@@ -47,6 +47,9 @@ const fit = ({ x, y, zoom }: View): View => {
   return { zoom, x: Math.min(Math.max(x, 0), W - W / zoom), y: Math.min(Math.max(y, 0), H - H / zoom) };
 };
 
+
+// Issue #93: the founding repository is drawn larger, ringed and labelled, and last so nothing covers it.
+const isHarvard = (item: { url: string }) => new URL(item.url).hostname === "dataverse.harvard.edu";
 export function InstallationDots({ land, hideDirectory }: { land: ReactNode; hideDirectory: boolean }) {
   const installations = useInstallations();
   const [view, setView] = useState<View>({ x: 0, y: 0, zoom: 1 });
@@ -102,9 +105,10 @@ export function InstallationDots({ land, hideDirectory }: { land: ReactNode; hid
         onDoubleClick={(event) => { if (!(event.target as Element).closest(".map-repository-link")) { const [cx, cy] = toMap(event); zoomAt(2, cx, cy); } }}>
         <title id="installation-map-title">Dataverse installations around the world</title>
         {land}
-        <g className="map-locations">{installations.map((item) => <a className="map-repository-link" key={item.url} href={item.url} target="_blank" rel="noopener noreferrer" data-name={item.name} data-meta={`${item.country}${since(item)}`} data-desc={blurb(item.description)} data-stats={stats(item.url)} aria-label={`${item.name} — ${item.country}${item.launch_year ? `, since ${item.launch_year}` : ""} (opens in a new tab)`}>
-          <circle className="map-location-halo" cx={item.point[0]} cy={item.point[1]} r={7 / view.zoom} aria-hidden="true"/>
-          <circle className="map-location-dot" cx={item.point[0]} cy={item.point[1]} r={4 / view.zoom}/>
+        <g className="map-locations">{[...installations].sort((a, b) => Number(isHarvard(a)) - Number(isHarvard(b))).map((item) => <a className={`map-repository-link${isHarvard(item) ? " map-founding" : ""}`} key={item.url} href={item.url} target="_blank" rel="noopener noreferrer" data-name={item.name} data-meta={`${item.country}${since(item)}`} data-desc={blurb(item.description)} data-stats={stats(item.url)} aria-label={`${item.name} — ${item.country}${item.launch_year ? `, since ${item.launch_year}` : ""} (opens in a new tab)`}>
+          <circle className="map-location-halo" cx={item.point[0]} cy={item.point[1]} r={(isHarvard(item) ? 13 : 7) / view.zoom} aria-hidden="true"/>
+          <circle className="map-location-dot" cx={item.point[0]} cy={item.point[1]} r={(isHarvard(item) ? 8 : 4) / view.zoom}/>
+          {isHarvard(item) && <text className="map-founding-label" x={item.point[0] + 17 / view.zoom} y={item.point[1] + 5 / view.zoom} fontSize={15 / view.zoom} aria-hidden="true">Harvard Dataverse</text>}
         </a>)}</g>
       </svg>
       <MapTooltip />

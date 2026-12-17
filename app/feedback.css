@@ -211,6 +211,10 @@ footer > div:last-child { flex-wrap: wrap; }
 .map-location-dot, .map-repository-link:visited .map-location-dot { fill: var(--dv-orange); }
 .map-repository-link:is(:hover, :focus-visible) .map-location-dot { fill: #f0a070; stroke: var(--dv-orange); stroke-width: 2; }
 .map-repository-link:is(:hover, :focus-visible) .map-location-halo { opacity: 1; }
+.map-founding .map-location-halo { opacity: 1; stroke-width: 2; }
+.map-founding .map-location-dot { fill: var(--dv-orange-ink); }
+.map-founding-label { fill: var(--dv-orange-ink); font-weight: 700; paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.installation-map.zoomed .map-founding-label { stroke-width: calc(4px / var(--map-zoom, 1)); }
 .map-credit { margin: 0; padding: 14px 24px; border-top: 1px solid #e2b49c; }
 .map-credit a { margin-left: 0; }
 .map-directory { margin: 0 24px 24px; }
