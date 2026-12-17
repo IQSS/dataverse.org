@@ -330,39 +330,36 @@ To read about the integration itself, see [Supporting Indigenous Data Sovereignt
 
 ## Supporting Indigenous Data Sovereignty {#local-contexts}
 
-Dataverse can now connect datasets to Traditional Knowledge (TK) Labels and Notices, offered through [Local Contexts](https://localcontexts.org), the Indigenous-led organization that supports Indigenous data sovereignty and cultural authority. The result of a working partnership that began in 2025, this functionality can now be tested by users and installations.
+Dataverse can now connect datasets to [Local Contexts](https://localcontexts.org/) Labels and Notices through their certified integration. Local Contexts is a global initiative that supports Indigenous communities with tools to reassert cultural authority over heritage collections and data. The result of a working partnership that began in 2025, this functionality can now be tested by users and installations.
 
 ### **Why it matters**
 
-Many institutions, archives, museums, libraries and repositories hold large collections of Indigenous knowledge and data. Information about these collections, including the names of people and communities and their provenance, is often missing or wrong, and Indigenous communities are largely not the legal rights holders. More researchers than ever collect data from Indigenous communities. To address this issue, Local Contexts created Traditional Knowledge (TK) and Biocultural (BC) Labels in 2010, followed by Notices, which mark Indigenous rights, interests, and cultural authority. They sit alongside the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples) (Collective benefit, Authority to control, Responsibility, Ethics), which are global principles developed to complement the FAIR Principles.
+Many institutions, archives, museums, libraries and repositories hold large collections of Indigenous knowledge and data. Information about these collections, including the names of people and communities and their provenance, is often missing or wrong. In most legal systems, Indigenous communities are largely not the rights holders of their data. More researchers than ever are collecting data from Indigenous communities and digitizing legacy collections. To address this issue, Local Contexts created Traditional Knowledge (TK) Labels, Biocultural (BC) Labels, and the Engagement, Disclosure, and Collections Care Notices, which mark Indigenous rights, interests, and cultural authority. They support the [CARE Principles for Indigenous Data Governance](https://www.gida-global.org/careprinciples) (Collective benefit, Authority to control, Responsibility, Ethics), which are global principles developed to complement the FAIR Principles.
 
 ### **What the integration does**
 
-With Dataverse 6.7 and improvements in 6.9 and 6.11, the Dataverse community can now test this integration. A dataset in Dataverse can be linked to a project in the Local Contexts Hub. The project's TK Labels and Notices then appear on the dataset page in Dataverse, in the summary section where license information is shown, with a link to the project in the Hub. The goal is to make Labels and Notices as visible as licenses. Setup instructions are in the [Dataverse Guide](https://guides.dataverse.org/en/latest/installation/localcontexts.html).
+With Dataverse 6.7 and improvements in 6.9 and 6.11, the Dataverse community can now test this integration. A dataset in Dataverse can be linked to a Project in [the Local Contexts Hub](https://localcontextshub.org/projects/). The Project's Labels or Notices then appear on the dataset page in Dataverse, in the summary section where license information is shown, with a link to the Project in the Hub. The goal is to make Labels and Notices as visible as licenses. Setup instructions are in the [Dataverse Guide](https://guides.dataverse.org/en/latest/installation/localcontexts.html).
 
 ### **How it works**
 
-1.  A depositor creates a dataset in Dataverse and copies the draft dataset DOI.
-2.  The depositor or authorized admin signs in to the Local Contexts Hub, creates a project (or opens an existing one), and adds the dataset DOI in the project's identifiers section. The DOI must be entered with "doi:" or "https://doi.org".
-3.  Back in Dataverse, from within the Local Contexts metadata block in the dataset metadata, a matching project is linked using the "Add Link" button that appears when the depositor edits the dataset metadata.
-4.  Once the dataset is linked to the Local Contexts project and published, the project's Labels and Notices are retrieved from the Local Contexts Hub and displayed on the public dataset page in Dataverse. If changes are made in the Local Contexts project, the new Notices or Labels are also visible in Dataverse.  
-      
+1. A depositor creates a dataset in Dataverse and copies the draft dataset DOI.
+2. The depositor or authorized admin signs in to the Local Contexts Hub, creates a Project (or opens an existing one), and adds the dataset DOI in the Project's identifiers section. The DOI must be entered with "doi:" or "https://doi.org".
+3. **Back in Dataverse, from within the Local Contexts metadata block in the dataset metadata, a matching Project is linked using the "Add Link" button that appears when the depositor edits the dataset metadata.**
+4. Once the dataset is linked to the Local Contexts Project and published, the Project's Labels or Notices are retrieved from the Local Contexts Hub and displayed on the public dataset page in Dataverse. If changes are made to the Local Contexts Project, the new Notices or Labels are also automatically updated in Dataverse.
 
-Behind the scenes, the integration uses Dataverse's external vocabulary mechanism, with a single project URL field in a custom metadata block. A small authentication proxy in Dataverse lets the integration use the Local Contexts Hub API key that is required to link to Local Contexts projects. Since Dataverse 6.11, the Local Contexts project link is also included in the Rights field of DataCite and other metadata exports.
+Behind the scenes, the integration uses Dataverse's external vocabulary mechanism, with a single Project URL field in a custom metadata block. A small authentication proxy in Dataverse lets the integration use the Local Contexts Hub API key that is required to link to Local Contexts Projects. Since Dataverse 6.11, the Local Contexts Project link is also included in the Rights field of DataCite and other metadata exports.
 
 ### **Who can use it**
 
-Indigenous communities can create and review [TK Labels](https://localcontexts.org/labels/about-the-labels/) and apply them in the Local Contexts Hub with a free account. Researchers can create up to five Hub projects for free and generate [Notices](https://localcontexts.org/notices/about-the-notices/). Institutions and repositories can become paid members of Local Contexts.  
-  
+Indigenous communities can customize [Labels](https://localcontexts.org/labels/about-the-labels/) and apply them to Projects in the Local Contexts Hub through community accounts. Researchers and Institutions can become [subscribers](https://localcontexts.org/hub-agreements/subscribers/) to generate [Notices](https://localcontexts.org/notices/about-the-notices/) and notify Indigenous communities of their Projects in the Local Contexts Hub.
 
-To show these TK Labels and Notices in a Dataverse installation, the institution or hosting repository joins Local Contexts as a member and joins the Dataverse Integration Partnership. This is a sponsored agreement, begun in 2025, between Local Contexts and Harvard Dataverse on behalf of the Dataverse community. The installation applies for membership with Local Contexts, connects by entering its Dataverse address, and receives an API key to add to its configuration (Dataverse 6.9 or later). The integration partner account was created on April 2, 2025, and certified on October 30, 2025, and Harvard Dataverse Repository was the first institution-level member to connect. Administrators can switch the metadata block on for selected collections only, which is the recommended approach, so that only authorized depositors and curators create links.
+To show these Labels and Notices in a Dataverse installation, the institution or hosting repository joins Local Contexts as a subscriber and connects their account to the [Dataverse Integration Partner certified account](https://localcontextshub.org/integration-partners/view/12/). This is a sponsored agreement, begun in 2025, between Local Contexts and Harvard Dataverse on behalf of the Dataverse community. The installation applies for a subscription with Local Contexts, connects by entering its Dataverse address, and receives an API key to add to its configuration (Dataverse 6.9 or later). The Integration Partner account was created on April 2, 2025, and certified on October 30, 2025, and Harvard Dataverse Repository was the first institution-level subscriber to connect. Administrators can switch the metadata block on for selected collections only, which is the recommended approach, so that only authorized depositors and curators create links.
 
 ### **Policy, pilot and governance**
 
-Technology is only part of the work. Repositories also need policies for how Labels and Notices fit with licenses, terms of use and access settings. The Dataverse Local Contexts Integration Working Group, established as part of this integration work and now expanding to support policy development, includes members from Harvard Dataverse, [Borealis](https://borealisdata.ca/) (the Canadian Dataverse repository), the [Australian Data Archive](https://ada.edu.au/), the [Qualitative Data Repository](https://qdr.syr.edu/) (QDR) and other institutions, and has been meeting since 2025. Its work includes explorations into installation-level policies and workflows, controlled access to the metadata block, collection setup, intake forms, deposit agreements, and questions such as how to handle harvesting.
+Technology is only part of the work. Repositories also need policies for how Labels and Notices fit with licenses, terms of use, and access settings. The Dataverse Local Contexts Integration Working Group, established as part of this integration work and now expanding to support policy development, includes members from Harvard Dataverse, [Borealis](https://borealisdata.ca/) (the Canadian Dataverse repository), the [Australian Data Archive](https://ada.edu.au/), the [Qualitative Data Repository](https://qdr.syr.edu/) (QDR) and other institutions, and has been meeting since 2025. Its work includes explorations into installation-level policies and workflows, controlled access to the metadata block, collection setup, intake forms, deposit agreements, and questions such as how to handle harvesting.
 
-The team is seeking community members and institutions interested in piloting this integration. The pilot would involve three to six projects that work with Indigenous communities and cultural heritage and would like to test the integration with hands-on support from the Harvard Dataverse, Local Contexts and community team. It would produce greater community understanding about repository integrations and management of internal procedures, available as public guidance and reports.  
-  
+The team is seeking Dataverse and Indigenous community members and institutions interested in piloting this integration. The pilot would involve three to six projects working with Indigenous communities and cultural heritage that want to test the integration with hands-on support from the Harvard Dataverse and Local Contexts. It would produce greater community understanding of repository integrations and internal procedure management, available as public guidance and reports.
 
 The team is forming the wider Dataverse Local Contexts Integration Working Group, through the Global Dataverse Community Consortium (GDCC), with a [call for members](https://www.gdcc.io/working-groups/ids.html) now open.
 
@@ -372,53 +369,51 @@ We are also seeking input and guidance from Indigenous elders and community lead
 
 ### **Community use cases**
 
-QDR is curating a case study, as part of the [Data Services for Indigenous Scholarship and Sovereignty (DSISS)](https://sites.uw.edu/dsissresearch/home/about-the-project/) project supported by the Andrew W. Mellon Foundation. It looks at how to keep community authority and provenance attached to Indigenous data at the project and file level, and QDR plans to republish its curation handbook with Indigenous data processes included.
+QDR is curating a case study, as part of the [Data Services for Indigenous Scholarship and Sovereignty (DSISS)](https://sites.uw.edu/dsissresearch/home/about-the-project/) project supported by the Andrew W. Mellon Foundation. It examines how to keep community authority and provenance attached to Indigenous data at the project and file level, and QDR plans to republish its curation handbook to include Indigenous data processes.
 
 ### **Try it**
 
-You can test the integration on the Demo Dataverse in the Local Contexts testing collection ([demo.dataverse.org/dataverse/LCtests](https://demo.dataverse.org/dataverse/LCtests/)) using the Local Contexts sandbox Hub ([sandbox.localcontextshub.org](https://sandbox.localcontextshub.org)). Create a dataset, create a project in the sandbox, add the dataset DOI to the project, and click "Add Link" in Dataverse. If something does not work, tell the team or bring it to a meeting.
+You can test the integration on the Demo Dataverse in the Local Contexts testing collection ([demo.dataverse.org/dataverse/LCtests](https://demo.dataverse.org/dataverse/LCtests/)) using the Local Contexts sandbox Hub ([sandbox.localcontextshub.org](https://sandbox.localcontextshub.org/)). Create a dataset, create a Project in the sandbox, add the dataset DOI to the Project, and click "Add Link" in Dataverse. If something does not work, tell the team or bring it to a meeting.
 
 ### **What comes next**
 
-  - An update, most likely in Dataverse 6.14, so that Label and Notice metadata stays in exports when Local Contexts retires its version 1 API.
-  - Documentation in the Dataverse Guide, tooltips, and a webinar with Local Contexts and community partners.
-  - Work on resolving lingering DataCite questions, such as recording dates for Label and Notice updates, and datasets with more than one DOI.
-  - The pilot, installation-level policies, and the [call for members](https://www.gdcc.io/working-groups/ids.html) to join the Local Contexts Integration Working Group.
-  - If you want to be part of either a working group or an advisory group, send an email to <support@dataverse.org>.
+- An update, most likely in Dataverse 6.14, so that Label and Notice metadata stays in exports when Local Contexts retires its version 1 API.
+- Documentation in the Dataverse Guide, tooltips, and a webinar with Local Contexts and community partners.
+- Work on resolving lingering DataCite questions, such as recording dates for Label and Notice updates, and datasets with more than one DOI.
+- The pilot, installation-level policies, and the [call for members](https://www.gdcc.io/working-groups/ids.html) to join the Local Contexts Integration Working Group.
+- If you want to be part of either a working group or an advisory group, send an email to support@dataverse.org.
 
 ### **Talks and presentations**
 
-Presentations on the integration and related work. More talks are at [talks.dataverse.org](https://talks.dataverse.org).
+Presentations on the integration and related work. More talks are at [talks.dataverse.org](https://talks.dataverse.org/).
 
-  - [Advancing Indigenous Data Sovereignty through Dataverse and Local Contexts Integration](https://osf.io/awbjp/files/osfstorage/6ac90f7df4f23dcf82c5b1af). Dataverse Community Meeting 2026, May 13, 2026. [Jim Myers](https://talks.dataverse.org/#/speaker/Jim%20Myers).
-  - [Advancing Indigenous Data Sovereignty through Dataverse and Local Contexts Integration](https://osf.io/s9uxz/). Dataverse Community Meeting 2025, June 11, 2025. [Jim Myers](https://talks.dataverse.org/#/speaker/Jim%20Myers), [Amy June Breesman](https://talks.dataverse.org/#/speaker/Amy%20June%20Breesman), [Amber Leahey](https://talks.dataverse.org/#/speaker/Amber%20Leahey), [Sonia Barbosa](https://talks.dataverse.org/#/speaker/Sonia%20Barbosa).
-  - [IDS Toolkit Demo/Local Contexts - Dataverse (slides)](https://drive.google.com/file/d/1lnYVYsTdPwIjn-QY8hXOeaZ1BiAvbWsT/view?usp=share_link). April 3, 2023. [Ramin Soleymani-Fard](https://talks.dataverse.org/#/speaker/Ramin%20Soleymani-Fard). [Video](https://drive.google.com/file/d/1kWMdMDlqm-kDK5yexBqKhaYuPBgefZD6/view?usp=sharing).
-  - [Keynote: Local Contexts - Traditional Knowledge Labels & Notices](https://osf.io/dafuy/). Dataverse Community Meeting 2022, June 14, 2022. [Jane Anderson](https://talks.dataverse.org/#/speaker/Jane%20Anderson).
+- [Advancing Indigenous Data Sovereignty through Dataverse and Local Contexts Integration](https://osf.io/awbjp/files/osfstorage/6ac90f7df4f23dcf82c5b1af). Dataverse Community Meeting 2026, May 13, 2026. [Jim Myers](https://talks.dataverse.org/#/speaker/Jim%20Myers).
+- [Advancing Indigenous Data Sovereignty through Dataverse and Local Contexts Integration](https://osf.io/s9uxz/). Dataverse Community Meeting 2025, June 11, 2025. [Jim Myers](https://talks.dataverse.org/#/speaker/Jim%20Myers), [Amy June Breesman](https://talks.dataverse.org/#/speaker/Amy%20June%20Breesman), [Amber Leahey](https://talks.dataverse.org/#/speaker/Amber%20Leahey), [Sonia Barbosa](https://talks.dataverse.org/#/speaker/Sonia%20Barbosa).
+- [IDS Toolkit Demo/Local Contexts - Dataverse (slides)](https://drive.google.com/file/d/1lnYVYsTdPwIjn-QY8hXOeaZ1BiAvbWsT/view?usp=share_link). April 3, 2023. [Ramin Soleymani-Fard](https://talks.dataverse.org/#/speaker/Ramin%20Soleymani-Fard). [Video](https://drive.google.com/file/d/1kWMdMDlqm-kDK5yexBqKhaYuPBgefZD6/view?usp=sharing).
+- [Keynote: Local Contexts - Traditional Knowledge Labels & Notices](https://osf.io/dafuy/). Dataverse Community Meeting 2022, June 14, 2022. [Jane Anderson](https://talks.dataverse.org/#/speaker/Jane%20Anderson).
 
 ### **Who built it**
 
 The integration is the work of many people. A huge thank you to the following, with their affiliations:
 
-  - Local Contexts: Ashley Rojas Sosa (development on the Local Contexts side); Jane Anderson and Maui Hudson (co-founders and co-executive directors); Diana Lovette Full (Stack Software Developer and Software Development Manager), Amy June Breesman
-  - The Dataverse Project, IQSS, Harvard University: Sonia Barbosa (Associate Director, Dataverse Support and Data Curation); Ceilyn Boyd (Interim Director of Data Science and Product Research and Dataverse Development Project Manager)
-  - James Myers, independent software architect (GDCC, QDR, IQSS)
-  - Vyacheslav Tykhonov, CODATA, co-author with James Myers of the plug-in approach to controlled vocabularies that the integration builds on
-  - Ramin Soleymani-Fard, Barcelona Supercomputing Center (BSC-CNS): initial script development
-  - Borealis / Scholars Portal: Amber Leahey (Service Director)
-  - Australian Data Archive: Ryan Perry (Archive Director), Marina McGale (Technical Manager), Janet McDougall and Steven McEachern
-  - Qualitative Data Repository, Syracuse University: Sebastian Karcher (Director of the Qualitative Data Repository (QDR)) and Brooklyn Montgomery (Graduate Research Assistant, Graduate Assistant)
-  - Arizona State University: Rachel Fernandez (Research Data Reproducibility Librarian)
-  - Universidade Federal de Goiás: Laura Rezende (Professor, Information and Communication Faculty)
-  - IBICT: Miguel Angel Márdero Arellano (Network coordinator)
-  - UiT The Arctic University of Norway: Mara van der Ploeg (Senior Academic Librarian)
-  - University of Calgary: Christie Hurrel (Associate University Librarian)
-  - Center for Open Science: Eric Olson (Assistant Director of Product at the Center for Open Science)
-
-  
+- Local Contexts: Ashley Rojas Sosa (Integration Specialist and Web Developer); Jane Anderson and Maui Hudson ( Strategic Advisors); Diana Lovette (Full Stack Software Developer and Software Development Manager); Corrie Roe (Director of Programs); Emily Santhanam (Outreach Manager); Amy June Breesman (Outreach Coordinator); L. E. Brown (Subscriptions Coordinator); Hop Hopkins (Executive Director)
+- The Dataverse Project, IQSS, Harvard University: Sonia Barbosa (Associate Director, Dataverse Support and Data Curation); Ceilyn Boyd (Interim Director of Data Science and Product Research and Dataverse Development Project Manager); Stefano Maria Iacus (Scientific Officer at the European Centre for Algorithmic Transparency of the Joint Research Centre, European Commission. Formerly, Director of Data Science and Product Research at the Institute for Quantitative Social Science, Harvard University)
+- James Myers, independent software architect (GDCC, QDR, IQSS)
+- Vyacheslav Tykhonov, CODATA, co-author with James Myers of the plug-in approach to controlled vocabularies that the integration builds on
+- Ramin Soleymani-Fard, Barcelona Supercomputing Center (BSC-CNS): initial script development
+- Borealis / Scholars Portal: Amber Leahey (Service Director)
+- Australian Data Archive: Ryan Perry (Archive Director), Marina McGale (Technical Manager), Janet McDougall and Steven McEachern
+- Qualitative Data Repository, Syracuse University: Sebastian Karcher (Director of the Qualitative Data Repository (QDR)) and Brooklyn Montgomery (Graduate Research Assistant, Graduate Assistant)
+- Arizona State University: Rachel Fernandez (Research Data Reproducibility Librarian)
+- Universidade Federal de Goiás: Laura Rezende (Professor, Information and Communication Faculty)
+- IBICT: Miguel Angel Márdero Arellano (Network coordinator)
+- UiT The Arctic University of Norway: Mara van der Ploeg (Senior Academic Librarian)
+- University of Calgary: Christie Hurrel (Associate University Librarian)
+- Center for Open Science: Eric Olson (Assistant Director of Product at the Center for Open Science)
 
 Thank you also to the early testers and design reviewers. The integration project is supported by Harvard IQSS and the NIH Generalist Repository Ecosystem Initiative (GREI). QDR's work is part of the Data Services for Indigenous Scholarship and Sovereignty (DSISS) project, supported by the Andrew W. Mellon Foundation.
 
-To learn more, visit [localcontexts.org](https://localcontexts.org) or contact the Dataverse team.
+To learn more, visit [localcontexts.org](https://localcontexts.org/) or contact the Dataverse team.
 
 ## Community Voices {#community-voices}
 
