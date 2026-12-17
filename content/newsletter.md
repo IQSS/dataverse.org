@@ -42,7 +42,7 @@ The December 2026 holiday edition. Use the menu to jump to any story in this iss
   - [Thank You, Gustavo Durand and Ellen Kraffmiller](#durand-kraffmiller-farewell)
   - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
   - [Welcome, Vera Clemens: A New Developer on the Dataverse Core Team](#vera-clemens)
-  - [Meet Jeremy Yuenger, Dataverse Support](#jeremy-yuenger)
+  - [Welcome, Jeremy Yuenger: Moving to the Dataverse Core Team](#jeremy-yuenger)
   - [Thank You, Guillermo Portas, Germán Saracca, and Alexis Guanche](#agile-monkeys-farewell)
 - [Season’s Greetings from the Dataverse Team](#seasons-greetings)
 
@@ -483,7 +483,7 @@ Please join us in congratulating and welcoming Ash as he begins full-time work w
 
 Dataverse welcomed Vera Clemens, from the ZB MED – Information Centre for Life Sciences, to the Dataverse core team. Vera joins Jim Myers, Oliver Bertuch, and Eryk Kulikowski as the fourth external developer to partner with us in moving the Dataverse software platform forward.
 
-### Meet Jeremy Yuenger, Dataverse Support {#jeremy-yuenger}
+### Welcome, Jeremy Yuenger: Moving to the Dataverse Core Team {#jeremy-yuenger}
 
 ![Jeremy Yuenger, smiling, with a gray beard, round glasses and a striped shirt](/newsletter/jeremy-yuenger.jpg)
 
