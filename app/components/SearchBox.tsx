@@ -36,7 +36,7 @@ export default function SearchBox({ entries }: { entries: SearchEntry[] }) {
         <label htmlFor="site-search-input">Search the site</label>
         <input id="site-search-input" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Try “citation”, “Borealis”, or “FAIR”" autoComplete="off" />
       </form>
-      <p className="site-search-status" aria-live="polite">{terms.length ? `${results.length} result${results.length === 1 ? "" : "s"} for “${query.trim()}”` : `${index.length} pages, blog posts, presentations, publications and use cases, searched as you type.`}</p>
+      <p className="site-search-status" aria-live="polite">{terms.length ? `${results.length} result${results.length === 1 ? "" : "s"} for “${query.trim()}”` : ""}</p>
       <ol className="site-search-results">
         {results.map((r) => <li key={r.path}><a href={r.path}><span className="site-search-kind">{r.kind}{r.meta ? ` · ${r.meta}` : ""}</span><strong>{r.title}</strong><span className="site-search-snippet">{r.snippet}</span></a></li>)}
       </ol>
