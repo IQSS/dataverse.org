@@ -196,7 +196,7 @@ The Rijksmuseum in Amsterdam has launched a research data repository to make its
 
 The Dataverse Project team interviewed the team that manages the [uard.dntb.gov.ua](https://uard.dntb.gov.ua/) Dataverse installation. This is their story.
 
-Tetyana Yaroshenko, Deputy Director for Research and International Cooperation, State Scientific and Technical Library of Ukraine (SSTL of Ukraine); Head of the Open Science Centre. The repository is at [uard.dntb.gov.ua](https://uard.dntb.gov.ua/).
+Tetiana Yaroshenko, Deputy Director for Research and International Cooperation, State Scientific and Technical Library of Ukraine (SSTL of Ukraine); Head of the Open Science Centre. The repository is at [uard.dntb.gov.ua](https://uard.dntb.gov.ua/).
 
 ***Tell us about your team. Who are you, and how did you come to be working together? What did your lives and work look like before the war began?***
 
