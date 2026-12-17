@@ -303,7 +303,7 @@ footer > div:last-child { flex-wrap: wrap; }
 .newsletter-markdown ol { list-style: decimal; }
 .newsletter-markdown ul:not(:first-of-type) li, .newsletter-markdown ol li { margin: 0 0 8px; padding-left: 4px; }
 .newsletter-markdown p > img:only-child { display: block; width: 100%; max-width: 100%; height: auto; margin: 0 0 8px; }
-.newsletter-markdown p > img[src*="ash-manda"] { max-width: 200px; }
+.newsletter-markdown p > img[src*="ash-manda"], .newsletter-markdown p > img[src*="jeremy-yuenger"] { max-width: 200px; }
 .newsletter-markdown blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--dv-border); }
 .newsletter-markdown blockquote p { margin-bottom: 12px; }
 /* Wide screens: "In this issue" becomes a right-hand rail that stays in view while the stories scroll in their own column.
