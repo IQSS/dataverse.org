@@ -27,8 +27,9 @@ The December 2026 holiday edition. In this issue:
 - [Featured Installations](#featured-installations)
   - [Launched: Rijksmuseum Research Data Repository](#rijksmuseum)
   - [Building the National Research Data Repository of Ukraine](#ukraine-national-repository)
-- [Internationalization Working Group…reborn!](#internationalization-wg)
-- [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
+- [Working Groups](#working-groups)
+  - [Internationalization Working Group…reborn!](#internationalization-wg)
+  - [Local Contexts Dataverse Integration Working Group](#local-contexts-working-group)
 - [Local Contexts and Dataverse: Supporting Indigenous Data Sovereignty](#local-contexts)
 - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
 - [Building a Dataverse README Generator Tool](#readme-generator)
@@ -266,7 +267,9 @@ We would also like to be asked about people: about the librarians in universitie
 
 Dataverse gave us what we could not have built ourselves in a year: a mature, open platform with ready-made institutional collections, roles and a dataset review workflow, versioning, integration with DataCite and ORCID, and support for localization. Open source means our national infrastructure does not depend on licenses or a commercial vendor. The documentation and experience of other installations meant we did not have to reinvent the wheel.
 
-## Internationalization Working Group…reborn! {#internationalization-wg}
+## Working Groups {#working-groups}
+
+### Internationalization Working Group…reborn! {#internationalization-wg}
 
 The new Internationalization WG aims to support Dataverses across the world and to improve capacity and technical infrastructure for multilingual support. The group officially started in November 2026 and meets monthly to discuss tools, workflows, and practices.
 
@@ -274,7 +277,7 @@ In the December meeting, the group showcased and tested various tools and low-te
 
 All are welcome to join! For more information, to view past meeting recordings and notes, please consult our working group page: <https://www.gdcc.io/working-groups/internationalization.html>. For more on Dataverse's international growth in 2026, read the [IQSS blog](https://www.iq.harvard.edu/news/2026/06/dataverse-going-global-expanding-international-data-sharing-community).
 
-## Local Contexts Dataverse Integration Working Group {#local-contexts-working-group}
+### Local Contexts Dataverse Integration Working Group {#local-contexts-working-group}
 
 The [Local Contexts Dataverse Integration Working Group](https://www.gdcc.io/working-groups/ids.html) was established as part of the work to integrate Local Contexts Labels and Notices into Dataverse, and it is now expanding to support policy development. Its members come from[ Harvard Dataverse Repository](https://dataverse.harvard.edu/) (Harvard University, IQSS), [Borealis](https://borealisdata.ca/) (the Canadian Dataverse repository), the [Australian Data Archive](https://ada.edu.au/), the [Qualitative Data Repository](https://qdr.syr.edu/) (QDR) and other institutions, and the group has been meeting since 2025.  
   
