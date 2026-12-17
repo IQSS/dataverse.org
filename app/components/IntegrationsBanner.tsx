@@ -2,7 +2,7 @@ const guide = "https://guides.dataverse.org/en/latest/admin/integrations.html";
 
 const integrations: { name: string; anchor?: string; href?: string; logo?: string; dark?: boolean; note?: string }[] = [
   { name: "RSpace", anchor: "rspace", logo: "rspace.svg" },
-  { name: "Google Data Commons", href: "/roadmap", logo: "data-commons.svg", note: "Roadmap collaboration" },
+  { name: "Google Data Commons", href: "/software/roadmap", logo: "data-commons.svg", note: "Roadmap collaboration" },
   { name: "Open Science Framework (OSF)", anchor: "open-science-framework-osf", logo: "osf-icon.png" },
   { name: "GitHub", anchor: "github", logo: "GitHub_Lockup_Black.svg" },
   { name: "Dropbox", anchor: "dropbox", logo: "Wordmark_Color_128.svg" },

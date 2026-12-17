@@ -358,9 +358,16 @@ h1, h2, h3, h4,
   padding-left: 23px;
 }
 
-.archive-prose a,
 .archive-resources a {
   color: var(--dv-ink);
+}
+
+/* Links inside imported prose, mostly bare URLs: styled like .markdown-prose links. */
+.archive-prose a {
+  color: var(--dv-orange-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
 
 /* Pages rewritten by hand in Markdown (content/best-practices/*.md). */
@@ -546,5 +553,6 @@ h1, h2, h3, h4,
 .archive-map { margin: 0 0 32px; padding: 0 6vw; }
 .about-subnav { display: flex; flex-wrap: wrap; gap: 8px 28px; padding: 22px var(--content-gutter); border-bottom: 1px solid var(--dv-line); }
 .about-subnav a { color: var(--dv-orange-ink); font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.about-subnav a[aria-current="page"] { color: var(--ink); text-decoration: none; }
 .not-found .archive-prose { max-width: 620px; }
 .not-found .archive-prose { padding: 48px var(--content-gutter) 96px; }

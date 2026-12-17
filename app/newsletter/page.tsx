@@ -36,7 +36,7 @@ const GroupedStoryHeading = anchoredHeading("h3");
 export default function NewsletterPage() {
   return <ArchiveShell>
     <article className="community-calls-page">
-      <a href="/events">Back to Contribute</a>
+      <a href="/community">Back to Community</a>
       <div className="community-markdown newsletter-markdown">
         <Markdown skipHtml components={{ h2: StoryHeading, h3: GroupedStoryHeading }}>{newsletter}</Markdown>
       </div>

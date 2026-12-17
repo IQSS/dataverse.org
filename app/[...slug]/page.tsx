@@ -11,6 +11,7 @@ import {
   CitationDetailPage,
   CitationIndexPage,
   EventDetailPage,
+  ContributeIndexPage,
   EventIndexPage,
   ProjectContentPage,
   ReportDetailPage,
@@ -36,7 +37,8 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
     "/blog": "Blog",
     "/presentations": "Presentations",
     "/publications": "Publications",
-    "/events": "Contribute",
+    "/community": "Community",
+    "/contribute": "Contribute",
     "/reports": "Reports",
     "/journals": "Journals and Proceedings",
   };
@@ -56,7 +58,8 @@ export default async function ArchiveRoute({ params }: RouteProps) {
   if (path === "/blog") return <BlogIndexPage />;
   if (path === "/presentations") return <CitationIndexPage kind="presentations" />;
   if (path === "/publications") return <CitationIndexPage kind="publications" />;
-  if (path === "/events") return <EventIndexPage />;
+  if (path === "/community") return <EventIndexPage />;
+  if (path === "/contribute") return <ContributeIndexPage />;
   if (path === "/reports") return <ReportIndexPage />;
 
   const route = findRoute(path);

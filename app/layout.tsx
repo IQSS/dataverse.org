@@ -4,6 +4,8 @@ import "./globals.css";
 import "./feedback.css";
 import "./midcentury.css";
 import AccessibilityAudit from "./components/AccessibilityAudit";
+import CallForPapers from "./components/CallForPapers";
+import { CFP_OPEN_AT_BUILD } from "./call-for-papers";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -48,6 +50,7 @@ export default function RootLayout({
       >
         <a className="skip-link" href="#main-content">Skip to main content</a>
         {children}
+        {CFP_OPEN_AT_BUILD && <CallForPapers />}
         {process.env.NODE_ENV === "development" && <AccessibilityAudit />}
         <script src="/dataverse-motion.js" defer />
       </body>

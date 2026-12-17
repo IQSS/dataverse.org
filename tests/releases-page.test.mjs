@@ -11,14 +11,14 @@ async function render(path) {
   return response.text();
 }
 
-test("release timeline preserves all 79 source entries and exposes every release note", async () => {
+test("release timeline preserves all 80 source entries and exposes every release note", async () => {
   const releases = JSON.parse(await readFile(new URL("../data/releases.json", import.meta.url), "utf8"));
-  assert.equal(releases.length, 79);
-  assert.equal(new Set(releases.map(r => r.tag)).size, 79);
-  assert.deepEqual(releases[0], {date: "2026-09-17", tag: "v6.12"});
+  assert.equal(releases.length, 80);
+  assert.equal(new Set(releases.map(r => r.tag)).size, 80);
+  assert.deepEqual(releases[0], {date: "2026-10-08", tag: "v6.12.1"});
   assert.deepEqual(releases.at(-1), {date: "2015-05-20", tag: "4.0"});
-  const page = await render("/releases");
-  const expectedCounts = [6,8,9,8,11,7,7,6,4,4,5,4];
+  const page = await render("/software/releases");
+  const expectedCounts = [6,8,9,8,11,7,7,6,4,4,5,5];
   for (let year = 2015; year <= 2026; year++) {
     assert.equal(releases.filter(r => r.date.startsWith(String(year))).length, expectedCounts[year-2015]);
   }
@@ -29,14 +29,31 @@ test("release timeline preserves all 79 source entries and exposes every release
   assert.ok(page.includes("Dataverse Users Community"));
   assert.ok(page.includes("Git-tag history"));
   assert.ok(page.includes("plans to release quarterly"));
-  assert.ok(page.includes('href="/roadmap"'));
+  assert.ok(page.includes('href="/software/roadmap"'));
 });
 
 test("homepage and shared navigation reach the new releases page", async () => {
-  for (const path of ["/", "/roadmap", "/numbers"]) {
+  for (const path of ["/", "/software", "/software/roadmap", "/numbers"]) {
     const page = await render(path);
-    assert.ok(page.includes('href="/releases"'));
+    assert.ok(page.includes('href="/software/releases"'));
     assert.ok(page.includes('midcentury'));
     assert.ok(page.includes('src="/dataverse-motion.js"'));
   }
+});
+
+test("bare URLs in blog post text are links, with trailing punctuation left outside", async () => {
+  for (const tag of ["v6.12.1", "v6.12", "v6.11"]) {
+    const slug = tag.slice(1).replaceAll(".", "");
+    const month = {"v6.12.1": "2026/10", "v6.12": "2026/09", "v6.11": "2026/07"}[tag];
+    const page = await render(`/news/${month}/dataverse-software-${slug}-release`);
+    const url = `https://github.com/IQSS/dataverse/releases/tag/${tag}`;
+    assert.ok(page.includes(`<a href="${url}">${url}</a>`), tag);
+  }
+  const blog = await render("/blog/latest-dataverse-update-adds-support-schemaorg");
+  assert.ok(!/<a href="[^"]*[.,;:)]">/.test(blog));
+});
+
+test("a URL the import shortened with an ellipsis links to its full address", async () => {
+  const page = await render("/blog/fighting-spam-dataverse-installations");
+  assert.ok(page.includes('href="https://www.4kcc.com/blog/2019/04/15/fighting-spam/?doing_wp_cron=1666975394.1482779979705810546875">https://www.4kcc.com/blog/2019/04/15/fighting-spam/?doing_wp_cron=16669…</a>'));
 });

@@ -22,7 +22,7 @@ npm run dev        # http://localhost:3000
 2. Edit. Most content changes do not touch components:
    - community calls: `content/community-calls.md`
    - migrated pages, blog, presentations, publications, events: `data/archive.json`
-   - releases and roadmap: `data/releases.json`, `app/roadmap/page.tsx`
+   - releases and roadmap: `data/releases.json`, `app/software/roadmap/page.tsx`
    - featured journals, institutions, integrations, partners: `app/components/*Banner.tsx`,
      with the logo's source recorded in `data/*-logo-sources.md`
 3. Check it:

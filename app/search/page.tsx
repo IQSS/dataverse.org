@@ -12,9 +12,11 @@ export default function SearchPage() {
   return (
     <ArchiveShell>
       <section className="archive-detail site-search-page">
-        <p className="archive-category">Dataverse Project</p>
-        <h1>Search</h1>
-        <SearchBox entries={searchEntries} />
+        <div className="site-search-content">
+          <p className="archive-category">Dataverse Project</p>
+          <h1>Search</h1>
+          <SearchBox entries={searchEntries} />
+        </div>
       </section>
     </ArchiveShell>
   );

@@ -1,6 +1,6 @@
 # Editing community calls
 
-Edit **community-calls.md** in this folder. The website renders it at `/community-calls`, linked from the Community tab (`/events`). No React or HTML editing is needed.
+Edit **community-calls.md** in this folder. The website renders it at `/community-calls`, linked from the Community tab (`/community`). No React or HTML editing is needed.
 
 Use normal Markdown headings, paragraphs, bullet lists and `[link text](https://example.org)` links. Keep a single `# Community Calls` heading, then `##` section headings. Raw HTML is deliberately disabled. Save, review the local preview, and publish through the existing site workflow.
 

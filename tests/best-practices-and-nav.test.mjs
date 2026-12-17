@@ -40,5 +40,20 @@ test("top navigation: no People, short Research label, search icon with an acces
 test("About's release roadmap link goes to the on-site roadmap", async () => {
   const about = await render("/about");
   assert.ok(!about.includes("iq.harvard.edu/roadmap-dataverse-project"));
-  assert.ok(/href="\/roadmap"[^>]*>release roadmap<\/a>/.test(about));
+  assert.ok(/href="\/software\/roadmap"[^>]*>release roadmap<\/a>/.test(about));
+});
+
+test("Roadmap and Releases sit under Software; Community and Contribute are separate tabs", async () => {
+  for (const path of ["/", "/about"]) {
+    const nav = (await render(path)).match(/<nav aria-label="Main navigation">([\s\S]*?)<\/nav>/)[1];
+    assert.ok(nav.includes('<a href="/community">Community</a><a href="/contribute">Contribute</a>'), path);
+    assert.ok(nav.includes('<a href="/software">Software</a>'), path);
+    assert.ok(!/href="[^"]*\/(roadmap|releases)"/.test(nav), path);
+  }
+  for (const path of ["/software", "/software/roadmap", "/software/releases"]) {
+    const page = await render(path);
+    const subnav = page.match(/<nav class="about-subnav" aria-label="Software pages">([\s\S]*?)<\/nav>/)[1];
+    for (const href of ["/software", "/software/roadmap", "/software/releases"]) assert.ok(subnav.includes(`href="${href}"`), `${path} ${href}`);
+    assert.ok(subnav.includes(`href="${path}" aria-current="page"`), path);
+  }
 });

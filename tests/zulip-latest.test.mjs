@@ -10,7 +10,7 @@ async function render(path) {
 }
 
 test("Community page holds a hidden Zulip section between the community cards and meetings", async () => {
-  const community = await render("/events");
+  const community = await render("/community");
   const at = community.indexOf('id="zulip-latest"');
   assert.ok(community.indexOf('id="community-connections-heading"') < at && at < community.indexOf('id="community-meetings-heading"'));
   assert.match(community, /<section[^>]*id="zulip-latest"[^>]*hidden=""/);

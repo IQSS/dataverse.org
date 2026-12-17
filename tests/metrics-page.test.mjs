@@ -63,16 +63,21 @@ test("installation figure counts each registry entry once", async () => {
 
 test("every installation dot links to its own repository at its registry coordinates", async () => {
   const home = await render("/explore");
-  const links = [...home.matchAll(/<a\b[^>]*class="map-repository-link"[^>]*>\s*<circle[^>]*>/g)].map(match => match[0]);
+  const links = [...home.matchAll(/<a\b[^>]*class="map-repository-link[^"]*"[^>]*>\s*<circle[^>]*>/g)].map(match => match[0]);
   assert.equal(links.length, installations.length);
-  for (const [index, installation] of installations.entries()) {
-    assert.ok(links[index].includes(`href="https://${installation.hostname.replace(/\/+$/, "")}/"`));
-    assert.ok(links[index].includes(`cx="${+((installation.lng + 180) / 360 * 1000).toFixed(2)}"`));
-    assert.ok(links[index].includes(`cy="${+((85 - installation.lat) * 440 / 145).toFixed(2)}"`));
-    assert.ok(links[index].includes('target="_blank"'));
-    assert.ok(links[index].includes('rel="noopener noreferrer"'));
-    assert.ok(links[index].includes('aria-label="'));
+  for (const installation of installations) {
+    const link = links.find(html => html.includes(`href="https://${installation.hostname.replace(/\/+$/, "")}/"`));
+    assert.ok(link, installation.hostname);
+    assert.ok(link.includes(`cx="${+((installation.lng + 180) / 360 * 1000).toFixed(2)}"`));
+    assert.ok(link.includes(`cy="${+((85 - installation.lat) * 440 / 145).toFixed(2)}"`));
+    assert.ok(link.includes('target="_blank"'));
+    assert.ok(link.includes('rel="noopener noreferrer"'));
+    assert.ok(link.includes('aria-label="'));
   }
+  // #93: Harvard Dataverse is drawn last (on top), larger, and labelled.
+  assert.ok(links.at(-1).includes('class="map-repository-link map-founding" href="https://dataverse.harvard.edu/"'));
+  assert.equal((home.match(/class="map-repository-link map-founding"/g) || []).length, 1);
+  assert.ok(home.includes('aria-hidden="true">Harvard Dataverse</text>'));
   assert.ok(!home.includes('class="installation-map-link"'));
   assert.ok(home.includes('role="group" aria-labelledby="installation-map-title"'));
 });

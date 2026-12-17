@@ -12,15 +12,15 @@ async function render(path) {
 
 test("each recent Community Meeting page links to its Zulip topic (#95)", async () => {
   for (const year of [2024, 2025, 2026, 2027]) {
-    const page = await render(`/events/dataverse-community-meeting-${year}`);
+    const page = await render(`/community/dataverse-community-meeting-${year}`);
     assert.match(page, new RegExp(`href="https://dataverse\\.zulipchat\\.com/#narrow/channel/375707-community/topic/\\.23Dataverse${year}/with/\\d+"`), String(year));
     assert.ok(page.includes(`Chat about it on Zulip: #Dataverse${year}`), String(year));
   }
-  assert.ok(!(await render("/events/dataverse-community-meeting-2023")).includes("Chat about it on Zulip"));
+  assert.ok(!(await render("/community/dataverse-community-meeting-2023")).includes("Chat about it on Zulip"));
 });
 
-test("the Contribute page has the GDCC card in Philipp's words (#100)", async () => {
-  const page = await render("/events");
+test("the Community page has the GDCC card in Philipp's words (#100)", async () => {
+  const page = await render("/community");
   assert.ok(page.includes("<h3>Global Dataverse Community Consortium</h3>"));
   assert.ok(page.includes("provides a collaborative venue for institutions to leverage economies of scale in support of Dataverse repositories around the world."));
   assert.ok(page.includes('<a href="https://www.gdcc.io/">Visit the GDCC website'));

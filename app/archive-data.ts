@@ -138,7 +138,7 @@ export const publications: CitationRecord[] = raw.publications.map((item, index)
 
 export const events: EventRecord[] = raw.events.map((item) => ({
   ...item,
-  localPath: `/events/${slugify(item.title)}`,
+  localPath: `/community/${slugify(item.title)}`,
 }));
 
 export const reports: ReportRecord[] = raw.reports.map((item) => ({
@@ -185,7 +185,8 @@ export function allArchivePaths() {
     "/blog",
     "/presentations",
     "/publications",
-    "/events",
+    "/community",
+    "/contribute",
     "/reports",
     ...blogPosts.map((item) => item.localPath),
     ...presentations.map((item) => item.localPath),

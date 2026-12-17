@@ -34,7 +34,7 @@ test("brand, control contrast and reduced-motion guardrails persist", async () =
 });
 
 test("key templates preserve skip navigation and the accessibility policy link", async () => {
-  for (const path of ["/", "/about", "/events", "/community-calls", "/numbers", "/roadmap", "/releases", "/blog"]) {
+  for (const path of ["/", "/about", "/community", "/contribute", "/community-calls", "/numbers", "/software/roadmap", "/software/releases", "/blog"]) {
     const response = await worker.fetch(new Request(`http://localhost${path}`, { headers: { accept: "text/html" } }), {
       ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) },
     }, { waitUntil() {}, passThroughOnException() {} });
@@ -52,11 +52,13 @@ test("community calls render from hand-editable Markdown without losing the meet
     assert.equal(response.status, 200, path);
     return response.text();
   };
-  const community = await render("/events");
-  for (const href of ["/community-calls", "https://dataverse.zulipchat.com/", "https://groups.google.com/g/dataverse-dev", "/events/dataverse-community-meeting-2026", "https://community.alumni.harvard.edu/give/51724705", "https://www.iq.harvard.edu/people/ceilyn-boyd", "https://gking.harvard.edu/contact/"]) assert.ok(community.includes(`href="${href}"`));
+  const community = await render("/community");
+  for (const href of ["/community-calls", "https://dataverse.zulipchat.com/", "https://groups.google.com/g/dataverse-dev", "/community/dataverse-community-meeting-2026"]) assert.ok(community.includes(`href="${href}"`));
   assert.ok(!community.includes("<iframe"));
-  assert.ok(community.includes('<a href="/events">Contribute</a>'));
-  assert.ok(community.indexOf('id="contribute"') < community.indexOf('id="community-connections-heading"'));
+  assert.ok(community.includes('<a href="/community">Community</a><a href="/contribute">Contribute</a>'));
+  assert.ok(!community.includes('id="contribute"'), "How to Contribute moved to its own page");
+  const contribute = await render("/contribute");
+  for (const href of ["/community#community-connections-heading", "https://community.alumni.harvard.edu/give/51724705", "https://www.iq.harvard.edu/people/ceilyn-boyd", "https://gking.harvard.edu/contact/"]) assert.ok(contribute.includes(`href="${href}"`), href);
   const markdown = await read("content/community-calls.md");
   const calls = await render("/community-calls");
   assert.ok(markdown.startsWith("# Community Calls"));
@@ -115,14 +117,14 @@ test("newsletter page renders from hand-editable Markdown and is linked from Com
     assert.equal(response.status, 200, path);
     return response.text();
   };
-  const community = await render("/events");
+  const community = await render("/community");
   assert.ok(community.includes('href="/newsletter"'));
   const markdown = await read("content/newsletter.md");
   const page = await render("/newsletter");
   assert.ok(markdown.includes("# Newsletter"));
   assert.ok(page.includes("<h1>Newsletter</h1>"));
   assert.ok(page.includes('href="#main-content">Skip to main content</a>'));
-  assert.ok(page.includes('href="/events">Back to Contribute</a>'));
+  assert.ok(page.includes('href="/community">Back to Community</a>'));
   assert.ok(!page.includes("Story headline"));
   // Every "{#anchor}" in the Markdown becomes the heading's id and is hidden from the visible text.
   const anchors = [...markdown.matchAll(/^#{2,3} .*\{#([a-z0-9-]+)\}\s*$/gm)].map(match => match[1]);
