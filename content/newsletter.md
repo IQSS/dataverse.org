@@ -207,7 +207,7 @@ The project group building the National Research Data Repository of Ukraine on t
 
 ![The seven members of the repository project group in a video call, shown in a grid of two rows](/newsletter/ukraine-repository-team.jpg)
 
-*The project group, meeting online.*
+*The project group, meeting online. Top row, left to right: Tetiana Yaroshenko, Алексей Андреевич Шило, Liliia Nikiforova, Viktoriia Kopanieva. Bottom row: Oksana Petrenko, Anatoliy Shiyan, Andrii Moskalenko.*
 
 In the early stage of the project, when we were choosing and configuring the software, we received invaluable help from the Harvard Dataverse Ambassador, Slava (Vyacheslav) Tykhonov, who is originally from Ukraine. Slava is Head of AI and Interoperability at CODATA. He has worked for more than 25 years in AI, research, and innovation for national and international research infrastructures; has long been an active member of the open-source community; and since June 2025 has served as a Harvard Dataverse Ambassador. We sincerely thank him for his work on our repository and very much hope to keep working together.
 
