@@ -174,8 +174,8 @@ Dario, repository manager of DATA@Unimi, the Dataverse repository of the Univers
 
 The four tools are described in detail in [a dataset on the DATA@Unimi repository](https://dataverse.unimi.it/dataset.xhtml?persistentId=doi:10.13130/RD_UNIMI/WRT90B). All four are for the support team, meaning the data stewards and Dario, and they mainly help check the FAIRness of datasets and keep the publishing workflow on track.
 
-- CheckDs.py analyzes a selected collection and its subcollections and reports a lot of information in CSV format, which makes it simpler to manage the FAIRness characteristics of datasets.
-- ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, the user automatically becomes its admin, and the team downgrades that permission.
+- CheckDs.py analyzes a selected collection and its subcollections and reports extensive information in CSV format, making it easier to manage datasets' FAIRness characteristics.
+- ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, they automatically become its admin, and the team downgrades that permission.
 - CheckNewDs.py monitors newly published datasets, so the team can keep track of everything that is published.
 - CheckDraftDs.py monitors unpublished dataset drafts to identify records that need attention and to give an overview of dataset preparation and publication activity.
 
@@ -422,7 +422,7 @@ Submitted by Vera Clemens, Developer, ZB MED – Information Centre for Life Sci
 
 What do personal health data and agricultural research have in common? In Germany's National Research Data Infrastructure (NFDI), both communities use Dataverse to help researchers find data. NFDI4Health and FAIRagro serve different research communities and collaborate on developing their domain-specific research data search portals, using Dataverse as a common foundation.
 
-The lead developers from the two NFDI consortia, Vera Clemens and Julian Schneider, gave a talk as part of the NFDITalks series. They presented their portals and shared how the common Dataverse backend makes the joint development possible. The talk can be [rewatched on YouTube](https://youtube.com/live/BJ11K8I1h-g?feature=share). The Health Study Hub is also one of the [new Dataverse installations of 2026](https://dataverse.org/newsletter#new-installations-2026).
+The lead developers from the two NFDI consortia, Vera Clemens and Julian Schneider, gave a talk as part of the NFDITalks series. They presented their portals and shared how the common Dataverse backend enables joint development. You can [rewatch the talk on YouTube](https://youtube.com/live/BJ11K8I1h-g?feature=share). The Health Study Hub is also one of [Dataverse's new 2026 installations](https://dataverse.org/newsletter#new-installations-2026).
 
 ### Spotted: Dataverse at EDDI 2026 {#eddi-2026}
 
