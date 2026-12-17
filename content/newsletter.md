@@ -41,6 +41,7 @@ The December 2026 holiday edition. In this issue:
 - [Team Arrivals and Departures](#team-arrivals-departures)
   - [Welcome, Ash Manda: A New Senior QA and Production Support Manager at IQSS](#ash-manda)
   - [Welcome, Vera Clemens: A New Developer on the Dataverse Core Team](#vera-clemens)
+  - [Thank You, Gustavo Durand and Ellen Kraffmiller](#durand-kraffmiller-farewell)
   - [Thank You, Guillermo Portas, Germán Saracca, and Alexis Guanche](#agile-monkeys-farewell)
 - [Season’s Greetings from the Dataverse Team](#seasons-greetings)
 
@@ -471,6 +472,14 @@ Please join us in congratulating and welcoming Ash as he begins full-time work w
 ### Welcome, Vera Clemens: A New Developer on the Dataverse Core Team {#vera-clemens}
 
 Dataverse welcomed Vera Clemens, from the ZB MED – Information Centre for Life Sciences, to the Dataverse core team. Vera joins Jim Myers, Oliver Bertuch, and Eryk Kulikowski as the fourth external developer to partner with us in moving the Dataverse software platform forward.
+
+### Thank You, Gustavo Durand and Ellen Kraffmiller {#durand-kraffmiller-farewell}
+
+Gustavo Durand, who departed in July 2026, was part of Dataverse in many roles since its earliest days, most recently as Technical Lead and Architect. He guided the platform’s architecture and technical design, reviewed code from developers inside and outside IQSS, and supported the community along the way.
+
+Ellen Kraffmiller, who departed in August 2026, spent more than ten years at IQSS as a software engineer and, most recently, Principal Software Architect and Data Engineer, helping build the Dataverse software that so many of us rely on.
+
+Their work helped shape a platform now used by more than 150 installations around the world. Thank you, Gustavo and Ellen, for everything you gave to Dataverse and to this community. We will miss you, and we wish you all the best in what comes next.
 
 ### Thank You, Guillermo Portas, Germán Saracca, and Alexis Guanche {#agile-monkeys-farewell}
 
