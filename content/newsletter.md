@@ -64,7 +64,7 @@ The largest generalist repository in the world, Harvard Dataverse is leading sci
 
 We have launched our new [dataverse.org](http://dataverse.org)! 
 
-![The top of the new dataverse.org homepage. The headline reads "Share Data to Advance Research", and below it are six figures: 152+ institutions with a permanent commitment, 4,583,601 citations, 623,859+ datasets across the network, 16,923,051 unique visitors, 3,126,686 unique person downloads and 129,889,223 dataset views on Harvard Dataverse.](/newsletter/new-dataverse-org-homepage.png)
+![The top of the new dataverse.org homepage. The headline reads "Share Data to Advance Research", and below it are three figures: 152+ institutions with a permanent commitment, 4,583,601 citations connected to Harvard Dataverse datasets, and 623,859+ datasets across the network.](/newsletter/new-dataverse-org-homepage.png)
 
 *The new dataverse.org homepage, December 2026.*
 
@@ -77,6 +77,10 @@ We also have [new ways to contribute to the community](https://dataverse.org/eve
 ## Save the Date: Dataverse Community Meeting 2027, May 25 to 28 in Leuven {#dcm-2027}
 
 The 2027 Dataverse Community Meeting will be hosted by KU Leuven at Campus Groep T in Leuven, Belgium. Pre-conference workshops and open working group meetings take place on May 25, followed by plenary sessions on May 26 to 28. The theme is "Data That Lasts: Ensuring Scientific Data Continuity in a Changing World." Thank you to the [2027 meeting committees](https://dcm2027.org/committees-speakers) for their work.
+
+![The Dataverse Community Meeting 2027 website. A photograph of a large historic stone building with a tall clock tower stands under a blue sky. Beside it are the dates, 25th to 28th May at KU Leuven, Belgium, the title "DCM 2027", the theme "Data That Lasts: Ensuring Scientific Data Continuity in a Changing World", and a notice that the call for papers is open for submissions.](/newsletter/dcm-2027-website.jpg)
+
+*The Dataverse Community Meeting 2027 website, dcm2027.org.*
 
   
 
