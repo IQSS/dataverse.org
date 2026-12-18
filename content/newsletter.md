@@ -216,6 +216,10 @@ The Rijksmuseum in Amsterdam has launched a research data repository to make its
 
 The Dataverse Project team interviewed the team that manages the [uard.dntb.gov.ua](https://uard.dntb.gov.ua/) Dataverse installation. This is their story.
 
+![The home page of the National Research Data Repository of Ukraine, shown in Ukrainian. On a pale blue banner are the repository's UaRD logo, the title "Національний репозиторій дослідницьких даних України" (National Research Data Repository of Ukraine), buttons to go to the repository and to add a university, a search box, and a laptop beside a small Ukrainian flag.](/newsletter/ukraine-repository-homepage.png)
+
+*The home page of the National Research Data Repository of Ukraine. Image courtesy of [uard.dntb.gov.ua](https://uard.dntb.gov.ua/).*
+
 Tetiana Yaroshenko, Deputy Director for Research and International Cooperation, State Scientific and Technical Library of Ukraine (SSTL of Ukraine); Head of the Open Science Centre. The repository is at [uard.dntb.gov.ua](https://uard.dntb.gov.ua/).
 
 ***Tell us about your team. Who are you, and how did you come to be working together? What did your lives and work look like before the war began?***
