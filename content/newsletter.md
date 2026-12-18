@@ -183,9 +183,9 @@ The prototype README Generator tool uses a template based on the findings of the
 
 ### Quality Check: A Set of Tools for Curators {#quality-check-tools}
 
-Submitted by Dario, Repository Manager, DATA@Unimi, University of Milan.
+Submitted by Dario Basset, Repository Manager, DATA@Unimi, University of Milan.
 
-Dario, repository manager of DATA@Unimi, the Dataverse repository of the University of Milan, has shared a set of tools for curators with the Dataverse community. The tools were described in [a post on the Dataverse Community Google Group](https://groups.google.com/g/dataverse-community/c/COlM4F5Ke94/m/XfE-mqPBAQAJ).
+Dario Basset, repository manager of DATA@Unimi, the Dataverse repository of the University of Milan, has shared a set of tools for curators with the Dataverse community. The tools were described in [a post on the Dataverse Community Google Group](https://groups.google.com/g/dataverse-community/c/COlM4F5Ke94/m/XfE-mqPBAQAJ).
 
 The four tools are described in detail in [a dataset on the DATA@Unimi repository](https://dataverse.unimi.it/dataset.xhtml?persistentId=doi:10.13130/RD_UNIMI/WRT90B). All four are for the support team, meaning the data stewards and Dario, and they mainly help check the FAIRness of datasets and keep the publishing workflow on track.
 
