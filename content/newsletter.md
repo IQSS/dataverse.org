@@ -64,6 +64,10 @@ The largest generalist repository in the world, Harvard Dataverse is leading sci
 
 We have launched our new [dataverse.org](http://dataverse.org)! 
 
+![The top of the new dataverse.org homepage. The headline reads "Share Data to Advance Research", and below it are six figures: 152+ institutions with a permanent commitment, 4,583,601 citations, 623,859+ datasets across the network, 16,923,051 unique visitors, 3,126,686 unique person downloads and 129,889,223 dataset views on Harvard Dataverse.](/newsletter/new-dataverse-org-homepage.png)
+
+*The new dataverse.org homepage, December 2026.*
+
   
 
 Harvard Dataverse, the largest generalist research data repository in the world, now reports up-to-the-minute metrics to measure our total scientific impact. As of December 14, we record a total of 4,583,601 unique citations into datasets and supporting research papers in the Harvard Dataverse. Harvard Dataverse is home to 121,380 datasets, and the Dataverse Project network of 152 installations, which includes universities, research labs, and sovereign governments, is home to over 623,859 research datasets around the world. Credit for data has always been hard to track, and these numbers, updated daily at [dataverse.org/numbers](https://dataverse.org/numbers), provide researchers with concrete empirical evidence of their datasets' contribution to the advancement of science.
