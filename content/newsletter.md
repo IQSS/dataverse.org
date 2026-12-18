@@ -440,7 +440,7 @@ The integration is the work of many people. A huge thank you to the following, w
 - University of Calgary: Christie Hurrel (Associate University Librarian)
 - Center for Open Science: Eric Olson (Assistant Director of Product at the Center for Open Science)
 
-Thank you also to the early testers and design reviewers. The integration project is supported by Harvard IQSS and the NIH Generalist Repository Ecosystem Initiative (GREI). QDR's work is part of the Data Services for Indigenous Scholarship and Sovereignty (DSISS) project, supported by the Andrew W. Mellon Foundation.
+Thank you also to the early testers and design reviewers. The Local Contexts and Dataverse Integration is supported by Harvard IQSS and by Award # OT2DB000004 from the National Institutes of Health (NIH) Office of Data Science Strategy/Office of the NIH Director pursuant to OTA-21-009, “Generalist Repository Ecosystem Initiative (GREI)”. QDR's work is part of the Data Services for Indigenous Scholarship and Sovereignty (DSISS) project, supported by the Andrew W. Mellon Foundation.
 
 To learn more, visit [localcontexts.org](https://localcontexts.org/) or contact the Dataverse team.
 
