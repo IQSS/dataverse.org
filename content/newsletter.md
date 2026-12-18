@@ -191,7 +191,7 @@ The four tools are described in detail in [a dataset on the DATA@Unimi repositor
 
 ![A dataset page on the University of Milan's Dataverse repository, titled "Work data: Semi-Automated Tools for Dataverse Repository Monitoring and Data Curation", version 1.0. The citation names Dario Basset, 2026. The page shows 603 views, 282 downloads and 0 citations, and the description says the dataset holds four Python scripts that support data stewards with quality assurance, data curation and monitoring.](/newsletter/quality-check-unimi-dataset.png)
 
-*The dataset on the University of Milan's Dataverse repository that describes the tools.*
+*The dataset on the University of Milan's Dataverse repository that describes the tools. Screenshot courtesy of DATA@Unimi, University of Milan.*
 
 - CheckDs.py analyzes a selected collection and its subcollections and reports extensive information in CSV format, making it easier to manage datasets' FAIRness characteristics.
 - ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, they automatically become its admin, and the team downgrades that permission.
@@ -207,6 +207,10 @@ Because the tools are built for the support team, their impact is limited to the
 ### Launched: Rijksmuseum Research Data Repository {#rijksmuseum}
 
 The Rijksmuseum in Amsterdam has launched a research data repository to make its research data openly available to everyone. The first data will come from Operation Night Watch, the museum's largest conservation and research project, including large scientific datasets. Data from other research and conservation projects is planned to follow over the coming years. 4Science implemented the repository on Dataverse. [Read the Rijksmuseum's announcement](https://theartofinformation.org/2026/11/18/the-rijksmuseum-research-data-repository-making-rijksmuseum-research-data-accessible-to-the-world/). [Read 4Science’s post](https://4science.com/the-new-rijksmuseum-research-data-repository/).
+
+![The Rijksmuseum Research Data Repository, a Dataverse collection about Operation Night Watch, the study of Rembrandt's painting. It lists four datasets, including macroscopic X-ray fluorescence imaging of The Night Watch and RIS-SWIR false colour images of The Night Watch, with their authors, citations and publication dates in 2026.](/newsletter/rijksmuseum-repository.png)
+
+*Screenshot of the Rijksmuseum Research Data Repository. Image source: ["The Rijksmuseum Research Data Repository"](https://theartofinformation.org/2026/11/18/the-rijksmuseum-research-data-repository-making-rijksmuseum-research-data-accessible-to-the-world/) on The Art of Information, by Fricke Oosten, Bas Nederveen and Coen Wilders, November 18, 2026.*
 
 ### Building the National Research Data Repository of Ukraine {#ukraine-national-repository}
 
@@ -224,7 +228,7 @@ The project group building the National Research Data Repository of Ukraine on t
 
 ![The seven members of the repository project group in a video call, shown in a grid of two rows](/newsletter/ukraine-repository-team.jpg)
 
-*The project group, meeting online. Top row, left to right: Tetiana Yaroshenko, Алексей Андреевич Шило, Liliia Nikiforova, Viktoriia Kopanieva. Bottom row: Oksana Petrenko, Anatoliy Shiyan, Andrii Moskalenko.*
+*The project group, meeting online. Top row, left to right: Tetiana Yaroshenko, Алексей Андреевич Шило, Liliia Nikiforova, Viktoriia Kopanieva. Bottom row: Oksana Petrenko, Anatoliy Shiyan, Andrii Moskalenko. Image courtesy of the State Scientific and Technical Library of Ukraine.*
 
 In the early stage of the project, when we were choosing and configuring the software, we received invaluable help from the Harvard Dataverse Ambassador, Slava (Vyacheslav) Tykhonov, who is originally from Ukraine. Slava is Head of AI and Interoperability at CODATA. He has worked for more than 25 years in AI, research, and innovation for national and international research infrastructures; has long been an active member of the open-source community; and since June 2025 has served as a Harvard Dataverse Ambassador. We sincerely thank him for his work on our repository and very much hope to keep working together.
 
