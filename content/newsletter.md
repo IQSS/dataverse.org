@@ -527,7 +527,7 @@ As the year comes to a close, we want to thank everyone who makes the Dataverse 
 
 Whether you joined us on a call, helped a colleague on Zulip, or simply kept your repository running, thank you. We wish you a restful holiday season and a bright start to 2027.
 
-Our office will be closed from December 23 through January 1.
+Our office will be closed from December 23 through January 1. We will reply to messages when we return on January 4.
 
 With gratitude,
 
