@@ -191,7 +191,7 @@ The four tools are described in detail in [a dataset on the DATA@Unimi repositor
 
 ![A dataset page on the University of Milan's Dataverse repository, titled "Work data: Semi-Automated Tools for Dataverse Repository Monitoring and Data Curation", version 1.0. The citation names Dario Basset, 2026. The page shows 603 views, 282 downloads and 0 citations, and the description says the dataset holds four Python scripts that support data stewards with quality assurance, data curation and monitoring.](/newsletter/quality-check-unimi-dataset.png)
 
-*The dataset on the University of Milan's Dataverse repository that describes the tools. Screenshot courtesy of DATA@Unimi, University of Milan.*
+*The dataset on the University of Milan's Dataverse repository that describes the tools. Image courtesy of DATA@Unimi, University of Milan.*
 
 - CheckDs.py analyzes a selected collection and its subcollections and reports extensive information in CSV format, making it easier to manage datasets' FAIRness characteristics.
 - ListSuperUsers.py monitors privileged user permissions within a Dataverse installation. DATA@Unimi does not accept anyone other than team members as powerful users (users with publishing permissions, meaning admins and curators), and the script tells the team every day if a new one has been enabled. When a user creates a dataset, they automatically become its admin, and the team downgrades that permission.
