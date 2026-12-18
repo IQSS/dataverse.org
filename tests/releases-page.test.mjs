@@ -11,14 +11,14 @@ async function render(path) {
   return response.text();
 }
 
-test("release timeline preserves all 80 source entries and exposes every release note", async () => {
+test("release timeline preserves all 81 source entries and exposes every release note", async () => {
   const releases = JSON.parse(await readFile(new URL("../data/releases.json", import.meta.url), "utf8"));
-  assert.equal(releases.length, 80);
-  assert.equal(new Set(releases.map(r => r.tag)).size, 80);
-  assert.deepEqual(releases[0], {date: "2026-10-08", tag: "v6.12.1"});
+  assert.equal(releases.length, 81);
+  assert.equal(new Set(releases.map(r => r.tag)).size, 81);
+  assert.deepEqual(releases[0], {date: "2026-12-17", tag: "v6.13"});
   assert.deepEqual(releases.at(-1), {date: "2015-05-20", tag: "4.0"});
   const page = await render("/software/releases");
-  const expectedCounts = [6,8,9,8,11,7,7,6,4,4,5,5];
+  const expectedCounts = [6,8,9,8,11,7,7,6,4,4,5,6];
   for (let year = 2015; year <= 2026; year++) {
     assert.equal(releases.filter(r => r.date.startsWith(String(year))).length, expectedCounts[year-2015]);
   }
@@ -42,9 +42,9 @@ test("homepage and shared navigation reach the new releases page", async () => {
 });
 
 test("bare URLs in blog post text are links, with trailing punctuation left outside", async () => {
-  for (const tag of ["v6.12.1", "v6.12", "v6.11"]) {
+  for (const tag of ["v6.13", "v6.12.1", "v6.12", "v6.11"]) {
     const slug = tag.slice(1).replaceAll(".", "");
-    const month = {"v6.12.1": "2026/10", "v6.12": "2026/09", "v6.11": "2026/07"}[tag];
+    const month = {"v6.13": "2026/12", "v6.12.1": "2026/10", "v6.12": "2026/09", "v6.11": "2026/07"}[tag];
     const page = await render(`/news/${month}/dataverse-software-${slug}-release`);
     const url = `https://github.com/IQSS/dataverse/releases/tag/${tag}`;
     assert.ok(page.includes(`<a href="${url}">${url}</a>`), tag);

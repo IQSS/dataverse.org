@@ -2,7 +2,7 @@
   "source": "https://dataverse.org/",
   "capturedAt": "2026-08-24",
   "counts": {
-    "blogPosts": 97,
+    "blogPosts": 98,
     "presentations": 174,
     "publications": 45,
     "events": 14,
@@ -10,6 +10,30 @@
     "pages": 48
   },
   "blogPosts": [
+    {
+      "title": "Dataverse Software 6.13 Release",
+      "href": "https://dataverse.org/news/2026/12/dataverse-software-613-release",
+      "text": "Dataverse Software 6.13 Release\nDecember 17, 2026\n\nDataverse 6.13 is now available with several new features, bug fixes, and improvements.\n\nHighlights for Dataverse 6.13 include:\n\n- Delegated administrative permissions (\"Scoped Superuser\")\n\n- DataCite and OpenAIRE metadata alignment\n\n- Initial ARK persistent identifier support via a community plugin\n\n- Bug fixes\n\n- Security fixes\n\n- Performance improvements\n\nExisting installations must add the new Scoped Superuser role manually, and the DataCite and OpenAIRE exports include breaking changes. See the upgrade instructions.\n\nThank you to all community members who contributed code, suggestions, bug reports, and other assistance across the project.\n\nView release details and upgrade instructions here:\n\nhttps://github.com/IQSS/dataverse/releases/tag/v6.13\n\nShare on:\nFacebook\nTwitter\nLinkedin",
+      "links": [
+        {
+          "href": "https://github.com/IQSS/dataverse/releases/tag/v6.13",
+          "text": "https://github.com/IQSS/dataverse/releases/tag/v6.13"
+        },
+        {
+          "href": "https://dataverse.org/#facebook",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://dataverse.org/#twitter",
+          "text": "Twitter"
+        },
+        {
+          "href": "https://dataverse.org/#linkedin",
+          "text": "Linkedin"
+        }
+      ],
+      "images": []
+    },
     {
       "title": "Dataverse Software 6.12.1 Release",
       "href": "https://dataverse.org/news/2026/10/dataverse-software-6121-release",
