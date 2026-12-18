@@ -56,6 +56,10 @@ The largest generalist repository in the world, Harvard Dataverse is leading sci
 
 2026 has been a year of growth for the Dataverse community, which now spans more than 150 installations worldwide. This year, the team has made four releases adding support for REFI-QDA Codebook and Project files, Review datasets, and an optional disclaimer when publishing ([6.10](https://github.com/IQSS/dataverse/releases#release-v6.10)); support for Locally FAIR data and a new expanded geospatial metadata block developed at Borealis ([6.11](https://github.com/IQSS/dataverse/releases#release-v6.11)); new and improved APIs and performance enhancements ([6.12](https://github.com/IQSS/dataverse/releases#release-v6.12)); and DataCite and OpenAIRE metadata alignment and security and performance improvements ([6.13](https://github.com/IQSS/dataverse/releases#release-v6.13)), among the many software contributions from the Dataverse core team and the Community.
 
+![Map of the world with a dot for each of 152 Dataverse installations. The dots are densest in Europe and North America, and Harvard Dataverse is highlighted on the northeastern coast of the United States.](/newsletter/installations-map.png)
+
+*The installations map on dataverse.org, December 2026: 152 installations worldwide.*
+
 ## A New dataverse.org {#new-dataverse-org}
 
 We have launched our new [dataverse.org](http://dataverse.org)! 
