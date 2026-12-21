@@ -96,9 +96,9 @@ Talks from the 2026 meeting are available at [talks.dataverse.org](https://talks
 
 ## Sustaining Dataverse Together: A New Milestone with SCOSS Round 7 {#scoss-round-7}
 
-![Logo of the Global Dataverse Community Consortium (GDCC): a ring of orange and yellow circles around a dark red circle, with the letters GDCC in grey](/partners/gdcc.png) ![The SCOSS logo on a dark background: the word SCOSS in white above the words SUSTAINING THE OPEN in yellow](/newsletter/scoss-logo.png)
+![Logo of the Global Dataverse Community Consortium (GDCC): a ring of orange and yellow circles around a dark red circle, with the letters GDCC in grey](/partners/gdcc.png) ![The SCOSS logo: the word SCOSS in grey and blue, with the words SUSTAINING THE OPEN in yellow beside it](/newsletter/scoss-logo.png)
 
-*Logos of the Global Dataverse Community Consortium (GDCC) and SCOSS. The SCOSS logo is shown on a dark background. SCOSS logo courtesy of [SCOSS](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/), where it was downloaded.*
+*Logos of the Global Dataverse Community Consortium (GDCC) and SCOSS. SCOSS logo courtesy of [SCOSS](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/), where it was downloaded.*
 
 The global Dataverse ecosystem continues to grow! By November 2026, Dataverse had reached more than **150 reported installations serving approximately 840 institutions worldwide**. This success also brings growing demands for community coordination, technical development, and long-term sustainability.
 
