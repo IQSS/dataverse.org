@@ -48,7 +48,7 @@ The December 2026 holiday edition. Use the menu to jump to any story in this iss
 
 ## Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery {#technological-frontier}
 
-The largest generalist repository in the world, Harvard Dataverse is leading scientific innovation for research data. In 2026, research and research data have been utterly transformed by the proliferation of new A.I. technologies. The Dataverse team has embraced these new technologies as an opportunity to advance and promote careful, rigorous, ethical, and innovative science. We have partnered with dozens of leading scholars, private companies, government agencies, non-profits, and research foundations in the pursuit of facilitating the best science. We invite anyone interested in advancing this scientific mission to contribute!
+The Dataverse Project is leading scientific innovation for research data. As A.I. transforms research in 2026, the Dataverse team has embraced new technologies to advance careful, rigorous, ethical, and innovative science, partnering with dozens of scholars, companies, agencies, and foundations. We invite anyone who shares this mission to contribute!
 
 ## 2026 in Review: A Year of Growth and Steady Releases {#2026-in-review}
 
