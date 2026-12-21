@@ -347,7 +347,7 @@ All are welcome to join! For more information, to view past meeting recordings a
 
 ### Local Contexts Dataverse Integration Working Group {#local-contexts-working-group}
 
-The [Local Contexts Dataverse Integration Working Group](https://www.gdcc.io/working-groups/ids.html) was established as part of the work to integrate Local Contexts Labels and Notices into Dataverse, and it is now expanding to support policy development. Members come from the [Harvard Dataverse Repository](https://dataverse.harvard.edu/) (Harvard University, IQSS), [Borealis](https://borealisdata.ca/) (the Canadian Dataverse repository), the [Australian Data Archive](https://ada.edu.au/), the [Qualitative Data Repository](https://qdr.syr.edu/) (QDR), and other institutions, and the group has met since 2025. A meeting of the working group will convene at the [2027 Dataverse Community](https://dcm2027.org/) Meeting in Belgium.
+The [Local Contexts Dataverse Integration Working Group](https://www.gdcc.io/working-groups/ids.html) was established as part of the work to integrate Local Contexts Labels and Notices into Dataverse, and it is now expanding to support policy development. Members come from the [Harvard Dataverse Repository](https://dataverse.harvard.edu/) (Harvard University, IQSS), [Borealis](https://borealisdata.ca/) (the Canadian Dataverse repository), the [Australian Data Archive](https://ada.edu.au/), the [Qualitative Data Repository](https://qdr.syr.edu/) (QDR), and other institutions, and the group has met since 2025. A meeting of the working group will convene at the [2027 Dataverse Community Meeting](https://dcm2027.org/) in Belgium.
 
 The group's work includes installation-level policies and workflows, controlled access to the metadata block, collection setup, intake forms, deposit agreements, and questions such as how to handle harvesting. The team is also seeking projects and institutions to pilot the integration.
 
@@ -479,7 +479,7 @@ Learn more:
 
 Submitted by a repository manager at the PThU Library, Protestantse Theologische Universiteit (author not named, at their request).
 
-At the Protestant Theological University (PThU), we have used DataverseNL for approximately ten years, yet the number of deposited datasets has remained relatively low. We have therefore started an initiative to encourage researchers to archive and, where possible, share their research data.
+At the [Protestant Theological University (PThU)](https://dataverse.nl/dataverse/PThU), we have used DataverseNL for approximately ten years, yet the number of deposited datasets has remained relatively low. We have therefore started an initiative to encourage researchers to archive and, where possible, share their research data.
 
 One of our main challenges is that many of our researchers work with sensitive data, particularly qualitative research data such as interviews. We want to demonstrate that sensitive data do not necessarily prevent researchers from using a data repository. Depending on the nature of the data, researchers can anonymize their datasets, restrict access, or archive only the accompanying documentation and metadata.
 
