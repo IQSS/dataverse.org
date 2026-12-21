@@ -12,5 +12,6 @@ Added 2026-10-14. Files fetched from Wikimedia Commons (`Special:Redirect/file`,
 | harvard-provost.png | Office of the President and Provost, Harvard University | Commons: Harvard University logo.svg (university mark; the office has no mark of its own) |
 | umich.png | Regents of the University of Michigan | Commons: University of Michigan wordmark.svg |
 | hdsi-white.png | Harvard Data Science Initiative | datascience.harvard.edu/files/2023/03/logo_w-1.png (white-on-transparent, shown on dark) |
+| gdcc.png | Global Dataverse Community Consortium (GDCC) | Source confirmed by Sonia Barbosa 2026-12-21: the logo in the header of https://www.gdcc.io/sustainability (https://www.gdcc.io/_static/gdcc-logo.png). That site's footer reads "© Copyright 2024, GDCC Members" and states no logo usage policy. Also shown in the December 2026 newsletter (SCOSS Round 7 story) |
 
 No logo (text tile): Social Science Research Council and RMDS Lab. Their sites refuse automated requests (HTTP 403) and Commons holds no logo file, so nothing was fetched. Drop an official file into public/partners/ and add `logo:` in app/components/PartnerBanner.tsx.
