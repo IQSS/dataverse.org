@@ -96,19 +96,15 @@ Talks from the 2026 meeting are available at [talks.dataverse.org](https://talks
 
 ## Sustaining Dataverse Together: A New Milestone with SCOSS Round 7 {#scoss-round-7}
 
+![Logo of the Global Dataverse Community Consortium (GDCC): a ring of orange and yellow circles around a dark red circle, with the letters GDCC in grey](/partners/gdcc.png) ![The SCOSS logo on a dark background: the word SCOSS in white above the words SUSTAINING THE OPEN in yellow](/newsletter/scoss-logo.png)
+
+*Logos of the Global Dataverse Community Consortium (GDCC) and SCOSS. The SCOSS logo is shown on a dark background. SCOSS logo courtesy of [SCOSS](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/), where it was downloaded.*
+
 The global Dataverse ecosystem continues to grow! By November 2026, Dataverse had reached more than **150 reported installations serving approximately 840 institutions worldwide**. This success also brings growing demands for community coordination, technical development, and long-term sustainability.
 
 The **Global Dataverse Community Consortium (GDCC)** has been working to address these challenges. Building on the [2024 Sustainability Working Group report](https://doi.org/10.5281/zenodo.13981770), which identified ten key recommendations, GDCC outlined an ambitious [Sustainability & Fundraising Initiative in its 2026 Annual Report](https://doi.org/10.5281/zenodo.22116829). The initiative aims to strengthen governance, diversify funding, improve shared infrastructure, and establish dedicated capacity to support the growing Dataverse community.
 
-![Logo of the Global Dataverse Community Consortium (GDCC): a ring of orange and yellow circles around a dark red circle, with the letters GDCC in grey](/partners/gdcc.png)
-
-*The Global Dataverse Community Consortium (GDCC) logo.*
-
 **We are now delighted to announce an important milestone: the Dataverse Project has been selected for** [**SCOSS Round 7**](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/)**!** This recognition places Dataverse among a distinguished group of essential, non-commercial open science infrastructures endorsed for coordinated international fundraising.
-
-![The SCOSS logo on a dark background: the word SCOSS in white above the words SUSTAINING THE OPEN in yellow](/newsletter/scoss-logo.png)
-
-*The SCOSS logo, shown on a dark background. Image courtesy of [SCOSS](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/), where the logo was downloaded.*
 
 Through the SCOSS campaign and complementary GDCC sustainability efforts, we aim to mobilize support for stronger community coordination, accelerated technical modernization, and more resilient governance and shared services.
 

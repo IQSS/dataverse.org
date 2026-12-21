@@ -311,8 +311,10 @@ footer > div:last-child { flex-wrap: wrap; }
 .newsletter-markdown p > img[src*="new-dataverse-org-homepage"] { max-width: 640px; }
 .newsletter-markdown p > img[src*="quality-check-unimi-dataset"] { max-width: 640px; }
 .newsletter-markdown p > img[src*="partners/gdcc"] { max-width: 200px; }
+/* The two sponsor logos share one paragraph so they sit side by side, and wrap onto separate lines on narrow screens. */
+.newsletter-markdown p > img[src*="partners/gdcc"], .newsletter-markdown p > img[src*="scoss-logo"] { display: inline-block; width: 200px; height: auto; vertical-align: middle; margin: 0 28px 12px 0; }
 /* The SCOSS logo is white and yellow on transparent, made for dark backgrounds: show it on a dark panel instead of recolouring it. */
-.newsletter-markdown p > img[src*="scoss-logo"] { max-width: 240px; box-sizing: border-box; padding: 24px; background: #252525; }
+.newsletter-markdown p > img[src*="scoss-logo"] { max-width: 200px; box-sizing: border-box; padding: 16px; background: #252525; }
 .newsletter-markdown blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--dv-border); }
 .newsletter-markdown blockquote p { margin-bottom: 12px; }
 /* Wide screens: "In this issue" becomes a right-hand rail that stays in view while the stories scroll in their own column.
