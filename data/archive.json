@@ -2,7 +2,7 @@
   "source": "https://dataverse.org/",
   "capturedAt": "2026-08-24",
   "counts": {
-    "blogPosts": 98,
+    "blogPosts": 99,
     "presentations": 174,
     "publications": 45,
     "events": 14,
@@ -10,6 +10,30 @@
     "pages": 48
   },
   "blogPosts": [
+    {
+      "title": "Dataverse Software 6.13.1 Release",
+      "href": "https://dataverse.org/news/2026/12/dataverse-software-6131-release",
+      "text": "Dataverse Software 6.13.1 Release\nDecember 21, 2026\n\nDataverse 6.13.1 is now available. This is an important hotfix release for Dataverse 6.13 with critical security fixes, and all installations are strongly encouraged to upgrade.\n\nHighlights for Dataverse 6.13.1 include:\n\n- Security fixes\n\n- Stricter validation of explicit group identifiers (aliases)\n\n- Compatibility with Dataverse Frontend 0.5.0\n\nInstallations running Dataverse 6.13 only need to undeploy and redeploy the war file. Creating an explicit group with an invalid identifier via the API now returns an error; existing groups are not affected. See the upgrade instructions.\n\nThank you to all community members who contributed code, suggestions, bug reports, and other assistance across the project.\n\nView release details and upgrade instructions here:\n\nhttps://github.com/IQSS/dataverse/releases/tag/v6.13.1\n\nShare on:\nFacebook\nTwitter\nLinkedin",
+      "links": [
+        {
+          "href": "https://github.com/IQSS/dataverse/releases/tag/v6.13.1",
+          "text": "https://github.com/IQSS/dataverse/releases/tag/v6.13.1"
+        },
+        {
+          "href": "https://dataverse.org/#facebook",
+          "text": "Facebook"
+        },
+        {
+          "href": "https://dataverse.org/#twitter",
+          "text": "Twitter"
+        },
+        {
+          "href": "https://dataverse.org/#linkedin",
+          "text": "Linkedin"
+        }
+      ],
+      "images": []
+    },
     {
       "title": "Dataverse Software 6.13 Release",
       "href": "https://dataverse.org/news/2026/12/dataverse-software-613-release",

@@ -25,7 +25,7 @@ function ReleaseChart() {
     </div>
     <div className="release-chart-scroll" tabIndex={0} role="group" aria-label="Release timeline, 2015 through 2026. Scroll horizontally on small screens. Full dates are listed below.">
       <svg viewBox="0 0 1100 1024" className="release-chart-svg" aria-labelledby="release-chart-title release-chart-desc">
-        <desc id="release-chart-desc">81 Dataverse software releases, from version 4.0 on May 20, 2015 to version 6.13 on December 17, 2026. Rows represent years; columns represent months. Dates follow the community timeline’s Git-tag history.</desc>
+        <desc id="release-chart-desc">82 Dataverse software releases, from version 4.0 on May 20, 2015 to version 6.13.1 on December 21, 2026. Rows represent years; columns represent months. Dates follow the community timeline’s Git-tag history.</desc>
         {months.map((month, i) => <g key={month}><line className="release-month-line" x1={100 + i * 76} x2={100 + i * 76} y1="45" y2="989" /><text className="release-month" x={138 + i * 76} y="26" textAnchor="middle">{month}</text></g>)}
         <text className="release-count-label" x="1060" y="26" textAnchor="middle">Releases</text>
         {years.map((year, row) => {
@@ -57,7 +57,7 @@ function ReleaseChart() {
         })}
       </svg>
     </div>
-    <figcaption>2015 begins with Dataverse 4.0; 2026 includes releases through 6.13. Dates follow the original community timeline, not necessarily the publication date of the GitHub release notes.</figcaption>
+    <figcaption>2015 begins with Dataverse 4.0; 2026 includes releases through 6.13.1. Dates follow the original community timeline, not necessarily the publication date of the GitHub release notes.</figcaption>
   </figure>;
 }
 
@@ -80,7 +80,7 @@ export default function ReleasesPage() {
           <ul>{[...inYear(year)].reverse().map(release => <li key={release.tag}><a href={releaseUrl(release.tag)}><strong>Dataverse {label(release.tag)}</strong><time dateTime={release.date}>{dateLabel(release.date)}</time><span className="release-notes-link">Release Notes ↗</span></a></li>)}</ul>
         </details>)}
       </section>
-      <aside className="release-source" aria-label="Timeline sources"><h2>About This Timeline</h2><p>Adapted from the release-history data shared by Philip Durbin in the <a href={source}>Dataverse Users Community</a>. All 81 versions and their source dates are preserved. The source uses Git-tag history; GitHub release notes can be published later.</p><p>For release planning, see the <a href="https://guides.dataverse.org/en/6.13/developers/making-releases.html#introduction">release process</a> and <a href="https://github.com/IQSS/dataverse/milestones">technical milestones</a>. Always review a version’s release notes before upgrading.</p></aside>
+      <aside className="release-source" aria-label="Timeline sources"><h2>About This Timeline</h2><p>Adapted from the release-history data shared by Philip Durbin in the <a href={source}>Dataverse Users Community</a>. All 82 versions and their source dates are preserved. The source uses Git-tag history; GitHub release notes can be published later.</p><p>For release planning, see the <a href="https://guides.dataverse.org/en/6.13/developers/making-releases.html#introduction">release process</a> and <a href="https://github.com/IQSS/dataverse/milestones">technical milestones</a>. Always review a version’s release notes before upgrading.</p></aside>
     </section>
   </ArchiveShell>;
 }
