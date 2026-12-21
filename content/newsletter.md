@@ -106,6 +106,10 @@ The **Global Dataverse Community Consortium (GDCC)** has been working to address
 
 **We are now delighted to announce an important milestone: the Dataverse Project has been selected for** [**SCOSS Round 7**](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/)**!** This recognition places Dataverse among a distinguished group of essential, non-commercial open science infrastructures endorsed for coordinated international fundraising.
 
+![The SCOSS logo on a dark background: the word SCOSS in white above the words SUSTAINING THE OPEN in yellow](/newsletter/scoss-logo.png)
+
+*The SCOSS logo, shown on a dark background. Image courtesy of [SCOSS](https://scoss.org/scoss-round-7-vital-vetted-ready-for-your-support/), where the logo was downloaded.*
+
 Through the SCOSS campaign and complementary GDCC sustainability efforts, we aim to mobilize support for stronger community coordination, accelerated technical modernization, and more resilient governance and shared services.
 
 **Now it's time to turn recognition into action!** As highlighted in our [recent announcement to the Dataverse community](https://groups.google.com/g/dataverse-community/c/KNeki8UZJ_k), the [GDCC’s Dataverse Sustainability Initiative](https://www.gdcc.io/sustainability), is seeking community members and their institutions to pledge to the initiative and get involved and contribute to its success.
