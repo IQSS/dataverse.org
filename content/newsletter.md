@@ -16,12 +16,13 @@ News and stories from the Dataverse Project and its global community, collected 
 The December 2026 holiday edition. Use the menu to jump to any story in this issue.
 
 - [Dataverse leads the Technological Frontier of Research Data to Advance Scientific Discovery](#technological-frontier)
-- [2026 in Review: A Year of Growth and Steady Releases](#2026-in-review)
-- [A New dataverse.org](#new-dataverse-org)
+  - [2026 in Review: A Year of Growth and Steady Releases](#2026-in-review)
+  - [A New dataverse.org](#new-dataverse-org)
 - [Save the Date: Dataverse Community Meeting 2027, May 25 to 28 in Leuven](#dcm-2027)
 - [Sustaining Dataverse Together: A New Milestone with SCOSS Round 7](#scoss-round-7)
-- [New Installations in 2026](#new-installations-2026)
-- [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
+- [News and Updates](#news-and-updates)
+  - [New Installations in 2026](#new-installations-2026)
+  - [What’s New in Dataverse 6.12 and 6.12.1](#whats-new-6-12)
 - [Community Tools](#community-tools)
   - [Certify: A Replication Certificate for Dataverse Datasets](#certify)
   - [Building a Dataverse README Generator Tool](#readme-generator)
@@ -50,9 +51,7 @@ The December 2026 holiday edition. Use the menu to jump to any story in this iss
 
 The Dataverse Project is leading scientific innovation for research data. As A.I. transforms research in 2026, the Dataverse team has embraced new technologies to advance careful, rigorous, ethical, and innovative science, partnering with dozens of scholars, companies, agencies, and foundations. We invite anyone who shares this mission to contribute!
 
-## 2026 in Review: A Year of Growth and Steady Releases {#2026-in-review}
-
-### **2026 in Review: A Year of Growth and Steady Releases**
+### 2026 in Review: A Year of Growth and Steady Releases {#2026-in-review}
 
 2026 has been a year of growth for the Dataverse community, which now spans more than 150 installations worldwide. This year, the team has made four releases adding support for REFI-QDA Codebook and Project files, Review datasets, and an optional disclaimer when publishing ([6.10](https://github.com/IQSS/dataverse/releases#release-v6.10)); support for Locally FAIR data and a new expanded geospatial metadata block developed at Borealis ([6.11](https://github.com/IQSS/dataverse/releases#release-v6.11)); new and improved APIs and performance enhancements ([6.12](https://github.com/IQSS/dataverse/releases#release-v6.12)); and DataCite and OpenAIRE metadata alignment and security and performance improvements ([6.13](https://github.com/IQSS/dataverse/releases#release-v6.13)), among the many software contributions from the Dataverse core team and the Community.
 
@@ -60,7 +59,7 @@ The Dataverse Project is leading scientific innovation for research data. As A.I
 
 *The installations map on dataverse.org, December 2026: 152 installations worldwide.*
 
-## A New dataverse.org {#new-dataverse-org}
+### A New dataverse.org {#new-dataverse-org}
 
 We have launched our new [dataverse.org](http://dataverse.org)! 
 
@@ -114,7 +113,9 @@ In the meantime, we encourage everyone to spread the word, engage institutional 
 
 **Together, we can ensure that Dataverse continues to grow as a trusted, open, and community-driven research data infrastructure for years to come!**
 
-## New Installations in 2026 {#new-installations-2026}
+## News and Updates {#news-and-updates}
+
+### New Installations in 2026 {#new-installations-2026}
 
 In 2026 we welcomed the following installations of Dataverse. Each name links to the installation.
 
@@ -131,7 +132,7 @@ In 2026 we welcomed the following installations of Dataverse. Each name links to
 
 Is your installation missing from the map? [Let us know how to add it](https://guides.dataverse.org/en/6.12.1/installation/config.html#putting-your-dataverse-installation-on-the-map-at-dataverse-org). You can explore all installations on the map at [dataverse.org/installations](https://dataverse.org/installations), and read about Dataverse’s growth to more than 150 installations, and the Barcelona meeting, on [the IQSS blog](https://www.iq.harvard.edu/news/2026/06/dataverse-going-global-expanding-international-data-sharing-community).
 
-## What’s New in Dataverse 6.12 and 6.12.1 {#whats-new-6-12}
+### What’s New in Dataverse 6.12 and 6.12.1 {#whats-new-6-12}
 
 Two software releases arrived this quarter. Dataverse 6.12, released September 17, lets files carry HTML in their descriptions, adds "Translator" as a contributor type, and allows external vocabulary fields to use more than one PID service, such as ORCID and ROR for the Author field. Datasets with many files now save guestbook and download counts faster, and public auxiliary files can be previewed even when their data file is restricted. Dataverse 6.12.1 speeds up editing metadata and loading dataset and file pages, adds an "isLinked" attribute to Search API results, and includes security updates.
 
