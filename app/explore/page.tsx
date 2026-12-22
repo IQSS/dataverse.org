@@ -23,7 +23,7 @@ export default function ExplorePage() {
           <p>Where the project began in 2006, and still the place anyone can deposit: open to researchers from any institution and any discipline, with every dataset given a formal citation and preserved for the long term. It is one of the largest repositories of open research data in the world.</p>
           <div className="explore-harvard-facts">
             <div><b>{number(metrics.harvardDatasets)}</b><span>published datasets</span></div>
-            <div><b>{number(metrics.scholarlyCitations)}</b><span>scholarly citations connected to its datasets</span></div>
+            <div><b>{number(metrics.harvardScholarlyCitations)}</b><span>scholarly citations connected to its datasets</span></div>
             <div><b>{number(metrics.harvardUniqueViewsPeople)}</b><span>unique dataset views by people since 2020</span></div>
           </div>
           <div className="explore-actions"><a className="primary-button" href="https://dataverse.harvard.edu/">Go to Harvard Dataverse <span aria-hidden="true">↗</span></a><a className="metric-method-link" href="/numbers">Source / Details</a></div>

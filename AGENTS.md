@@ -102,6 +102,14 @@ Usage figures come from Make Data Count (`harvardViews`, `harvardUniqueViews`,
 was enabled (Harvard: mid-2020), "People" excludes machine traffic, and the network values are a
 floor because only about 14 installations report usage. Copy that shows them must say "since
 2020" and must not call them unique people.
+Since 2026-12-21 the citation headline is `networkScholarlyCitations`: citations to publications
+that a dataset supports, builds on or expands, each publication once, over the datasets of all
+installations in the network's metadata, rebuilt daily after Harvard's refresh.
+`harvardScholarlyCitations` is Harvard Dataverse's part, counted the same way, and
+`networkDatasetsWithScholarlyCitations`, `networkCitationStudyDatasets` and
+`networkCitationInstallations` describe that analysis. `scholarlyCitations` and
+`datasetsWithScholarlyCitations` (Harvard's own analysis, all listed publications) stay in the
+export for internal use, not for display.
 
 ## Pull requests
 

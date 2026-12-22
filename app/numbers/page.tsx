@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const metricLinks = [
   { id: "installations", label: "Installations", value: metrics.installations },
-  { id: "scholarly-citations", label: "Scholarly Citations", value: number(metrics.scholarlyCitations) },
+  { id: "scholarly-citations", label: "Scholarly Citations", value: number(metrics.networkScholarlyCitations) },
   { id: "network-datasets", label: "Network Datasets", value: `${number(metrics.networkDatasets)}+` },
   { id: "dataset-citations", label: "Citations of the Data Itself", value: number(metrics.datasetCitations) },
   { id: "harvard-datasets", label: "Harvard Datasets", value: number(metrics.harvardDatasets) },
@@ -32,26 +32,26 @@ export default function NumbersPage() {
         <p className="section-kicker">SOURCES &amp; METHODS</p>
         <h1>Behind the Numbers</h1>
         <p>The scale of the network. The reach of its research. Here is what we count, how we count it, and what each number can—and cannot—tell us.</p>
-        <p className="numbers-context">These explanations accompany the figures displayed on the homepage, plus the count of citations made directly to dataset DOIs, which is kept separate from scholarly citations. Usage figures cover Harvard Dataverse only and start in 2020. They are not live counters. Network totals describe multiple installations; the citation analysis covers a defined set of Harvard Dataverse datasets.</p>
+        <p className="numbers-context">These explanations accompany the figures displayed on the homepage, plus the count of citations made directly to dataset DOIs, which is kept separate from scholarly citations. Usage figures cover Harvard Dataverse only and start in 2020. They are not live counters. Network totals describe multiple installations; scholarly citations cover the whole Dataverse network, and citations of the data itself a defined set of Harvard Dataverse datasets.</p>
       </header>
 
       <nav className="numbers-index" aria-label="Explore the headline numbers">{metricLinks.map(metric => <a key={metric.id} href={`#${metric.id}`}><b>{metric.value}</b><span>{metric.label}</span></a>)}</nav>
 
       <section className="number-section" id="scholarly-citations" aria-labelledby="scholarly-title">
         <div className="number-overview">
-          <div><p className="section-kicker">HARVARD DATAVERSE · RESEARCH REACH</p><h2 id="scholarly-title">Scholarly Citations</h2><strong className="number-total">{number(metrics.scholarlyCitations)}</strong><p>Citations received by publications linked to the datasets in the analysis. Each linked publication DOI contributes its citation count once, even when multiple datasets link to it.</p></div>
+          <div><p className="section-kicker">DATAVERSE NETWORK · RESEARCH REACH</p><h2 id="scholarly-title">Scholarly Citations</h2><strong className="number-total">{number(metrics.networkScholarlyCitations)}</strong><p>We calculate citations for the whole universe of the Dataverse network, of which {number(metrics.harvardScholarlyCitations)} come from Harvard Dataverse alone. Each linked publication DOI contributes its citation count once, even when multiple datasets link to it.</p></div>
           <figure className="number-figure scholarly-reach"><h3>From Shared Data to Scholarly Reach</h3>
             <div className="reach-path" role="group" aria-label="Shared datasets connect to publications, which receive scholarly citations">
               <div><b>Shared datasets</b><span>The foundation</span></div>
               <div><b>Linked publications</b><span>The research</span></div>
               <div><b>Scholarly Citations</b><span>The reach</span></div>
             </div>
-            <div className="reach-highlight"><b>{number(metrics.datasetsWithScholarlyCitations)}</b><span>datasets connected to publications with recorded citations</span></div>
-            <figcaption>See the wider reach of data-associated research through the publications connected to Harvard Dataverse datasets.</figcaption>
+            <div className="reach-highlight"><b>{number(metrics.networkDatasetsWithScholarlyCitations)}</b><span>datasets connected to publications with recorded citations</span></div>
+            <figcaption>See the wider reach of data-associated research through the publications connected to Dataverse datasets.</figcaption>
           </figure>
         </div>
         <Steps items={[
-          { title: "Connect Datasets to Publications", text: `Start with the publication links associated with the ${number(metrics.citationStudyDatasets)} Harvard Dataverse datasets in the analysis. Resolve publication identifiers and remove repeated links.` },
+          { title: "Connect Datasets to Publications", text: `Start with the publication links associated with the ${number(metrics.networkCitationStudyDatasets)} datasets of ${metrics.networkCitationInstallations} Dataverse installations in the analysis. Resolve publication identifiers and remove repeated links. Keep the publications that a dataset supports, builds on or expands, and leave out works that depositors only cite, such as software and methods papers.` },
           { title: "Choose One Count per Publication", text: "For each linked publication DOI with a successful lookup, use the largest available provider citation count. If counts tie, prefer the most recently updated record. Do not add provider counts together." },
           { title: "Sum Across Distinct Publication DOIs", text: "Add the selected counts once per linked publication DOI across the analysis—not once per dataset. A publication shared by several datasets contributes only once." },
         ]} />

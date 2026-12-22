@@ -26,7 +26,7 @@ test("headline links reach rendered, sourced explanations", async () => {
     assert.match(page, new RegExp(`id="${id}"`));
   }
   assert.doesNotMatch(home, /href="\/numbers#(dataset-citations|harvard-datasets)"/);
-  for (const count of [metrics.installations, number(metrics.scholarlyCitations), number(metrics.networkDatasets)]) {
+  for (const count of [metrics.installations, number(metrics.networkScholarlyCitations), number(metrics.networkDatasets)]) {
     assert.ok(home.includes(count), count);
     assert.ok(page.includes(count), count);
   }
@@ -38,7 +38,11 @@ test("headline links reach rendered, sourced explanations", async () => {
   assert.ok(!page.includes("1,118,838"));
   assert.ok(!page.includes("lower when counted by publication"));
   assert.ok(page.includes("From Shared Data to Scholarly Reach"));
-  assert.ok(page.includes(number(metrics.datasetsWithScholarlyCitations)));
+  assert.ok(page.includes(number(metrics.networkDatasetsWithScholarlyCitations)));
+  // Since 2026-12-21 the citation headline covers the whole network; Harvard Dataverse's part is on the numbers page and /explore.
+  assert.ok(page.includes(number(metrics.harvardScholarlyCitations)));
+  assert.ok((await render("/explore")).includes(number(metrics.harvardScholarlyCitations)));
+  assert.ok(!home.includes("connected to Harvard Dataverse datasets"));
   assert.ok(page.includes(number(metrics.citationStudyDatasets - metrics.datasetsWithDatasetCitations)));
   assert.ok(page.includes("citing papers are not deduplicated"));
   assert.ok(page.includes("123 responding installations"));
