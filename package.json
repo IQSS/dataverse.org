@@ -24,7 +24,7 @@
     "remark-gfm": "4.0.1"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "1.72.1",
+    "@cloudflare/vite-plugin": "2.2.1",
     "@eslint/js": "9.39.4",
     "@openai/sites-vite-plugin": "0.2.0",
     "@tailwindcss/postcss": "4.3.5",
@@ -43,9 +43,9 @@
     "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
     "typescript-eslint": "8.76.0",
-    "vinext": "1.4.8",
-    "vite": "8.4.1",
-    "wrangler": "4.171.1"
+    "vinext": "1.4.9",
+    "vite": "8.4.5",
+    "wrangler": "4.176.1"
   },
   "type": "module"
 }
