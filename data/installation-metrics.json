@@ -1,744 +1,744 @@
 {
- "as_of": "2026-10-23",
+ "as_of": "2026-12-25",
  "source": "Each installation's /api/info/metrics endpoints, swept daily by the Harvard Dataverse knowledge-graph pipeline",
  "installations": {
   "agh.rodbuk.pl": {
-   "datasets": 424,
-   "downloads": 11822,
-   "files": 15119,
-   "date": "2026-10-22"
+   "datasets": 449,
+   "downloads": 84139,
+   "files": 16078,
+   "date": "2026-12-25"
   },
   "akf.rodbuk.pl": {
-   "datasets": 46,
-   "downloads": 666,
-   "files": 235,
-   "date": "2026-10-22"
+   "datasets": 54,
+   "downloads": 2529,
+   "files": 334,
+   "date": "2026-12-25"
   },
   "arcadados.fiocruz.br": {
-   "datasets": 789,
-   "downloads": 1148865,
-   "files": 195057,
-   "date": "2026-10-22"
+   "datasets": 797,
+   "downloads": 1715792,
+   "files": 195410,
+   "date": "2026-12-25"
   },
   "archaeology.datastations.nl": {
-   "datasets": 176449,
-   "downloads": 11626585,
-   "files": 5383608,
-   "date": "2026-10-22"
+   "datasets": 177786,
+   "downloads": 12879726,
+   "files": 5493850,
+   "date": "2026-12-25"
   },
   "archivdv.soc.cas.cz": {
-   "datasets": 1287,
-   "downloads": 70800,
-   "files": 8895,
-   "date": "2026-10-22"
+   "datasets": 1294,
+   "downloads": 96686,
+   "files": 8918,
+   "date": "2026-12-25"
   },
   "bonndata.uni-bonn.de": {
-   "datasets": 384,
-   "downloads": 795442,
-   "files": 27718,
-   "date": "2026-10-22"
+   "datasets": 10435,
+   "downloads": 1037835,
+   "files": 52472,
+   "date": "2026-12-25"
   },
   "borealisdata.ca": {
-   "datasets": 24682,
-   "downloads": 35419158,
-   "files": 625063,
-   "date": "2026-10-22"
-  },
-  "cedapdados.ufrgs.br": {
-   "datasets": 4,
-   "downloads": 52,
-   "files": 6,
-   "date": "2026-10-22"
+   "datasets": 25307,
+   "downloads": 44492781,
+   "files": 648752,
+   "date": "2026-12-25"
   },
   "dados.ipb.pt": {
-   "datasets": 7,
-   "downloads": 2888,
-   "files": 3072,
-   "date": "2026-10-22"
+   "datasets": 33,
+   "downloads": 111118,
+   "files": 9658,
+   "date": "2026-12-25"
+  },
+  "dadosabertos.rnp.br": {
+   "datasets": 0,
+   "downloads": 0,
+   "files": 0,
+   "date": "2026-12-25"
   },
   "danebadawcze.uw.edu.pl": {
-   "datasets": 662,
-   "downloads": 19856,
-   "files": 9913,
-   "date": "2026-10-22"
+   "datasets": 708,
+   "downloads": 78175,
+   "files": 10350,
+   "date": "2026-12-25"
   },
   "dare.uol.de": {
-   "datasets": 78,
-   "downloads": 51547,
-   "files": 14177,
-   "date": "2026-10-22"
+   "datasets": 84,
+   "downloads": 81929,
+   "files": 14208,
+   "date": "2026-12-25"
   },
   "darus.uni-stuttgart.de": {
-   "datasets": 2519,
-   "downloads": 6501193,
-   "files": 194575,
-   "date": "2026-10-22"
+   "datasets": 2593,
+   "downloads": 10991449,
+   "files": 209670,
+   "date": "2026-12-25"
   },
   "data.aussda.at": {
-   "datasets": 1623,
-   "downloads": 254940,
-   "files": 4814,
-   "date": "2026-10-15"
+   "datasets": 1631,
+   "downloads": 285942,
+   "files": 4894,
+   "date": "2026-12-18"
   },
   "data.brin.go.id": {
-   "datasets": 5436,
-   "downloads": 947892,
-   "files": 131657,
-   "date": "2026-10-22"
+   "datasets": 5571,
+   "downloads": 1257096,
+   "files": 144015,
+   "date": "2026-12-25"
+  },
+  "data.cifor.org": {
+   "datasets": 315,
+   "downloads": 129494,
+   "files": 2198,
+   "date": "2026-12-25"
   },
   "data.cimmyt.org": {
-   "datasets": 1160,
-   "downloads": 610194,
-   "files": 12504,
-   "date": "2026-10-22"
+   "datasets": 1181,
+   "downloads": 761718,
+   "files": 12580,
+   "date": "2026-12-25"
   },
   "data.cipotato.org": {
-   "datasets": 974,
-   "downloads": 106948,
-   "files": 6491,
-   "date": "2026-10-22"
+   "datasets": 1018,
+   "downloads": 161239,
+   "files": 6642,
+   "date": "2026-12-25"
   },
   "data.crossda.hr": {
-   "datasets": 40,
-   "downloads": 30737,
-   "files": 282,
-   "date": "2026-10-22"
+   "datasets": 42,
+   "downloads": 35996,
+   "files": 291,
+   "date": "2026-12-25"
   },
   "data.fdz.ioer.de": {
-   "datasets": 41,
-   "downloads": 10321,
-   "files": 1706,
-   "date": "2026-10-22"
+   "datasets": 47,
+   "downloads": 13711,
+   "files": 1808,
+   "date": "2026-12-21"
   },
   "data.fz-juelich.de": {
-   "datasets": 643,
-   "downloads": 326149,
-   "files": 27078,
-   "date": "2026-10-22"
+   "datasets": 661,
+   "downloads": 567751,
+   "files": 29091,
+   "date": "2026-12-22"
   },
   "data.goettingen-research-online.de": {
-   "datasets": 2627,
-   "downloads": 3066880,
-   "files": 87994,
-   "date": "2026-10-22"
+   "datasets": 2675,
+   "downloads": 3467634,
+   "files": 92984,
+   "date": "2026-12-14"
   },
   "data.mel.cgiar.org": {
-   "datasets": 622,
-   "downloads": 55038,
-   "files": 4200,
-   "date": "2026-10-22"
+   "datasets": 627,
+   "downloads": 104369,
+   "files": 4836,
+   "date": "2026-12-25"
   },
   "data.qdr.syr.edu": {
-   "datasets": 238,
-   "downloads": 1142651,
-   "files": 33091,
-   "date": "2026-10-22"
+   "datasets": 240,
+   "downloads": 1352380,
+   "files": 33130,
+   "date": "2026-12-25"
   },
   "data.sciencespo.fr": {
-   "datasets": 572,
-   "downloads": 143286,
-   "files": 7824,
-   "date": "2026-10-22"
+   "datasets": 582,
+   "downloads": 184628,
+   "files": 9230,
+   "date": "2026-12-25"
   },
   "data.tu-dortmund.de": {
-   "datasets": 236,
-   "downloads": 215721,
-   "files": 22141,
-   "date": "2026-10-22"
+   "datasets": 278,
+   "downloads": 431149,
+   "files": 31592,
+   "date": "2026-12-25"
   },
   "data.worldagroforestry.org": {
    "datasets": 649,
-   "downloads": 94676,
+   "downloads": 107684,
    "files": 4002,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "datadoi.ee": {
-   "datasets": 463,
-   "downloads": 364721,
-   "files": 3262,
-   "date": "2026-10-22"
+   "datasets": 472,
+   "downloads": 421755,
+   "files": 3313,
+   "date": "2026-12-25"
   },
   "datahub.polen.fccn.pt": {
-   "datasets": 50,
-   "downloads": 61114,
-   "files": 5945,
-   "date": "2026-10-22"
-  },
-  "datahub.tec.mx": {
-   "datasets": 43,
-   "downloads": 8964,
-   "files": 386,
-   "date": "2026-10-22"
+   "datasets": 84,
+   "downloads": 344651,
+   "files": 9737,
+   "date": "2026-12-25"
   },
   "dataportal.ing.pan.pl": {
-   "datasets": 43,
-   "downloads": 8760,
-   "files": 1358,
-   "date": "2026-10-22"
+   "datasets": 46,
+   "downloads": 11593,
+   "files": 1504,
+   "date": "2026-12-20"
   },
   "datarepository.unive.it": {
-   "datasets": 45,
-   "downloads": 4360,
-   "files": 1456,
-   "date": "2026-10-22"
+   "datasets": 47,
+   "downloads": 9235,
+   "files": 1470,
+   "date": "2026-12-25"
   },
   "datasets.lib.berkeley.edu": {
-   "datasets": 254,
-   "downloads": 34306,
-   "files": 45301,
-   "date": "2026-10-22"
+   "datasets": 261,
+   "downloads": 48487,
+   "files": 45319,
+   "date": "2026-12-25"
   },
   "datasets.up.edu.pe": {
-   "datasets": 37,
-   "downloads": 1289,
-   "files": 126,
-   "date": "2026-10-22"
+   "datasets": 39,
+   "downloads": 1946,
+   "files": 146,
+   "date": "2026-12-25"
   },
   "dataspace.ust.hk": {
-   "datasets": 152,
-   "downloads": 34987,
-   "files": 1460,
-   "date": "2026-10-22"
+   "datasets": 155,
+   "downloads": 71489,
+   "files": 1473,
+   "date": "2026-12-25"
   },
   "datav.udec.cl": {
-   "datasets": 17,
-   "downloads": 1497,
-   "files": 62,
-   "date": "2026-10-22"
+   "datasets": 19,
+   "downloads": 2213,
+   "files": 94,
+   "date": "2026-12-25"
   },
   "dataverse.adp.fdv.uni-lj.si": {
-   "datasets": 364,
-   "downloads": 16448,
-   "files": 1493,
-   "date": "2026-10-22"
+   "datasets": 391,
+   "downloads": 20259,
+   "files": 1598,
+   "date": "2026-12-25"
   },
   "dataverse.arcc.uwyo.edu": {
-   "datasets": 333,
-   "downloads": 49390,
-   "files": 1738,
-   "date": "2026-10-22"
+   "datasets": 335,
+   "downloads": 68567,
+   "files": 1757,
+   "date": "2026-12-25"
   },
   "dataverse.asu.edu": {
-   "datasets": 96,
-   "downloads": 108578,
-   "files": 16021,
-   "date": "2026-10-22"
+   "datasets": 98,
+   "downloads": 388438,
+   "files": 16036,
+   "date": "2026-12-25"
   },
   "dataverse.bhp.org.bw": {
    "datasets": 0,
    "downloads": 0,
    "files": 0,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "dataverse.bsc.es": {
-   "datasets": 108,
-   "downloads": 74101,
-   "files": 8229,
-   "date": "2026-10-22"
+   "datasets": 120,
+   "downloads": 173081,
+   "files": 6966,
+   "date": "2026-12-25"
+  },
+  "dataverse.carc.usc.edu": {
+   "datasets": 12,
+   "downloads": 2515,
+   "files": 477,
+   "date": "2026-12-25"
   },
   "dataverse.cbpf.br": {
-   "datasets": 6,
-   "downloads": 77,
-   "files": 17,
-   "date": "2026-10-22"
+   "datasets": 9,
+   "downloads": 211,
+   "files": 43,
+   "date": "2026-12-23"
   },
   "dataverse.cidacs.org": {
-   "datasets": 240,
-   "downloads": 7831,
-   "files": 422,
-   "date": "2026-10-22"
+   "datasets": 410,
+   "downloads": 29442,
+   "files": 823,
+   "date": "2026-12-25"
   },
   "dataverse.cirad.fr": {
-   "datasets": 1006,
-   "downloads": 151393,
-   "files": 12450,
-   "date": "2026-10-22"
+   "datasets": 1017,
+   "downloads": 288865,
+   "files": 12552,
+   "date": "2026-12-10"
   },
   "dataverse.csuc.cat": {
-   "datasets": 2476,
-   "downloads": 7272746,
-   "files": 266922,
-   "date": "2026-10-22"
+   "datasets": 2689,
+   "downloads": 12114147,
+   "files": 287150,
+   "date": "2026-12-25"
   },
   "dataverse.dartmouth.edu": {
-   "datasets": 100,
-   "downloads": 69767,
-   "files": 4118,
-   "date": "2026-10-22"
+   "datasets": 101,
+   "downloads": 86069,
+   "files": 4121,
+   "date": "2026-12-25"
   },
   "dataverse.deic.dk": {
-   "datasets": 13,
-   "downloads": 17194,
-   "files": 460,
-   "date": "2026-10-22"
+   "datasets": 15,
+   "downloads": 23564,
+   "files": 465,
+   "date": "2026-12-25"
   },
   "dataverse.fgv.br": {
-   "datasets": 62,
-   "downloads": 49866,
-   "files": 684,
-   "date": "2026-10-22"
+   "datasets": 65,
+   "downloads": 57966,
+   "files": 935,
+   "date": "2026-12-25"
   },
   "dataverse.fiu.edu": {
-   "datasets": 125,
-   "downloads": 46774,
-   "files": 9989,
-   "date": "2026-10-22"
+   "datasets": 129,
+   "downloads": 58410,
+   "files": 9997,
+   "date": "2026-12-25"
   },
   "dataverse.harvard.edu": {
-   "datasets": 118896,
-   "downloads": 183293835,
-   "files": 3459978,
-   "date": "2026-10-22"
+   "datasets": 121613,
+   "downloads": 229179131,
+   "files": 3527316,
+   "date": "2026-12-21"
   },
   "dataverse.icrisat.org": {
    "datasets": 453,
-   "downloads": 82214,
+   "downloads": 92514,
    "files": 3272,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "dataverse.ideal.ufpb.br": {
-   "datasets": 61,
-   "downloads": 12913,
-   "files": 254,
-   "date": "2026-10-22"
+   "datasets": 68,
+   "downloads": 14736,
+   "files": 280,
+   "date": "2026-12-25"
+  },
+  "dataverse.ifdc.org": {
+   "datasets": 388,
+   "downloads": 16657,
+   "files": 388,
+   "date": "2026-12-25"
   },
   "dataverse.iit.it": {
-   "datasets": 54,
-   "downloads": 420344,
-   "files": 20065,
-   "date": "2026-10-21"
+   "datasets": 56,
+   "downloads": 603496,
+   "files": 20192,
+   "date": "2026-12-25"
   },
   "dataverse.ipgp.fr": {
-   "datasets": 90,
-   "downloads": 106872,
-   "files": 3053,
-   "date": "2026-10-22"
+   "datasets": 92,
+   "downloads": 181985,
+   "files": 3063,
+   "date": "2026-12-24"
   },
   "dataverse.ird.fr": {
-   "datasets": 489,
-   "downloads": 184766,
-   "files": 8594,
-   "date": "2026-10-22"
-  },
-  "dataverse.iza.org": {
-   "datasets": 122,
-   "downloads": 4915,
-   "files": 116,
-   "date": "2026-10-21"
+   "datasets": 498,
+   "downloads": 269584,
+   "files": 8920,
+   "date": "2026-12-20"
   },
   "dataverse.jpl.nasa.gov": {
-   "datasets": 48339,
-   "downloads": 660072,
-   "files": 48986,
-   "date": "2026-10-22"
+   "datasets": 48742,
+   "downloads": 824606,
+   "files": 49400,
+   "date": "2026-12-25"
   },
   "dataverse.lib.nycu.edu.tw": {
-   "datasets": 293,
-   "downloads": 35006,
-   "files": 6876,
-   "date": "2026-10-22"
+   "datasets": 295,
+   "downloads": 70181,
+   "files": 6878,
+   "date": "2026-12-25"
   },
   "dataverse.lib.unb.ca": {
-   "datasets": 123,
-   "downloads": 48837,
-   "files": 1389,
-   "date": "2026-10-22"
+   "datasets": 129,
+   "downloads": 66924,
+   "files": 1415,
+   "date": "2026-12-25"
   },
   "dataverse.lib.virginia.edu": {
-   "datasets": 532,
-   "downloads": 1586578,
-   "files": 53838,
-   "date": "2026-10-22"
+   "datasets": 546,
+   "downloads": 2577378,
+   "files": 59168,
+   "date": "2026-12-25"
   },
   "dataverse.nl": {
-   "datasets": 9715,
-   "downloads": 28331325,
-   "files": 357212,
-   "date": "2026-10-22"
+   "datasets": 9945,
+   "downloads": 33685758,
+   "files": 367466,
+   "date": "2026-12-25"
   },
   "dataverse.no": {
-   "datasets": 2305,
-   "downloads": 2728676,
-   "files": 148112,
-   "date": "2026-10-22"
+   "datasets": 2392,
+   "downloads": 4392910,
+   "files": 149423,
+   "date": "2026-12-25"
   },
   "dataverse.openforestdata.pl": {
-   "datasets": 79787,
-   "downloads": 928207,
-   "files": 26480,
-   "date": "2026-10-22"
+   "datasets": 79993,
+   "downloads": 961575,
+   "files": 26506,
+   "date": "2026-12-25"
   },
   "dataverse.orc.gmu.edu": {
-   "datasets": 78,
-   "downloads": 263193,
-   "files": 3972,
-   "date": "2026-10-22"
+   "datasets": 79,
+   "downloads": 1761030,
+   "files": 3992,
+   "date": "2026-12-25"
   },
   "dataverse.pushdom.ru": {
-   "datasets": 48,
-   "downloads": 63334,
-   "files": 888,
-   "date": "2026-10-22"
+   "datasets": 51,
+   "downloads": 91894,
+   "files": 933,
+   "date": "2026-12-25"
   },
   "dataverse.rhi.hi.is": {
-   "datasets": 45,
-   "downloads": 18513,
-   "files": 264,
-   "date": "2026-10-22"
+   "datasets": 47,
+   "downloads": 23858,
+   "files": 272,
+   "date": "2026-12-25"
   },
   "dataverse.rsu.lv": {
-   "datasets": 185,
-   "downloads": 10873,
-   "files": 1635,
-   "date": "2026-10-22"
+   "datasets": 202,
+   "downloads": 26401,
+   "files": 1746,
+   "date": "2026-12-25"
   },
   "dataverse.tec.ac.cr": {
-   "datasets": 57,
-   "downloads": 1908,
-   "files": 361,
-   "date": "2026-10-22"
+   "datasets": 63,
+   "downloads": 4158,
+   "files": 376,
+   "date": "2026-12-20"
   },
   "dataverse.ucla.edu": {
-   "datasets": 397,
-   "downloads": 266168,
-   "files": 28657,
-   "date": "2026-10-22"
+   "datasets": 485,
+   "downloads": 393826,
+   "files": 28886,
+   "date": "2026-12-22"
   },
   "dataverse.uclouvain.be": {
-   "datasets": 226,
-   "downloads": 6731846,
-   "files": 28136,
-   "date": "2026-10-22"
+   "datasets": 434,
+   "downloads": 7178060,
+   "files": 29057,
+   "date": "2026-12-25"
   },
   "dataverse.udel.edu": {
-   "datasets": 11,
-   "downloads": 8946,
-   "files": 1750,
-   "date": "2026-10-22"
+   "datasets": 30,
+   "downloads": 16470,
+   "files": 1763,
+   "date": "2026-12-25"
   },
   "dataverse.uliege.be": {
-   "datasets": 60,
-   "downloads": 851501,
-   "files": 13604,
-   "date": "2026-10-22"
+   "datasets": 69,
+   "downloads": 939945,
+   "files": 30338,
+   "date": "2026-12-25"
   },
   "dataverse.unimi.it": {
-   "datasets": 727,
-   "downloads": 859972,
-   "files": 150296,
-   "date": "2026-10-22"
+   "datasets": 760,
+   "downloads": 1457728,
+   "files": 152656,
+   "date": "2026-12-25"
   },
   "dataverse.unr.edu.ar": {
-   "datasets": 68,
-   "downloads": 9201,
-   "files": 1446,
-   "date": "2026-10-22"
+   "datasets": 70,
+   "downloads": 19638,
+   "files": 1562,
+   "date": "2026-12-25"
   },
   "dataverse.vtti.vt.edu": {
    "datasets": 214,
-   "downloads": 44257,
+   "downloads": 45131,
    "files": 1649,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "dataverse.whoi.edu": {
-   "datasets": 39,
-   "downloads": 52209,
-   "files": 6325,
-   "date": "2026-10-22"
+   "datasets": 40,
+   "downloads": 62332,
+   "files": 6396,
+   "date": "2026-12-25"
   },
   "dataverse.yale.edu": {
-   "datasets": 321,
-   "downloads": 104232,
-   "files": 30585,
-   "date": "2026-10-22"
+   "datasets": 349,
+   "downloads": 181676,
+   "files": 31695,
+   "date": "2026-12-25"
   },
   "datos.pucp.edu.pe": {
-   "datasets": 833,
-   "downloads": 98670,
-   "files": 41856,
-   "date": "2026-10-22"
+   "datasets": 845,
+   "downloads": 166364,
+   "files": 42372,
+   "date": "2026-12-25"
   },
   "datos.uchile.cl": {
-   "datasets": 184,
-   "downloads": 191448,
-   "files": 5143,
-   "date": "2026-10-22"
+   "datasets": 212,
+   "downloads": 254137,
+   "files": 5438,
+   "date": "2026-12-24"
   },
   "datos.unlp.edu.ar": {
    "datasets": 25,
-   "downloads": 5486,
-   "files": 930,
-   "date": "2026-10-22"
+   "downloads": 8896,
+   "files": 936,
+   "date": "2026-12-24"
   },
   "datos.usach.cl": {
-   "datasets": 31,
-   "downloads": 4563,
-   "files": 373,
-   "date": "2026-10-19"
+   "datasets": 33,
+   "downloads": 7331,
+   "files": 382,
+   "date": "2026-12-25"
   },
   "datosinvestigacion.udistrital.edu.co": {
-   "datasets": 1,
-   "downloads": 72,
-   "files": 1,
-   "date": "2026-10-22"
+   "datasets": 3,
+   "downloads": 131,
+   "files": 8,
+   "date": "2026-12-25"
   },
   "datospararesiliencia.cl": {
-   "datasets": 113,
-   "downloads": 110101,
-   "files": 15258,
-   "date": "2026-10-22"
+   "datasets": 236,
+   "downloads": 198869,
+   "files": 16114,
+   "date": "2026-12-25"
   },
   "dmportal.biodata.pt": {
-   "datasets": 41,
-   "downloads": 4968,
-   "files": 224,
-   "date": "2026-10-22"
+   "datasets": 235,
+   "downloads": 5892,
+   "files": 225,
+   "date": "2026-12-25"
   },
   "domusdados.unifesp.br": {
-   "datasets": 121,
-   "downloads": 7680,
-   "files": 636,
-   "date": "2026-10-22"
+   "datasets": 128,
+   "downloads": 8210,
+   "files": 658,
+   "date": "2026-11-27"
   },
   "dv.dataverse.lv": {
-   "datasets": 84,
-   "downloads": 6221,
-   "files": 709,
-   "date": "2026-10-22"
+   "datasets": 108,
+   "downloads": 16778,
+   "files": 916,
+   "date": "2026-12-25"
   },
   "edatos.consorciomadrono.es": {
-   "datasets": 1927,
-   "downloads": 537894,
-   "files": 27043,
-   "date": "2026-10-22"
+   "datasets": 2026,
+   "downloads": 878863,
+   "files": 42993,
+   "date": "2026-12-25"
   },
   "edmond.mpdl.mpg.de": {
-   "datasets": 1905,
-   "downloads": 2809583,
-   "files": 222423,
-   "date": "2026-10-22"
+   "datasets": 1944,
+   "downloads": 4526832,
+   "files": 222778,
+   "date": "2026-12-14"
   },
   "entrepot.recherche.data.gouv.fr": {
-   "datasets": 7167,
-   "downloads": 7010120,
-   "files": 172846,
-   "date": "2026-10-22"
+   "datasets": 7312,
+   "downloads": 9361040,
+   "files": 176791,
+   "date": "2026-12-14"
   },
   "health-study-hub.de": {
-   "datasets": 56241,
-   "downloads": 5418,
-   "files": 732,
-   "date": "2026-10-22"
+   "datasets": 56260,
+   "downloads": 7283,
+   "files": 747,
+   "date": "2026-12-25"
   },
   "heidata.uni-heidelberg.de": {
-   "datasets": 800,
-   "downloads": 1718534,
-   "files": 15413,
-   "date": "2026-10-22"
+   "datasets": 823,
+   "downloads": 3014287,
+   "files": 15649,
+   "date": "2026-12-25"
   },
   "ifj.rodbuk.pl": {
-   "datasets": 104,
-   "downloads": 1589,
-   "files": 495,
-   "date": "2026-10-22"
+   "datasets": 107,
+   "downloads": 7381,
+   "files": 536,
+   "date": "2026-12-25"
   },
   "indata.cedia.edu.ec": {
    "datasets": 3,
-   "downloads": 161,
+   "downloads": 328,
    "files": 13,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "infraverse.zih.tu-dresden.de": {
-   "datasets": 24,
-   "downloads": 424679,
-   "files": 18386,
-   "date": "2026-10-22"
+   "datasets": 25,
+   "downloads": 424926,
+   "files": 30602,
+   "date": "2026-12-14"
   },
   "investigacionartes.mincultura.gov.co": {
    "datasets": 126,
-   "downloads": 5548,
+   "downloads": 16461,
    "files": 1892,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "issda.ucd.ie": {
-   "datasets": 223,
-   "downloads": 26897,
-   "files": 1341,
-   "date": "2026-10-22"
+   "datasets": 225,
+   "downloads": 52441,
+   "files": 1379,
+   "date": "2026-12-25"
   },
   "lida.dataverse.lt": {
-   "datasets": 644,
-   "downloads": 74367,
-   "files": 2897,
-   "date": "2026-10-22"
+   "datasets": 647,
+   "downloads": 88349,
+   "files": 2913,
+   "date": "2026-12-25"
   },
   "lifesciences.datastations.nl": {
-   "datasets": 1110,
-   "downloads": 673308,
-   "files": 59422,
-   "date": "2026-10-22"
+   "datasets": 1131,
+   "downloads": 1047659,
+   "files": 60266,
+   "date": "2026-12-25"
   },
   "lore.list.lu": {
-   "datasets": 6428,
-   "downloads": 165,
-   "files": 39,
-   "date": "2026-10-22"
+   "datasets": 6429,
+   "downloads": 282,
+   "files": 47,
+   "date": "2026-12-25"
   },
   "opendata.cesa.edu.co": {
    "datasets": 11,
-   "downloads": 439,
+   "downloads": 489,
    "files": 32,
-   "date": "2026-10-21"
+   "date": "2026-12-25"
   },
   "opendata.nas.gov.ua": {
-   "datasets": 79,
-   "downloads": 79389,
-   "files": 1446,
-   "date": "2026-10-22"
+   "datasets": 121,
+   "downloads": 179443,
+   "files": 2047,
+   "date": "2026-12-25"
   },
   "osnadata.ub.uni-osnabrueck.de": {
-   "datasets": 80,
-   "downloads": 116209,
-   "files": 4706,
-   "date": "2026-10-22"
+   "datasets": 85,
+   "downloads": 138719,
+   "files": 4718,
+   "date": "2026-12-22"
   },
   "papyrus-datos.co": {
-   "datasets": 244,
-   "downloads": 11230,
-   "files": 879,
-   "date": "2026-10-22"
+   "datasets": 267,
+   "downloads": 18676,
+   "files": 1114,
+   "date": "2026-12-25"
   },
   "phys-techsciences.datastations.nl": {
-   "datasets": 898,
-   "downloads": 2792384,
-   "files": 234303,
-   "date": "2026-10-22"
+   "datasets": 910,
+   "downloads": 3676987,
+   "files": 234502,
+   "date": "2026-12-25"
   },
   "pk.rodbuk.pl": {
-   "datasets": 55,
-   "downloads": 1073,
-   "files": 201,
-   "date": "2026-10-22"
+   "datasets": 63,
+   "downloads": 3234,
+   "files": 250,
+   "date": "2026-12-25"
   },
   "planetary-data-portal.org": {
    "datasets": 157,
-   "downloads": 36555,
+   "downloads": 61422,
    "files": 2160,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "portal.odissei.nl": {
-   "datasets": 10547,
+   "datasets": 11292,
    "downloads": 0,
    "files": 0,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "rdr.kuleuven.be": {
-   "datasets": 872,
-   "downloads": 2623333,
-   "files": 202628,
-   "date": "2026-10-22"
+   "datasets": 969,
+   "downloads": 4100698,
+   "files": 207229,
+   "date": "2026-12-18"
   },
   "redata.anii.org.uy": {
-   "datasets": 92,
-   "downloads": 98202,
-   "files": 2070,
-   "date": "2026-10-22"
+   "datasets": 94,
+   "downloads": 116973,
+   "files": 2772,
+   "date": "2026-12-25"
   },
   "repo.researchdata.hu": {
-   "datasets": 256,
-   "downloads": 514800,
-   "files": 46254,
-   "date": "2026-10-22"
+   "datasets": 56923,
+   "downloads": 1001801,
+   "files": 1167759,
+   "date": "2026-12-25"
   },
   "repod.icm.edu.pl": {
-   "datasets": 4482,
-   "downloads": 477905,
-   "files": 64449,
-   "date": "2026-10-22"
+   "datasets": 4686,
+   "downloads": 784439,
+   "files": 66549,
+   "date": "2026-12-21"
   },
   "repositorio.soildata.mapbiomas.org": {
-   "datasets": 302,
-   "downloads": 11154,
-   "files": 107,
-   "date": "2026-10-22"
+   "datasets": 305,
+   "downloads": 15024,
+   "files": 146,
+   "date": "2026-12-25"
   },
   "repositoriopesquisas.ibict.br": {
    "datasets": 182,
-   "downloads": 2265,
+   "downloads": 2398,
    "files": 485,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "researchdata.cuhk.edu.hk": {
-   "datasets": 313,
-   "downloads": 84616,
-   "files": 23396,
-   "date": "2026-10-22"
+   "datasets": 446,
+   "downloads": 218851,
+   "files": 28749,
+   "date": "2026-12-25"
   },
   "researchdata.lib.polyu.edu.hk": {
    "datasets": 27,
-   "downloads": 49803,
+   "downloads": 185145,
    "files": 341,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "researchdata.nie.edu.sg": {
-   "datasets": 349,
-   "downloads": 4051,
-   "files": 6158,
-   "date": "2026-10-22"
+   "datasets": 358,
+   "downloads": 4676,
+   "files": 6231,
+   "date": "2026-12-25"
   },
   "researchdata.ntu.edu.sg": {
-   "datasets": 2124,
-   "downloads": 1291378,
-   "files": 90998,
-   "date": "2026-10-20"
+   "datasets": 2155,
+   "downloads": 1547354,
+   "files": 96047,
+   "date": "2026-12-23"
   },
   "rodbuk.pl": {
    "datasets": 0,
    "downloads": 0,
    "files": 0,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "sano.rodbuk.pl": {
-   "datasets": 3,
-   "downloads": 1952,
-   "files": 2205,
-   "date": "2026-10-22"
+   "datasets": 4,
+   "downloads": 2855,
+   "files": 2554,
+   "date": "2026-12-25"
   },
   "ssh.datastations.nl": {
-   "datasets": 8162,
-   "downloads": 3929578,
-   "files": 500703,
-   "date": "2026-10-22"
+   "datasets": 8180,
+   "downloads": 13108428,
+   "files": 500874,
+   "date": "2026-12-25"
   },
   "uek.rodbuk.pl": {
-   "datasets": 44,
-   "downloads": 864,
-   "files": 120,
-   "date": "2026-10-22"
+   "datasets": 51,
+   "downloads": 1832,
+   "files": 155,
+   "date": "2026-12-25"
   },
   "uj.rodbuk.pl": {
-   "datasets": 986,
-   "downloads": 18623,
-   "files": 21951,
-   "date": "2026-10-22"
+   "datasets": 1038,
+   "downloads": 68514,
+   "files": 22363,
+   "date": "2026-12-25"
   },
   "uken.rodbuk.pl": {
    "datasets": 11,
-   "downloads": 939,
+   "downloads": 1558,
    "files": 195,
-   "date": "2026-10-22"
+   "date": "2026-12-25"
   },
   "uwr.rodbuk.pl": {
-   "datasets": 173,
-   "downloads": 2666,
-   "files": 908,
-   "date": "2026-10-22"
-  },
-  "www.sodha.be": {
-   "datasets": 166,
-   "downloads": 71485,
-   "files": 3103,
-   "date": "2026-10-21"
+   "datasets": 189,
+   "downloads": 7774,
+   "files": 995,
+   "date": "2026-12-25"
   }
  }
 }
